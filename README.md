@@ -19,9 +19,9 @@ To check the integrity of every shipped file, run `sha256sum -c --quiet SHA256SU
 ## Full reproduction
 
 `README_REPRODUCE.md` describes all three levels:
-- from saved results (minutes);
-- from saved per-frame scores and checkpoints (about one hour);
-- from raw data (one to two CPU days).
+- from saved results;
+- from saved per-frame scores and checkpoints;
+- from raw data.
 
 It also maps every table and figure to its script.
 
