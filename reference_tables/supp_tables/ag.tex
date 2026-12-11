@@ -1,0 +1,13 @@
+\begin{tabular}{l c c c}
+\toprule
+Detector (AG training) & $\Pshort$ AUC & $P_D$/FAR @5\% & $\Pmixed$ AUC\\
+\midrule
+Pearson~\cite{liu2018finegrained} & .9157 & 63.2/6.0 & .7364\\
+NP (whitened) & .9319 & 69.4/5.9 & .7400\\
+GBDT+ctx~\cite{ke2017lightgbm} & .9786 & 94.3/8.8 & .8241\\
+GBDT+ctx, ACA (ours) & .9784 & 94.6/8.9 & .8237\\
+Pair-MLP+ctx, ACA (ours) & \textbf{.9835} & 96.1/9.2 & \textbf{.8306}\\
+Pair-MLP+ctx, adv.\ ACA (ours) & .9827 & 95.0/7.6 & .8268\\
+\textbf{DeltaFiLM (ours)} & .9827 & 94.9/8.2 & .8298\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,6 @@
+HY_cnn_contrastive 0 0.878 0.9814
+HY_mlp 0 0.8822 0.9837
+AG_cnn_contrastive 0 0.87 0.9759
+AG_litenp 0 0.8089 0.9141
+AW_litenp 0 0.8207 0.8824
+AW_cnn_contrastive 0 0.8294 0.9404

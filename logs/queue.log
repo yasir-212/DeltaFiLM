@@ -1,0 +1,72 @@
+dfm_s0 val 0.911 ep 28 119s
+dfm_s1 val 0.9092 ep 21 88s
+dfm_s2 val 0.9106 ep 26 106s
+dfm_s3 val 0.9112 ep 27 113s
+dfm_s4 val 0.9095 ep 31 123s
+dfm_csi_s0 val 0.8669 ep 13 57s
+dfm_csi_s1 val 0.8639 ep 19 76s
+dfm_csi_s2 val 0.8651 ep 15 68s
+dfm_csi_s3 val 0.8728 ep 16 70s
+dfm_csi_s4 val 0.8643 ep 18 77s
+skip dfm_s0
+skip dfm_s1
+skip dfm_s2
+skip dfm_s3
+skip dfm_s4
+skip dfm_csi_s0
+skip dfm_csi_s1
+skip dfm_csi_s2
+skip dfm_csi_s3
+skip dfm_csi_s4
+mlp_ctx_s0 val 0.9116 ep 13 10s
+mlp_ctx_s1 val 0.9137 ep 18 6s
+mlp_ctx_s2 val 0.9125 ep 14 5s
+mlp_ctx_s3 val 0.915 ep 24 8s
+mlp_ctx_s4 val 0.9139 ep 19 6s
+mlp_s0 val 0.8663 ep 17 6s
+mlp_s1 val 0.8676 ep 26 7s
+mlp_s2 val 0.8684 ep 16 5s
+mlp_s3 val 0.8684 ep 28 8s
+mlp_s4 val 0.8677 ep 24 8s
+skip litenp_s0
+skip litenp_s1
+skip litenp_s2
+litenp_s3 val 0.8219 ep 40 12s
+litenp_s4 val 0.8222 ep 40 6s
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+fcn_s0 val 0.8454 ep 15 657s
+fcn_s1 val 0.8441 ep 15 610s
+fcn_s2 val 0.8452 ep 15 637s
+dfm_concat_s0 val 0.9064 ep 25 92s
+dfm_concat_s1 val 0.9069 ep 21 82s
+dfm_concat_s2 val 0.9112 ep 32 123s
+dfm_film_s0 val 0.8662 ep 16 67s
+dfm_film_s1 val 0.863 ep 14 56s
+dfm_film_s2 val 0.8664 ep 22 85s
+dfm_film3_s0 val 0.8665 ep 17 100s
+dfm_film3_s1 val 0.8648 ep 19 75s
+dfm_film3_s2 val 0.8646 ep 15 58s
+dfm_age_s0 val 0.8681 ep 18 69s
+dfm_age_s1 val 0.8624 ep 19 74s
+dfm_age_s2 val 0.8676 ep 19 70s
+dfm_norel_s0 val 0.9081 ep 32 99s
+dfm_norel_s1 val 0.9083 ep 22 67s
+dfm_norel_s2 val 0.9093 ep 33 97s
+dfm_diffonly_s0 val 0.9024 ep 16 65s
+dfm_diffonly_s1 val 0.9005 ep 24 94s
+dfm_diffonly_s2 val 0.9044 ep 26 100s
+dfm_stdconv_s0 val 0.9138 ep 24 77s
+dfm_stdconv_s1 val 0.9123 ep 19 63s
+dfm_stdconv_s2 val 0.9142 ep 22 70s
+dfm_s0 val 0.9127 ep 27 119s
+dfm_s1 val 0.9099 ep 25 111s
+dfm_csi_s0 val 0.8678 ep 18 82s
+dfm_csi_s1 val 0.8618 ep 14 65s
+cnn_s0 val 0.866 ep 9 21s
+cnn_s1 val 0.8604 ep 10 22s
+mlp_ctx_s0 val 0.9148 ep 18 6s
+mlp_ctx_s1 val 0.9158 ep 21 8s
+QUEUE3_DONE
+QUEUE4_DONE
+QUEUE5_DONE

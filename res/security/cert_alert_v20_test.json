@@ -1,0 +1,117 @@
+{
+ "dfm6c": {
+  "soundness_min_gap": 0.0508882999420166,
+  "A_op": 20.0,
+  "cell_ms": 1.0,
+  "kb": {
+   "1.0": 1,
+   "0.75": 4,
+   "0.5": 5,
+   "0.25": 7
+  },
+  "1.0": {
+   "obs": {
+    "alerted": 1,
+    "n": 1,
+    "delay_med": 0.30303299999999583,
+    "delay_max": 0.30303299999999583,
+    "rej_all": 0.4444444444444444
+   },
+   "cert": {
+    "alerted": 1,
+    "n": 1,
+    "delay_med": 0.30303299999999583,
+    "delay_max": 0.30303299999999583,
+    "rej_all": 0.09595959595959595,
+    "cover": 0.16666666666666666
+   },
+   "ota": {
+    "alerted": 1,
+    "n": 1,
+    "delay_med": 0.6027220000000089,
+    "delay_max": 0.6027220000000089,
+    "rej_all": 0.025252525252525252,
+    "cover": 0.050505050505050504
+   },
+   "decided": 0.8333333333333334
+  },
+  "0.75": {
+   "obs": {
+    "alerted": 1,
+    "n": 1,
+    "delay_med": 3.298860999999975,
+    "delay_max": 3.298860999999975,
+    "rej_all": 0.32642487046632124
+   },
+   "cert": {
+    "alerted": 0,
+    "n": 1,
+    "delay_med": null,
+    "delay_max": null,
+    "rej_all": 0.07772020725388601,
+    "cover": 0.0
+   },
+   "ota": {
+    "alerted": 0,
+    "n": 1,
+    "delay_med": null,
+    "delay_max": null,
+    "rej_all": 0.010362694300518135,
+    "cover": 0.0
+   },
+   "decided": 0.7305699481865285
+  },
+  "0.5": {
+   "obs": {
+    "alerted": 1,
+    "n": 1,
+    "delay_med": 7.161985000000015,
+    "delay_max": 7.161985000000015,
+    "rej_all": 0.15300546448087432
+   },
+   "cert": {
+    "alerted": 0,
+    "n": 1,
+    "delay_med": null,
+    "delay_max": null,
+    "rej_all": 0.01639344262295082,
+    "cover": 0.0
+   },
+   "ota": {
+    "alerted": 0,
+    "n": 1,
+    "delay_med": null,
+    "delay_max": null,
+    "rej_all": 0.0,
+    "cover": 0.0
+   },
+   "decided": 0.5628415300546448
+  },
+  "0.25": {
+   "obs": {
+    "alerted": 0,
+    "n": 1,
+    "delay_med": null,
+    "delay_max": null,
+    "rej_all": 0.087248322147651
+   },
+   "cert": {
+    "alerted": 0,
+    "n": 1,
+    "delay_med": null,
+    "delay_max": null,
+    "rej_all": 0.020134228187919462,
+    "cover": 0.0
+   },
+   "ota": {
+    "alerted": 0,
+    "n": 1,
+    "delay_med": null,
+    "delay_max": null,
+    "rej_all": 0.0,
+    "cover": 0.0
+   },
+   "decided": 0.3221476510067114
+  }
+ }
+}

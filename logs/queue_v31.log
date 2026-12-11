@@ -1,0 +1,36 @@
+dfm4_s0 val 0.9046 ep 14 269s
+dfm4_s1 val 0.907 ep 15 291s
+dfm4_s2 val 0.9027 ep 11 218s
+dfm4_s3 val 0.9046 ep 15 284s
+dfm4_s4 val 0.9072 ep 12 226s
+dfm4_noaca_s0 val 0.915 ep 11 184s
+dfm4_noaca_s1 val 0.9161 ep 12 208s
+dfm4_noaca_s2 val 0.916 ep 11 187s
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+fcn_s0 val 0.8446 ep 21 1199s
+fcn_s1 val 0.8446 ep 21 1230s
+fcn_s2 val 0.847 ep 24 1286s
+dfm4_concat_s0 val 0.9002 ep 14 243s
+dfm4_concat_s1 val 0.9001 ep 26 448s
+dfm4_concat_s2 val 0.9016 ep 15 255s
+dfm4_film_s0 val 0.9063 ep 11 188s
+dfm4_film_s1 val 0.9071 ep 13 237s
+dfm4_film_s2 val 0.9079 ep 11 205s
+dfm4_norel_s0 val 0.9025 ep 16 234s
+dfm4_norel_s1 val 0.9075 ep 16 223s
+dfm4_norel_s2 val 0.9046 ep 14 190s
+dfm4_diff_s0 val 0.9034 ep 16 257s
+dfm4_diff_s1 val 0.9009 ep 12 209s
+dfm4_diff_s2 val 0.9048 ep 14 242s
+dfm4_nodense_s0 val 0.8991 ep 14 232s
+dfm4_nodense_s1 val 0.8968 ep 18 292s
+dfm4_nodense_s2 val 0.8992 ep 12 193s
+dfm4_std_s0 val 0.906 ep 12 176s
+dfm4_std_s1 val 0.9054 ep 15 224s
+dfm4_std_s2 val 0.9043 ep 8 120s
+dfm4_s0 val 0.9051 ep 15 235s
+dfm4_s1 val 0.9071 ep 12 211s
+mlp_ctx_aca_s0 val 0.9039 ep 28 15s
+mlp_ctx_aca_s1 val 0.9045 ep 19 9s
+V31_DONE

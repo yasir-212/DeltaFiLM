@@ -1,0 +1,377 @@
+{
+ "W": 100,
+ "b": 10,
+ "B": 10,
+ "k_binom": 7,
+ "suffix": "_onlinecal",
+ "res": {
+  "dfm6c": {
+   "ks": {
+    "kofw": 9,
+    "block": 7,
+    "q_block_val": 0.10526315789473684,
+    "val_frame_far": 0.014498234014087704
+   },
+   "h0": {
+    "frame_far": 0.011695963127914242,
+    "frame_far_max": 0.020569620253164556,
+    "hours": 0.21771247638888888,
+    "kofw": {
+     "false_alert_onsets": 10,
+     "false_alerts_per_hour": 45.93214025151917,
+     "alert_time_frac": 0.010981749618781029
+    },
+    "block": {
+     "false_alert_onsets": 1,
+     "false_alerts_per_hour": 4.593214025151917,
+     "alert_time_frac": 0.00021730627145899432
+    }
+   },
+   "h1": {
+    "frame_far": 0.022086578681319875,
+    "frame_far_max": 0.03615758229897464,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.8233323099838111,
+    "captures": 1095,
+    "captured_frac": 0.02691100562864531,
+    "reanchor_per_s": 0.30778250459775874,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 811.1910000000062,
+     "delay_ms_max": 4647.344000000012,
+     "imp_frames_under_alert": 0.8070059021915312
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 742.1705000000075,
+     "delay_ms_max": 1460.041999999994,
+     "imp_frames_under_alert": 0.8798820403074986
+    }
+   },
+   "h1att": {
+    "frame_far": 0.025780172656053035,
+    "frame_far_max": 0.04305864884929473,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.7920620596990579,
+    "captures": 1292,
+    "captured_frac": 0.033050653367688594,
+    "reanchor_per_s": 0.34212187494544255,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 811.1910000000062,
+     "delay_ms_max": 4647.344000000012,
+     "imp_frames_under_alert": 0.7903956305312765
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 742.1705000000075,
+     "delay_ms_max": 1460.041999999994,
+     "imp_frames_under_alert": 0.8691348844397062
+    }
+   }
+  },
+  "mlp6c": {
+   "ks": {
+    "kofw": 10,
+    "block": 7,
+    "q_block_val": 0.0935672514619883,
+    "val_frame_far": 0.021615660632939904
+   },
+   "h0": {
+    "frame_far": 0.013681579837903607,
+    "frame_far_max": 0.024261603375527425,
+    "hours": 0.21771247638888888,
+    "kofw": {
+     "false_alert_onsets": 19,
+     "false_alerts_per_hour": 87.27106647788642,
+     "alert_time_frac": 0.019835390183926598
+    },
+    "block": {
+     "false_alert_onsets": 0,
+     "false_alerts_per_hour": 0.0,
+     "alert_time_frac": 0.0
+    }
+   },
+   "h1": {
+    "frame_far": 0.02720131781881206,
+    "frame_far_max": 0.04263356718834323,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.7849941061644147,
+    "captures": 1317,
+    "captured_frac": 0.03534343740650408,
+    "reanchor_per_s": 0.07122239775815904,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 960.2289999999921,
+     "delay_ms_max": 6968.526000000013,
+     "imp_frames_under_alert": 0.5956951706891892
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 810.9835000000021,
+     "delay_ms_max": 1519.2170000000042,
+     "imp_frames_under_alert": 0.8256616280851281
+    }
+   },
+   "h1att": {
+    "frame_far": 0.03485989625785261,
+    "frame_far_max": 0.059363957597173146,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.7298007971215237,
+    "captures": 1674,
+    "captured_frac": 0.04802993378588453,
+    "reanchor_per_s": 0.07630971188374183,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 910.3499999999913,
+     "delay_ms_max": 6968.526000000013,
+     "imp_frames_under_alert": 0.5888367189643118
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 825.6970000000038,
+     "delay_ms_max": 1519.2170000000042,
+     "imp_frames_under_alert": 0.7999008490097109
+    }
+   }
+  },
+  "dfm5": {
+   "ks": {
+    "kofw": 14,
+    "block": 7,
+    "q_block_val": 0.10526315789473684,
+    "val_frame_far": 0.02364625251339623
+   },
+   "h0": {
+    "frame_far": 0.014393663606678606,
+    "frame_far_max": 0.03217299578059072,
+    "hours": 0.21771247638888888,
+    "kofw": {
+     "false_alert_onsets": 5,
+     "false_alerts_per_hour": 22.966070125759586,
+     "alert_time_frac": 0.005168053389580746
+    },
+    "block": {
+     "false_alert_onsets": 0,
+     "false_alerts_per_hour": 0.0,
+     "alert_time_frac": 0.0
+    }
+   },
+   "h1": {
+    "frame_far": 0.02817030449181861,
+    "frame_far_max": 0.04899777282850779,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.803068671696428,
+    "captures": 1192,
+    "captured_frac": 0.033692276590863456,
+    "reanchor_per_s": 0.0928434827918859,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 2997.833999999988,
+     "delay_ms_max": 15456.678,
+     "imp_frames_under_alert": 0.15217695148689034
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 757.0860000000102,
+     "delay_ms_max": 1460.041999999994,
+     "imp_frames_under_alert": 0.8623131190569026
+    }
+   },
+   "h1att": {
+    "frame_far": 0.03776759112234469,
+    "frame_far_max": 0.060133630289532294,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.7464079847216266,
+    "captures": 1585,
+    "captured_frac": 0.048205472112257904,
+    "reanchor_per_s": 0.10428993957444717,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 2851.868000000002,
+     "delay_ms_max": 15456.678,
+     "imp_frames_under_alert": 0.1845214506396177
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 818.3119999999944,
+     "delay_ms_max": 1460.041999999994,
+     "imp_frames_under_alert": 0.8420844904027811
+    }
+   }
+  },
+  "mlp_ctx": {
+   "ks": {
+    "kofw": 17,
+    "block": 7,
+    "q_block_val": 0.1286549707602339,
+    "val_frame_far": 0.041721234975032016
+   },
+   "h0": {
+    "frame_far": 0.015929568647943988,
+    "frame_far_max": 0.026983270372369132,
+    "hours": 0.21771247638888888,
+    "kofw": {
+     "false_alert_onsets": 10,
+     "false_alerts_per_hour": 45.93214025151917,
+     "alert_time_frac": 0.007965628087159232
+    },
+    "block": {
+     "false_alert_onsets": 0,
+     "false_alerts_per_hour": 0.0,
+     "alert_time_frac": 0.0
+    }
+   },
+   "h1": {
+    "frame_far": 0.03042838193146812,
+    "frame_far_max": 0.04371289800323799,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.7336878001383431,
+    "captures": 1618,
+    "captured_frac": 0.041621865911617366,
+    "reanchor_per_s": 0.12972651020236112,
+    "kofw": {
+     "streams_alerted": 27,
+     "n_streams": 28,
+     "delay_ms_median": 8248.688999999984,
+     "delay_ms_max": 26646.144,
+     "imp_frames_under_alert": 0.0825886459898341
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 835.5225000000064,
+     "delay_ms_max": 4995.382000000012,
+     "imp_frames_under_alert": 0.7479643461317529
+    }
+   },
+   "h1att": {
+    "frame_far": 0.10898995304642467,
+    "frame_far_max": 0.16573348264277715,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.46696921564261057,
+    "captures": 3340,
+    "captured_frac": 0.1380112418775821,
+    "reanchor_per_s": 0.38409221648150055,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 2764.993499999997,
+     "delay_ms_max": 10221.524000000005,
+     "imp_frames_under_alert": 0.3158409921515745
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 852.2704999999987,
+     "delay_ms_max": 4995.382000000012,
+     "imp_frames_under_alert": 0.6625151045538004
+    }
+   }
+  },
+  "dfm3_csi": {
+   "ks": {
+    "kofw": 18,
+    "block": 7,
+    "q_block_val": 0.12280701754385964,
+    "val_frame_far": 0.030811906777702607
+   },
+   "h0": {
+    "frame_far": 0.01653807699999377,
+    "frame_far_max": 0.026726057906458798,
+    "hours": 0.21771247638888888,
+    "kofw": {
+     "false_alert_onsets": 8,
+     "false_alerts_per_hour": 36.74571220121533,
+     "alert_time_frac": 0.007941281353810406
+    },
+    "block": {
+     "false_alert_onsets": 3,
+     "false_alerts_per_hour": 13.779642075455751,
+     "alert_time_frac": 0.0011814016915012715
+    }
+   },
+   "h1": {
+    "frame_far": 0.05203996993839366,
+    "frame_far_max": 0.082389289392379,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.4341129500094838,
+    "captures": 3448,
+    "captured_frac": 0.08946734742970039,
+    "reanchor_per_s": 0.4553146142396596,
+    "kofw": {
+     "streams_alerted": 26,
+     "n_streams": 28,
+     "delay_ms_median": 3117.190499999997,
+     "delay_ms_max": 22261.370000000003,
+     "imp_frames_under_alert": 0.09356032154318092
+    },
+    "block": {
+     "streams_alerted": 27,
+     "n_streams": 28,
+     "delay_ms_median": 1168.2219999999506,
+     "delay_ms_max": 9423.337999999996,
+     "imp_frames_under_alert": 0.34472517787124685
+    }
+   }
+  },
+  "cnn": {
+   "ks": {
+    "kofw": 7,
+    "block": 6,
+    "q_block_val": 0.07602339181286549,
+    "val_frame_far": 0.009457759587054746
+   },
+   "h0": {
+    "frame_far": 0.013152702235850963,
+    "frame_far_max": 0.021836506159014557,
+    "hours": 0.21771247638888888,
+    "kofw": {
+     "false_alert_onsets": 17,
+     "false_alerts_per_hour": 78.08463842758259,
+     "alert_time_frac": 0.013303472933243207
+    },
+    "block": {
+     "false_alert_onsets": 1,
+     "false_alerts_per_hour": 4.593214025151917,
+     "alert_time_frac": 0.00020132066355290707
+    }
+   },
+   "h1": {
+    "frame_far": 0.02428946184631381,
+    "frame_far_max": 0.0372369131138694,
+    "hours": 0.21840819805555556,
+    "frame_pd": 0.4585945879098219,
+    "captures": 3378,
+    "captured_frac": 0.061823152730470385,
+    "reanchor_per_s": 0.8139702600932462,
+    "kofw": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 806.2920000000013,
+     "delay_ms_max": 2628.5540000000037,
+     "imp_frames_under_alert": 0.5200621980430147
+    },
+    "block": {
+     "streams_alerted": 28,
+     "n_streams": 28,
+     "delay_ms_median": 828.8305000000109,
+     "delay_ms_max": 9027.168000000005,
+     "imp_frames_under_alert": 0.47588278593564376
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+\begin{tabular}{@{}l cc ccc cc ccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Impostor-free} & \multicolumn{3}{c}{Impostor frames under C2$^\star$ (\%)} & \multicolumn{2}{c}{Decisions (\%)} & \multicolumn{3}{c}{Station alerts under C2$^\star$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-8}\cmidrule(l){9-11}
+Configuration & FAR & abstain & rejected & abstained & $P_D$ decided & verified ref. & captured & streams & delay (s) & coverage\\
+\midrule
+\multicolumn{11}{@{}l}{\emph{\textbf{DeltaFiLM-C}, all maintenance modes}}\\
+anchored, $q=1$ & -- & -- & 80.6 & 3.0 & 82.9 & 100.0 & 0.0 & 28/28 & 0.22 & 97.2\\
+anchored, $q=0.75$ & 0.75 & 26.1 & 68.1 & 12.7 & 77.7 & 100.0 & 0.0 & 28/28 & 0.79 & 74.9\\
+anchored, $q=0.5$ & 0.57 & 49.2 & 49.6 & 32.6 & 73.1 & 100.0 & 0.0 & 28/28 & 1.02 & 49.0\\
+anchor-first, $q=0.75$ & 0.65 & 4.8 & 75.2 & 3.8 & 77.9 & 81.7 & 0.7 & 28/28 & 0.70 & 82.0\\
+anchor-first, $q=0.5$ & 0.52 & 7.0 & 70.3 & 5.9 & 74.3 & 57.8 & 2.2 & 28/28 & 0.63 & 82.0\\
+chain, $q=0.75$ & 0.65 & 4.8 & 77.7 & 3.8 & 80.5 & 75.1 & 1.8 & 28/28 & 0.57 & 85.6\\
+chain, $q=0.5$ & 0.51 & 7.0 & 73.9 & 5.9 & 78.1 & 51.4 & 3.6 & 28/28 & 0.61 & 87.8\\
+chain, $q=0.25$ & 0.33 & 12.9 & 68.0 & 12.1 & 77.0 & 27.3 & 7.2 & 28/28 & 0.94 & 64.0\\
+\addlinespace[2pt]
+\multicolumn{11}{@{}l}{\emph{Other detectors, chain maintenance, $q=0.5$}}\\
+DeltaFiLM-I & 0.35 & 6.9 & 72.5 & 5.8 & 76.7 & 51.3 & 3.9 & 28/28 & 0.59 & 85.0\\
+Pair-MLP+ctx, conv. & 0.29 & 6.8 & 42.1 & 5.8 & 44.4 & 50.2 & 8.5 & 27/28 & 0.95 & 57.9\\
+DeltaFiLM-CSI & 0.03 & 6.7 & 20.0 & 5.7 & 20.9 & 48.5 & 13.1 & 19/28 & 4.57 & 13.2\\
+\addlinespace[2pt]
+\multicolumn{11}{@{}l}{\emph{Published (re-implemented) detectors, chain maintenance, $q=0.5$}}\\
+CNN-Siamese & 0.05 & 6.7 & 19.1 & 5.7 & 20.1 & 48.5 & 13.3 & 22/28 & 9.47 & 13.0\\
+FCN-Siamese & 0.08 & 6.7 & 17.4 & 5.7 & 18.3 & 48.4 & 13.6 & 20/28 & 5.99 & 10.6\\
+LiteNP-Net & 0.07 & 6.7 & 17.6 & 5.7 & 18.5 & 48.4 & 13.6 & 18/28 & 4.57 & 11.0\\
+NeuralPred & 0.10 & 6.7 & 27.1 & 5.7 & 28.5 & 48.8 & 12.0 & 26/28 & 5.63 & 17.1\\
+NP, age-whitened & 0.75 & 7.1 & 44.4 & 5.9 & 47.1 & 50.0 & 8.8 & 28/28 & 1.96 & 35.6\\
+Pearson & 0.03 & 6.6 & 15.6 & 5.7 & 16.4 & 48.3 & 13.8 & 20/28 & 8.61 & 6.8\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,16 @@
+{'method': 'dfm2i', 'attack': 'clean', 'auc': 0.9834, 'n_files': 28, 'pd1': 0.8764, 'far1': 0.0185, 'pd5': 0.9528, 'far5': 0.0826, 'pd10': 0.9719, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'power_rand', 'auc': 0.9834, 'n_files': 28, 'pd1': 0.8764, 'far1': 0.0185, 'pd5': 0.9528, 'far5': 0.0826, 'pd10': 0.9719, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'power_adapt', 'auc': 0.9834, 'n_files': 28, 'pd1': 0.8764, 'far1': 0.0185, 'pd5': 0.9528, 'far5': 0.0826, 'pd10': 0.9719, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'shape1', 'auc': 0.9806, 'n_files': 28, 'pd1': 0.8554, 'far1': 0.0185, 'pd5': 0.9371, 'far5': 0.0826, 'pd10': 0.964, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'adapt+shape1', 'auc': 0.9806, 'n_files': 28, 'pd1': 0.8554, 'far1': 0.0185, 'pd5': 0.9371, 'far5': 0.0826, 'pd10': 0.964, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'nearfield', 'auc': 0.966, 'n_files': 4, 'pd1': 0.7622, 'far1': 0.0162, 'pd5': 0.8919, 'far5': 0.0919, 'pd10': 0.9286, 'far10': 0.1535}
+{'method': 'dfm2i', 'attack': 'timing_5', 'auc': 0.9863, 'n_files': 28, 'pd1': 0.9123, 'far1': 0.0185, 'pd5': 0.9722, 'far5': 0.0826, 'pd10': 0.9854, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'timing_7', 'auc': 0.9849, 'n_files': 28, 'pd1': 0.8997, 'far1': 0.0185, 'pd5': 0.9572, 'far5': 0.0826, 'pd10': 0.9745, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'timing_9', 'auc': 0.9833, 'n_files': 28, 'pd1': 0.876, 'far1': 0.0185, 'pd5': 0.9516, 'far5': 0.0826, 'pd10': 0.9748, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'timing_11', 'auc': 0.9819, 'n_files': 28, 'pd1': 0.8619, 'far1': 0.0185, 'pd5': 0.9533, 'far5': 0.0826, 'pd10': 0.9681, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'timing_13', 'auc': 0.98, 'n_files': 28, 'pd1': 0.8453, 'far1': 0.0185, 'pd5': 0.9395, 'far5': 0.0826, 'pd10': 0.963, 'far10': 0.1475}
+{'method': 'dfm2i', 'attack': 'joint_5', 'auc': 0.9635, 'n_files': 4, 'pd1': 0.746, 'far1': 0.0162, 'pd5': 0.9048, 'far5': 0.0919, 'pd10': 0.9365, 'far10': 0.1535}
+{'method': 'dfm2i', 'attack': 'joint_7', 'auc': 0.9579, 'n_files': 4, 'pd1': 0.7595, 'far1': 0.0162, 'pd5': 0.8608, 'far5': 0.0919, 'pd10': 0.9072, 'far10': 0.1535}
+{'method': 'dfm2i', 'attack': 'joint_9', 'auc': 0.9562, 'n_files': 4, 'pd1': 0.7273, 'far1': 0.0162, 'pd5': 0.8615, 'far5': 0.0919, 'pd10': 0.9307, 'far10': 0.1535}
+{'method': 'dfm2i', 'attack': 'joint_11', 'auc': 0.9643, 'n_files': 4, 'pd1': 0.709, 'far1': 0.0162, 'pd5': 0.8783, 'far5': 0.0919, 'pd10': 0.9153, 'far10': 0.1535}
+{'method': 'dfm2i', 'attack': 'joint_13', 'auc': 0.9487, 'n_files': 4, 'pd1': 0.6439, 'far1': 0.0162, 'pd5': 0.8146, 'far5': 0.0919, 'pd10': 0.8732, 'far10': 0.1535}

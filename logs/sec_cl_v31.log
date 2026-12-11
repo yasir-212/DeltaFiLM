@@ -1,0 +1,15 @@
+dfm4 oracle 143s
+dfm4 naive 152s
+dfm4 guarded 160s
+dfm4 confirm 261s
+dfm4 aware 165s
+dfm3_csi oracle 143s
+dfm3_csi naive 150s
+dfm3_csi guarded 152s
+dfm3_csi confirm 207s
+dfm3_csi aware 144s
+mlp_ctx_aca oracle 15s
+mlp_ctx_aca naive 15s
+mlp_ctx_aca guarded 16s
+mlp_ctx_aca confirm 30s
+mlp_ctx_aca aware 19s

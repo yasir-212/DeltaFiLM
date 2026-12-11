@@ -1,0 +1,21 @@
+9b5e4a284361053432ce1b0ce92e84518769002976c423e2e7668d062a34ca3c  final_config.json
+2026-11-20T13:33:38+08:00
+2cd3ecc9ea6c19350ce9d54ced256435c5f334366eb313b23b55ed5605f187b1  final_config.json
+2026-11-20T14:35:49+08:00
+v2.1 lock above supersedes v2.0
+ad0c66bd3ac2f674fa10da0a5aea15dce485b42d79379cf5e5a0bda5a3de90d5  final_config.json
+2026-11-20T23:34:14+08:00
+v3 lock above supersedes v2.1
+42afbd0cfdea8bc8f3ac0034e4e94d701e6d6364c73ae8c635c05c26c42d443e  final_config.json
+2026-11-21T00:12:06+08:00
+v3.1 lock above supersedes v3 (GatedFiLM zero-init deadlock fix; main model dfm4 pre-registered)
+e3b5d7eb772d1239149aa408942e866c58f960c78b4acc8395974def15c172c4  final_config.json
+2026-11-21T04:28:19+08:00
+v3.1a: reproducibility flag for the dfm3 ablation only (no model or result changed)
+451342ba93fec80f9a181017a4d42c5f0d377117b5028125e90003b5cb75201f  final_config.json
+2026-11-23T05:28:46+08:00
+v4 lock: main model dfm5 (adversarial capability-aware), certified variant dfm5c; selected on validation by pre-stated rule
+30480289a5f6756f069f8ac6ab25f6a47f67ade5c87e3b229fd1ccef8980a103  final_config.json
+2026-11-23T06:22:06+08:00
+v4a lock: uniform 120-step budget; mlp_ctx_adv control; GBDT selection on surrogate validation
+v5 2026-11-23T23:49:18.969900 sha256=cab36769cb846a54358fdf9dd285133306b27f9bdc06026d0e37247913bf1ccb new: dfm6c, mlp6c

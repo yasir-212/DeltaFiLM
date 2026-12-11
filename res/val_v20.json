@@ -1,0 +1,48 @@
+{
+ "rule": "mean of clean AUC, certified AUC floor F and worst-age (5-20 ms) AUC of the CSI term on real validation pairs (S2-S4), seeds 0 and 1",
+ "seed0": {
+  "dfm6c": [
+   0.9077,
+   0.8937,
+   0.937
+  ],
+  "dfm7c": [
+   0.9046,
+   0.8808,
+   0.9552
+  ],
+  "dfm7c_rsa": [
+   0.911,
+   0.8958,
+   0.9432
+  ],
+  "dfm7c_cap": [
+   0.913,
+   0.892,
+   0.9545
+  ]
+ },
+ "seed1": {
+  "dfm6c": [
+   0.9094,
+   0.8911,
+   0.9406
+  ],
+  "dfm7c": [
+   0.9071,
+   0.8806,
+   0.9507
+  ],
+  "dfm7c_rsa": [
+   0.9069,
+   0.8913,
+   0.9491
+  ],
+  "dfm7c_cap": [
+   0.9107,
+   0.8903,
+   0.9586
+  ]
+ },
+ "selected": "dfm7c_cap"
+}

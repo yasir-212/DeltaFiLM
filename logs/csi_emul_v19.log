@@ -1,0 +1,8 @@
+pearson {'none': (0.9157, 44.9), 'latest': (0.1976, 0.4), 'd20': (0.5325, 2.5), 'd50': (0.7406, 15.4), 'd100': (0.8538, 32.6), 'd20_s01': (0.7321, 2.8), 'd20_stale': (0.8461, 23.3)}
+litenp {'none': (0.9313, 61.1), 'latest': (0.4655, 0.4), 'd20': (0.5508, 3.0), 'd50': (0.7342, 20.0), 'd100': (0.8491, 41.5), 'd20_s01': (0.6678, 5.8), 'd20_stale': (0.8084, 34.2)}
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+fcn {'none': (0.9592, 60.6), 'latest': (0.1987, 0.4), 'd20': (0.5429, 2.7), 'd50': (0.8014, 19.2), 'd100': (0.9107, 41.9), 'd20_s01': (0.8163, 24.5), 'd20_stale': (0.9136, 39.8)}
+cnn {'none': (0.9705, 71.3), 'latest': (0.1988, 0.3), 'd20': (0.5564, 3.5), 'd50': (0.8261, 24.8), 'd100': (0.9276, 51.1), 'd20_s01': (0.7735, 10.2), 'd20_stale': (0.9178, 43.4)}
+dfm2i {'none': (0.9834, 81.8), 'latest': (0.2142, 0.3), 'd20': (0.5978, 5.8), 'd50': (0.8634, 33.1), 'd100': (0.95, 60.6), 'd20_s01': (0.8033, 18.2), 'd20_stale': (0.9303, 47.5)}
+dfm6c {'none': (0.982, 81.3), 'latest': (0.2065, 0.2), 'd20': (0.5789, 5.4), 'd50': (0.8538, 32.3), 'd100': (0.9459, 60.1), 'd20_s01': (0.7905, 16.1), 'd20_stale': (0.9245, 46.4)}

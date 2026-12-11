@@ -1,0 +1,30 @@
+\begin{tabular}{@{}l l c r r@{}}
+\toprule
+\multicolumn{5}{@{}l}{\emph{Cost on impostor-free streams}}\\
+Streams & Maintenance & $q$ & station-hours & solicitations per station-hour\\
+\midrule
+real, test & anchored & 1 & 0.26 & 0.0 (0)\\
+real, test & chain & 0.75 & 0.25 & 157.1 (40)\\
+real, test & chain & 0.5 & 0.25 & 174.8 (43)\\
+real, test & chain & 0.25 & 0.22 & 96.0 (21)\\
+real, test, 10\% loss & chain & 0.5 & 0.24 & 164.4 (40)\\
+real, test, 30\% loss & chain & 0.5 & 0.23 & 85.3 (20)\\
+real, test, bursty loss & chain & 0.5 & 0.24 & 239.0 (58)\\
+simulated, receiver A & chain & 0.75 & 6.0 & 0.00 (0)\\
+simulated, receiver A & chain & 0.5 & 6.0 & 0.00 (0)\\
+simulated, receiver A & chain & 0.25 & 6.0 & 0.50 (3)\\
+simulated, receiver A & anchored & 0.5 & 6.0 & 0.00 (0)\\
+simulated, receiver B & chain & 0.75 & 6.0 & 0.00 (0)\\
+simulated, receiver B & chain & 0.5 & 6.0 & 0.00 (0)\\
+simulated, receiver B & chain & 0.25 & 6.0 & 0.50 (3)\\
+simulated, receiver B & anchored & 0.5 & 6.0 & 0.00 (0)\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Jamming of the station (3\,s, five onsets per attacked test stream)}}\\
+Maintenance & $q$ & median $T_{\rm s}$ (ms) & onset to solicitation, median / max (ms) & impostor frames before, median / max\\
+\midrule
+anchored & 1 & 114 & 172 / 811 & 1 / 2\\
+chain & 0.75 & 154 & 209 / 811 & 1 / 3\\
+chain & 0.5 & 234 & 271 / 811 & 2 / 4\\
+chain & 0.25 & 479 & 498 / 2521 & 4 / 7\\
+\bottomrule
+\end{tabular}

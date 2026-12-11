@@ -1,0 +1,6 @@
+dfm 0.01 confirm 169s
+dfm 0.05 confirm 142s
+dfm_csi 0.01 confirm 135s
+dfm_csi 0.05 confirm 127s
+pearson 0.01 confirm 3s
+pearson 0.05 confirm 3s

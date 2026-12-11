@@ -1,0 +1,13 @@
+/home/claude/work/cost_v4.py:56: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(Wrap(model).eval(), (x, c), path, input_names=['rel', 'ctx'], output_names=['s'], opset_version=17, dynamo=False)
+dfm5 {'params': 66165, 'macs': 194728, 'eager_us': 911.6820001509041, 'onnx_us': 64.66699960583355, 'max_abs_diff': 7.450580596923828e-09}
+dfm5c {'params': 66038, 'macs': 194584, 'eager_us': 1055.5190001468873, 'onnx_us': 65.42000119225122, 'max_abs_diff': 0.0}
+mlp_ctx_adv {'params': 140801, 'macs': 138880, 'eager_us': 81.63650090864394, 'onnx_us': 29.725999411311932, 'max_abs_diff': 0.0}
+dfm3_csi {'params': 54468, 'macs': 183416, 'eager_us': 952.9500002827263, 'onnx_us': 56.218499594251625, 'max_abs_diff': 0.0}
+mlp_ctx_aca {'params': 29057, 'macs': 28480, 'eager_us': 52.1455003763549, 'onnx_us': 10.7769992609974, 'max_abs_diff': 0.0}
+cnn {'params': 56100, 'macs': 481440, 'eager_us': 163.88700169045478, 'onnx_us': 32.03399683116004, 'max_abs_diff': 2.9802322387695312e-08}
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+fcn {'params': 264708, 'macs': 26843136, 'eager_us': 1170.7189987646416, 'onnx_us': 611.7569992056815, 'max_abs_diff': 1.1175870895385742e-08}
+litenp {'params': 4234, 'macs': 4233, 'eager_us': 37.06550160131883, 'onnx_us': 10.006999218603596, 'max_abs_diff': 4.172325134277344e-07}
+mlp {'params': 28417, 'macs': 27840, 'eager_us': 48.71350211033132, 'onnx_us': 7.172500772867352, 'max_abs_diff': 1.1175870895385742e-08}

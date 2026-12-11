@@ -1,0 +1,15 @@
+\begin{tabular}{@{}l cccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Receiver A (training receiver)} & \multicolumn{4}{c}{Receiver B (no retraining)}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Detector & AUC & e2e & $P_D^{\rm e2e}$ & $\Pmixed$ & AUC & e2e & $P_D^{\rm e2e}$ & $\Pmixed$\\
+\midrule
+\textbf{DeltaFiLM-C} & 0.9919 & 0.9868 & 85.5 & 0.865 & 0.9862 & 0.9803 & 78.1 & 0.853\\
+\textbf{Pair-MLP-C} & 0.9929 & \textbf{0.9900} & \textbf{86.4} & 0.862 & 0.9852 & 0.9812 & 77.3 & 0.841\\
+\textbf{DeltaFiLM} & 0.9928 & 0.9876 & 85.5 & \textbf{0.865} & 0.9885 & \textbf{0.9814} & \textbf{79.1} & \textbf{0.857}\\
+Pair-MLP+ctx, adv.\ ACA & \textbf{0.9942} & 0.9891 & 85.9 & 0.864 & \textbf{0.9889} & 0.9803 & 77.2 & 0.846\\
+Pair-MLP+ctx, conv. & 0.9933 & 0.9778 & 78.0 & 0.865 & 0.9865 & 0.9618 & 68.1 & 0.844\\
+DeltaFiLM-CSI (power-blind) & 0.9880 & 0.9806 & 84.1 & 0.838 & 0.9797 & 0.9729 & 77.3 & 0.830\\
+CNN-Siamese~\cite{guo2025synthetic} (power-blind) & 0.9856 & 0.9808 & 80.5 & 0.838 & 0.9721 & 0.9651 & 69.9 & 0.818\\
+\bottomrule
+\end{tabular}

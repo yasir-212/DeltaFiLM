@@ -1,0 +1,15 @@
+\begin{tabular}{@{}l cccc c ccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Benchmark: $\Delta$AUC under C2$^\star$} & Closed loop & \multicolumn{3}{c}{External, Arm A: $\Delta$AUC, clean}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-6}\cmidrule(l){7-9}
+Detector & mean [two-way CI] & $p$ & wins & LOEO min & $P_D$, equal 1\% FAR & mean [two-way CI] & LORO min & LOTO min\\
+\midrule
+\textbf{DeltaFiLM-C} & -- & -- & -- & -- & \textbf{78.3} & -- & -- & --\\
+Pearson & +.067 [+.023, +.111] & 0.016 & 28/28 & +.059 & 43.8 & +.041 [+.007, +.076] & +.037 & +.018\\
+NP, age-whitened & +.049 [+.019, +.078] & 0.014 & 28/28 & +.042 & 47.8 & +.043 [+.005, +.081] & +.040 & +.016\\
+NeuralPred & +.043 [+.014, +.071] & 0.017 & 28/28 & +.037 & 55.1 & +.058 [+.015, +.102] & +.057 & +.029\\
+LiteNP-Net & +.051 [+.030, +.073] & 0.005 & 28/28 & +.048 & 55.6 & +.141 [+.072, +.210] & +.095 & +.118\\
+FCN-Siamese & +.023 [+.007, +.039] & 0.019 & 28/28 & +.021 & 54.2 & +.020 [$-$.003, +.042] & +.013 & +.008\\
+CNN-Siamese & +.012 [+.000, +.024] & 0.048 & 28/28 & +.009 & 60.3 & +.029 [$-$.005, +.062] & +.025 & +.009\\
+\bottomrule
+\end{tabular}

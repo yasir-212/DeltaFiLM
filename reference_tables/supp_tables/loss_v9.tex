@@ -1,0 +1,12 @@
+\begin{tabular}{@{}l l c c cc c cc cc ccc@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Impostor-free streams} & \multicolumn{4}{c}{Impostor frames (\%)} & \multicolumn{3}{c}{Station alerts under C2$^\star$}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-11}\cmidrule(l){12-14}
+Detector & Maintenance & $q$ & $k_b$ & FAR (\%) & abstain (\%) & false alerts & $P_D$ clean & $P_D$ C2$^\star$ & abstain & captured & streams & delay (s) & coverage (\%)\\
+\midrule
+DeltaFiLM-C, no loss & chain & 0.5 & 5 & 0.51 & 7.0 & 0 & 81.8 & 78.1 & 5.9 & 3.6 & 28/28 & 0.61 & 87.8\\
+DeltaFiLM-C, 10\% random loss & chain & 0.5 & 5 & 0.44 & 22.4 & 0 & 79.8 & 76.2 & 16.9 & 3.7 & 28/28 & 0.79 & 74.2\\
+DeltaFiLM-C, 30\% random loss & chain & 0.5 & 5 & 0.41 & 47.0 & 0 & 77.2 & 73.2 & 36.5 & 3.3 & 28/28 & 1.63 & 43.1\\
+DeltaFiLM-C, bursty loss (10\%) & chain & 0.5 & 5 & 0.50 & 11.7 & 0 & 82.0 & 78.3 & 9.6 & 3.5 & 28/28 & 0.70 & 84.2\\
+\bottomrule
+\end{tabular}

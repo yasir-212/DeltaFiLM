@@ -1,0 +1,11 @@
+/home/claude/work/cost_v3.py:56: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(Wrap(model).eval(), (x, c), path, input_names=['rel', 'ctx'], output_names=['s'], opset_version=17, dynamo=False)
+dfm4 {'params': 66165, 'macs': 194728, 'eager_us': 960.5459999875166, 'onnx_us': 60.737998865079135, 'max_abs_diff': 0.0}
+dfm3_csi {'params': 54468, 'macs': 183416, 'eager_us': 878.4434994595358, 'onnx_us': 53.504500101553276, 'max_abs_diff': 7.450580596923828e-09}
+mlp_ctx_aca {'params': 29057, 'macs': 28480, 'eager_us': 51.10600068292115, 'onnx_us': 10.698000551201403, 'max_abs_diff': 1.4901161193847656e-08}
+cnn {'params': 56100, 'macs': 481440, 'eager_us': 156.09000001859386, 'onnx_us': 24.16300048935227, 'max_abs_diff': 1.4901161193847656e-08}
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+fcn {'params': 264708, 'macs': 26843136, 'eager_us': 1184.8154990730109, 'onnx_us': 619.2565015226137, 'max_abs_diff': 0.0}
+litenp {'params': 4234, 'macs': 4233, 'eager_us': 36.430499676498584, 'onnx_us': 10.002997441915795, 'max_abs_diff': 2.384185791015625e-07}
+mlp {'params': 28417, 'macs': 27840, 'eager_us': 51.08050208946224, 'onnx_us': 12.906999472761527, 'max_abs_diff': 3.725290298461914e-09}

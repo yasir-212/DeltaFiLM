@@ -1,0 +1,37 @@
+{
+ "name": "Home/csi_app_home_training_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13",
+ "frames": 40051,
+ "span_h": 1.2295129075,
+ "q": {
+  "0.75": {
+   "kb": 4,
+   "hours": 1.2026290016666668,
+   "decisions": 7582,
+   "rejections": 95,
+   "unprot": 9971,
+   "abst": 2389,
+   "false_alerts": 0,
+   "false_alerts_plain": 2
+  },
+  "0.5": {
+   "kb": 5,
+   "hours": 1.201692751388889,
+   "decisions": 13894,
+   "rejections": 149,
+   "unprot": 19841,
+   "abst": 5947,
+   "false_alerts": 1,
+   "false_alerts_plain": 2
+  },
+  "0.25": {
+   "kb": 7,
+   "hours": 1.1986766855555555,
+   "decisions": 17018,
+   "rejections": 207,
+   "unprot": 29511,
+   "abst": 12493,
+   "false_alerts": 0,
+   "false_alerts_plain": 0
+  }
+ }
+}

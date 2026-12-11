@@ -1,0 +1,3 @@
+{'variant': 'certmlp_aux_cs', 'seed': 0, 'params': 140418, 'mix_clean': 0.9133, 'mix_adapt': 0.9031, 'mix_floor': 0.9016, 'short_clean': 0.9923, 'short_adapt': 0.9887, 'short_floor': 0.9882, 'sec': 20.6327}
+{'variant': 'certmlp_aux_cs', 'seed': 1, 'params': 140418, 'mix_clean': 0.9115, 'mix_adapt': 0.8996, 'mix_floor': 0.8988, 'short_clean': 0.9918, 'short_adapt': 0.9876, 'short_floor': 0.9871, 'sec': 20.9342}
+{'variant': 'cert_aux', 'seed': 0, 'params': 66038, 'mix_clean': 0.9077, 'mix_adapt': 0.8951, 'mix_floor': 0.8937, 'short_clean': 0.9933, 'short_adapt': 0.9896, 'short_floor': 0.9895, 'sec': 101.8359}

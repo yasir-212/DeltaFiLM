@@ -1,0 +1,86 @@
+{
+ "files": 3,
+ "rows": 608185,
+ "drop_csi": 1,
+ "kept": 608184,
+ "recordings": 3,
+ "transmitters": 24,
+ "streams": 24,
+ "groups": 3,
+ "pairs_mixed": {
+  "Home/csi_app_home_test_s00.csv|74:EB:80:A6:41:0A->8C:15:C7:4E:17:90": [
+   807,
+   807
+  ],
+  "Home/csi_app_home_test_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": [
+   1066,
+   1066
+  ],
+  "Home/csi_app_home_test_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": [
+   77,
+   77
+  ],
+  "Home/csi_app_home_training_s00.csv|82:E7:FB:7D:98:CA->8C:15:C7:4E:17:90": [
+   1063,
+   1063
+  ],
+  "Home/csi_app_home_training_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": [
+   1144,
+   1144
+  ],
+  "Home/csi_app_home_training_s00.csv|9C:E0:63:ED:B5:61->AC:74:B1:89:60:39": [
+   189,
+   189
+  ],
+  "Home/csi_app_home_training_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": [
+   643,
+   643
+  ],
+  "Home/csi_app_home_training_s01.csv|82:E7:FB:7D:98:CA->8C:15:C7:4E:17:90": [
+   169,
+   169
+  ],
+  "Home/csi_app_home_training_s01.csv|8C:15:C7:4E:17:90->A4:77:33:A2:AB:22": [
+   1228,
+   1228
+  ],
+  "Home/csi_app_home_training_s01.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": [
+   154,
+   154
+  ]
+ },
+ "pairs_short": {
+  "Home/csi_app_home_test_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": [
+   157,
+   157
+  ],
+  "Home/csi_app_home_training_s00.csv|82:E7:FB:7D:98:CA->8C:15:C7:4E:17:90": [
+   93,
+   93
+  ],
+  "Home/csi_app_home_training_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": [
+   146,
+   146
+  ],
+  "Home/csi_app_home_training_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": [
+   60,
+   60
+  ],
+  "Home/csi_app_home_training_s01.csv|8C:15:C7:4E:17:90->A4:77:33:A2:AB:22": [
+   136,
+   136
+  ]
+ },
+ "arm_B": "run",
+ "split": {
+  "test": [
+   "Home/csi_app_home_training_s01.csv"
+  ],
+  "val": [
+   "Home/csi_app_home_test_s00.csv"
+  ],
+  "train": [
+   "Home/csi_app_home_training_s00.csv"
+  ]
+ }
+}

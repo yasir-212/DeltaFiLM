@@ -1,0 +1,378 @@
+{
+ "frozen_note": "All choices selected on validation blocks of the training captures (res/sweep1.csv). Test files not used for any choice.",
+ "regime_primary": "HY",
+ "regime_secondary": "AG",
+ "test_protocols": {
+  "short": "age-matched reference/probe, ages [5,15) ms, 1 ms bins",
+  "mixed": "age-matched, ages [5,100] ms",
+  "legacy": "source consecutive-pair protocol (timing-confounded)",
+  "wide": "age-matched [5,400] ms, K=40 (aging curve)"
+ },
+ "calibration": "thresholds = (1-FAR) quantile of legitimate validation pair scores in the protocol's age range; no attacker data",
+ "methods": {
+  "dfm": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_csi": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_concat": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "concat"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_film": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_film3": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0,
+    1,
+    2
+   ],
+   "max_steps": 120
+  },
+  "dfm_age": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0
+   ],
+   "max_steps": 120
+  },
+  "dfm_norel": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "rel_mode": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_diffonly": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "emb_mode": "diff"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_stdconv": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "standard_conv": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "cnn": {
+   "arch": "cnn",
+   "kw": {
+    "channels": [
+     16,
+     32
+    ],
+    "embed": 32
+   },
+   "loss": "contrastive",
+   "max_steps": 120
+  },
+  "fcn": {
+   "arch": "fcn",
+   "kw": {},
+   "loss": "contrastive",
+   "max_steps": 120
+  },
+  "litenp": {
+   "arch": "litenp",
+   "kw": {},
+   "max_steps": 120
+  },
+  "mlp": {
+   "arch": "mlp",
+   "kw": {},
+   "max_steps": 120
+  },
+  "mlp_ctx": {
+   "arch": "mlp",
+   "kw": {
+    "use_ctx": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm3": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "film_legacy": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120,
+   "forge_p": 0.5,
+   "robust": true,
+   "note": "v3.0 model; its FiLM layer never trained (zero-init deadlock), i.e. FiLM gate fixed at alpha=0. Kept only as the FiLM-disabled ablation of dfm4."
+  },
+  "dfm3_noaca": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm3_csi": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "none",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "mlp_ctx_aca": {
+   "arch": "mlp",
+   "kw": {
+    "use_ctx": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120,
+   "forge_p": 0.5,
+   "robust": true
+  },
+  "dfm4": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   }
+  },
+  "dfm4_noaca": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.0,
+   "robust": false,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   }
+  },
+  "dfm4_concat": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "concat",
+    "dense": 128
+   }
+  },
+  "dfm4_film": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "film",
+    "dense": 128,
+    "film_hidden": 32
+   }
+  },
+  "dfm4_norel": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "rel_mode": "none"
+   }
+  },
+  "dfm4_diff": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "emb_mode": "diff"
+   }
+  },
+  "dfm4_nodense": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split"
+   }
+  },
+  "dfm4_std": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "standard_conv": true
+   }
+  }
+ },
+ "revision": "v2.1 (14:35, before any DeltaFiLM test scores existed): on validation, the gradient-boosting baseline with SNR/dRSSI context (0.9165) exceeded the v2.0 FiLM-only context design (0.8845). Context fusion was revised on validation only (res/val_v21.csv): FiLM on nuisance state (age, SNR_ref, SNR_probe) + direct evidence path (all 5 ctx incl. dRSSI, |dRSSI|). Baseline test scores (cnn, litenp, classical, gbdt) existed on disk but were not inspected before this freeze.",
+ "revision_v3": "v3 (Nov 20, ~24:00, before any v3 test score existed): after the v2.1 test evaluation showed that power evidence is removed by a power-matching impostor, capability-aware training (C2 forging augmentation, p=0.5, model selection on mean of clean and forged validation AUC) and a dense pair branch were evaluated on validation only (res/val_v3.csv). Rejected on validation: history-aware references (residual label leak), min-p OR-fusion (worse clean and forged AUC). FCN-Siamese retrained with the full 40-epoch budget because it was still improving at the 15-epoch cap.",
+ "revision_v3_1": "v3.1 (2026-11-21, before any v3.1 score existed): code audit found that GatedFiLM initialised both its gate alpha and its output layer to zero, so both gradients are identically zero and FiLM stayed the identity in every checkpoint trained up to v3.0 (verified: alpha=0 and output weights=0 in all saved DeltaFiLM checkpoints). Fix: output layer N(0,0.01^2), alpha=0. Pre-registered decision (made before training): the main model is dfm4 = the v3.0 recipe with the fix, i.e. the architecture described in the paper, whatever its validation or test result; v3.0 dfm3 becomes the 'FiLM disabled (alpha fixed at 0)' ablation. All v2 ablations that used FiLM (dfm_film, dfm_film3, dfm_age, dfm, dfm_norel, dfm_diffonly, dfm_stdconv) are withdrawn and replaced by the dfm4_* ablations (3 seeds, same recipe). No other setting changed. Addendum (after all v3.1 runs): dfm3 kw gained film_legacy=True so that re-running it with the fixed code reproduces the FiLM-disabled ablation; stored dfm3 checkpoints are unaffected (their FiLM output weights are exactly zero)."
+}

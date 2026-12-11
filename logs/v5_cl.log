@@ -1,0 +1,10 @@
+dfm6c oracle 113s
+dfm6c naive 149s
+dfm6c guarded 116s
+dfm6c confirm 201s
+dfm6c aware 122s
+mlp6c oracle 17s
+mlp6c naive 18s
+mlp6c guarded 19s
+mlp6c confirm 31s
+mlp6c aware 22s

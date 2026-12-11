@@ -1,0 +1,843 @@
+{
+ "frozen_note": "All choices selected on validation blocks of the training captures (res/sweep1.csv). Test files not used for any choice.",
+ "regime_primary": "HY",
+ "regime_secondary": "AG",
+ "test_protocols": {
+  "short": "age-matched reference/probe, ages [5,15) ms, 1 ms bins",
+  "mixed": "age-matched, ages [5,100] ms",
+  "legacy": "source consecutive-pair protocol (timing-confounded)",
+  "wide": "age-matched [5,400] ms, K=40 (aging curve)"
+ },
+ "calibration": "thresholds = (1-FAR) quantile of legitimate validation pair scores in the protocol's age range; no attacker data",
+ "methods": {
+  "dfm": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_csi": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_concat": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "concat"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_film": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_film3": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0,
+    1,
+    2
+   ],
+   "max_steps": 120
+  },
+  "dfm_age": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0
+   ],
+   "max_steps": 120
+  },
+  "dfm_norel": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "rel_mode": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_diffonly": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "emb_mode": "diff"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_stdconv": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "standard_conv": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "cnn": {
+   "arch": "cnn",
+   "kw": {
+    "channels": [
+     16,
+     32
+    ],
+    "embed": 32
+   },
+   "loss": "contrastive",
+   "max_steps": 120
+  },
+  "fcn": {
+   "arch": "fcn",
+   "kw": {},
+   "loss": "contrastive",
+   "max_steps": 120
+  },
+  "litenp": {
+   "arch": "litenp",
+   "kw": {},
+   "max_steps": 120
+  },
+  "mlp": {
+   "arch": "mlp",
+   "kw": {},
+   "max_steps": 120
+  },
+  "mlp_ctx": {
+   "arch": "mlp",
+   "kw": {
+    "use_ctx": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm3": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "film_legacy": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120,
+   "forge_p": 0.5,
+   "robust": true,
+   "note": "v3.0 model; its FiLM layer never trained (zero-init deadlock), i.e. FiLM gate fixed at alpha=0. Kept only as the FiLM-disabled ablation of dfm4."
+  },
+  "dfm3_noaca": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm3_csi": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "none",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "mlp_ctx_aca": {
+   "arch": "mlp",
+   "kw": {
+    "use_ctx": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120,
+   "forge_p": 0.5,
+   "robust": true
+  },
+  "dfm4": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   }
+  },
+  "dfm4_noaca": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.0,
+   "robust": false,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   }
+  },
+  "dfm4_concat": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "concat",
+    "dense": 128
+   }
+  },
+  "dfm4_film": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "film",
+    "dense": 128,
+    "film_hidden": 32
+   }
+  },
+  "dfm4_norel": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "rel_mode": "none"
+   }
+  },
+  "dfm4_diff": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "emb_mode": "diff"
+   }
+  },
+  "dfm4_nodense": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split"
+   }
+  },
+  "dfm4_std": {
+   "arch": "deltafilm",
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "standard_conv": true
+   }
+  },
+  "dfm5": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm5c": {
+   "arch": "certfilm",
+   "kw": {
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm5_nofilm": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "film_legacy": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm5_concat": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "concat",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm5_nodense": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm5_diff": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "emb_mode": "diff"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm5_norel": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128,
+    "rel_mode": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm5_randaca": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": true,
+   "worst": 0,
+   "max_steps": 120
+  },
+  "dfm5_noaca": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.0,
+   "robust": false,
+   "worst": 0,
+   "max_steps": 120
+  },
+  "mlp_ctx_adv": {
+   "arch": "mlp",
+   "kw": {
+    "use_ctx": true,
+    "hidden": [
+     256,
+     256,
+     128
+    ]
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "adaptive",
+   "worst": 8,
+   "max_steps": 120
+  },
+  "dfm6c": {
+   "arch": "certfilm",
+   "kw": {
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "cert",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v5 DeltaFiLM-C: certified fusion; CSI term also trained as a stand-alone detector (aux=1); checkpoint = mean(clean, certified AUC floor) on surrogate validation. Selected on real validation (val_v5.csv)."
+  },
+  "mlp6c": {
+   "arch": "certmlp",
+   "kw": {
+    "hidden": [
+     256,
+     256,
+     128
+    ]
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "cert",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v5 Pair-MLP-C: certified fusion with a pair-MLP CSI term; best certified variant on real validation (val_v5.csv, mean of clean and certified-floor AUC over both age ranges)."
+  },
+  "dfm6c_nofilm": {
+   "arch": "certfilm",
+   "kw": {
+    "dense": 128,
+    "csi_ctx": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "cert",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v7 ablation of DeltaFiLM-C: attacker-independent state enters the certified CSI term via 'none' instead of gated FiLM; all else identical to dfm6c. Fixed by definition (no selection); scored once."
+  },
+  "dfm6c_late": {
+   "arch": "certfilm",
+   "kw": {
+    "dense": 128,
+    "csi_ctx": "concat"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "cert",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v7 ablation of DeltaFiLM-C: attacker-independent state enters the certified CSI term via 'concat' instead of gated FiLM; all else identical to dfm6c. Fixed by definition (no selection); scored once."
+  },
+  "dfm2i": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film",
+    "dense": 128,
+    "film_hidden": 32
+   },
+   "ctx": [
+    0,
+    1
+   ],
+   "max_steps": 120,
+   "note": "v8 attacker-independent baseline (DeltaFiLM-I): exactly the CSI term of DeltaFiLM-C (FiLM by reference age and reference SNR, same width) trained stand-alone without any power evidence, same data, epochs, step budget and seeds; checkpoint by clean validation AUC (no attacker-controlled input, so C2* cannot change its score). Fixed by definition; scored once."
+  },
+  "cnn_tuned": {
+   "arch": "cnn",
+   "kw": {
+    "channels": [
+     64,
+     128
+    ],
+    "embed": 64
+   },
+   "loss": "contrastive",
+   "max_steps": 120,
+   "note": "v19 tuned CNN-Siamese: best of 5 variants (published first) on real validation pairs (res/val_v19_bl.csv, mean of short and mixed clean AUC, seeds 0-1); same selection data and criterion family as our certified variants."
+  },
+  "litenp_tuned": {
+   "arch": "litenp",
+   "kw": {
+    "latent": 32
+   },
+   "max_steps": 120,
+   "note": "v19 tuned LiteNP-Net: best of 3 latent ranks (8 published, 16, 32) on real validation pairs (res/val_v19_bl.csv)."
+  },
+  "fcn_tuned": {
+   "arch": "fcn",
+   "kw": {},
+   "loss": "bce",
+   "max_steps": 120,
+   "note": "v19 tuned FCN-Siamese: best of 3 variants (published contrastive, half width, BCE loss) on real validation pairs (res/val_v19_bl.csv, one seed each; seed 0 of the published configuration from the first run)."
+  },
+  "dfm7c": {
+   "arch": "certfilm",
+   "kw": {
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "cert",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v20 hardened DeltaFiLM-C (exploratory, added after the pre-registered external run): the dfm6c recipe plus receiver-shift augmentation and capability-aware training of the CSI term for timing and over-the-air power (train_v20.py, benchmark training captures only; one configuration, no tuning on test or external data).",
+   "trainer": "train_v20.py"
+  },
+  "dfm7c_rsa": {
+   "arch": "certfilm",
+   "kw": {
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "cert",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v20 ablation: dfm6c recipe + receiver-shift augmentation only (train_v20.py).",
+   "trainer": "train_v20.py"
+  },
+  "dfm7c_cap": {
+   "arch": "certfilm",
+   "kw": {
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "cert",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v20 DeltaFiLM-C+ (exploratory, added after the pre-registered external run): the dfm6c recipe plus capability-aware training of the CSI term for timing and over-the-air power (train_v20.py, tag dfm7c_cap, benchmark training captures only). Selected among dfm7c (both additions), dfm7c_rsa (receiver-shift augmentation only) and dfm7c_cap by the mean of clean AUC, certified AUC floor and worst-age AUC on real validation pairs (seeds 0 and 1; res/val_v20.json). Scored once on test and external data.",
+   "trainer": "train_v20.py"
+  },
+  "dfmM3": {
+   "arch": "monofilm",
+   "kw": {
+    "dense": 128,
+    "lift": 3
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "mono",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v21 review P1-1 baseline: fusion monotone non-decreasing in the evidence (lift=3); certificate at the box corner of E; trained like dfm6c (adv. ACA, aux loss on the certified score, checkpoint = mean(clean, certified floor) on surrogate validation). Script train_mono_v21.py."
+  },
+  "dfmM5": {
+   "arch": "monofilm",
+   "kw": {
+    "dense": 128,
+    "lift": 5
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "worst": 8,
+   "robust": "mono",
+   "aux": 1.0,
+   "max_steps": 120,
+   "note": "v21 review P1-1 baseline: fusion monotone non-decreasing in the evidence (lift=5); certificate at the box corner of E; trained like dfm6c (adv. ACA, aux loss on the certified score, checkpoint = mean(clean, certified floor) on surrogate validation). Script train_mono_v21.py."
+  },
+  "dfmB": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "ibp",
+   "worst": 8,
+   "max_steps": 120,
+   "note": "v26 (round-3 review P2-1/P2-4): DeltaFiLM certified by interval bound propagation over the x-ball (eps=0.01) x evidence box; train_ibp_v26.py; aux 1.0, ramp 10 epochs, selection mean(clean, IBP floor) on surrogate validation",
+   "certificate": {
+    "type": "ibp",
+    "eps": 0.01,
+    "box": "legit evidence + 19-point power grid"
+   },
+   "aux": 1.0
+  },
+  "dfmBe": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "dense": 128
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "forge_p": 0.5,
+   "robust": "ibp",
+   "worst": 8,
+   "max_steps": 120,
+   "note": "v26 (round-3 review P2-1/P2-4): DeltaFiLM certified by interval bound propagation over the x-ball (eps=0.0) x evidence box; train_ibp_v26.py; aux 1.0, ramp 10 epochs, selection mean(clean, IBP floor) on surrogate validation",
+   "certificate": {
+    "type": "ibp",
+    "eps": 0.0,
+    "box": "legit evidence + 19-point power grid"
+   },
+   "aux": 1.0
+  }
+ },
+ "revision": "v2.1 (14:35, before any DeltaFiLM test scores existed): on validation, the gradient-boosting baseline with SNR/dRSSI context (0.9165) exceeded the v2.0 FiLM-only context design (0.8845). Context fusion was revised on validation only (res/val_v21.csv): FiLM on nuisance state (age, SNR_ref, SNR_probe) + direct evidence path (all 5 ctx incl. dRSSI, |dRSSI|). Baseline test scores (cnn, litenp, classical, gbdt) existed on disk but were not inspected before this freeze.",
+ "revision_v3": "v3 (Nov 20, ~24:00, before any v3 test score existed): after the v2.1 test evaluation showed that power evidence is removed by a power-matching impostor, capability-aware training (C2 forging augmentation, p=0.5, model selection on mean of clean and forged validation AUC) and a dense pair branch were evaluated on validation only (res/val_v3.csv). Rejected on validation: history-aware references (residual label leak), min-p OR-fusion (worse clean and forged AUC). FCN-Siamese retrained with the full 40-epoch budget because it was still improving at the 15-epoch cap.",
+ "revision_v3_1": "v3.1 (2026-11-21, before any v3.1 score existed): code audit found that GatedFiLM initialised both its gate alpha and its output layer to zero, so both gradients are identically zero and FiLM stayed the identity in every checkpoint trained up to v3.0 (verified: alpha=0 and output weights=0 in all saved DeltaFiLM checkpoints). Fix: output layer N(0,0.01^2), alpha=0. Pre-registered decision (made before training): the main model is dfm4 = the v3.0 recipe with the fix, i.e. the architecture described in the paper, whatever its validation or test result; v3.0 dfm3 becomes the 'FiLM disabled (alpha fixed at 0)' ablation. All v2 ablations that used FiLM (dfm_film, dfm_film3, dfm_age, dfm, dfm_norel, dfm_diffonly, dfm_stdconv) are withdrawn and replaced by the dfm4_* ablations (3 seeds, same recipe). No other setting changed. Addendum (after all v3.1 runs): dfm3 kw gained film_legacy=True so that re-running it with the fixed code reproduces the FiLM-disabled ablation; stored dfm3 checkpoints are unaffected (their FiLM output weights are exactly zero).",
+ "revision_v4": "v4 (2026-11-23). Motivation: a detector-ADAPTIVE power-matching attack (attacker picks, per impostor pair, the power evidence minimising the detector score) exposes that random-forging ACA does not protect against an adaptive attacker. Design on VALIDATION only (res/val_v4.csv, val_v4_short.py): candidates dfm4 (v3.1), dfm4_adv (worst-of-8 forging + adaptive checkpoint selection), cert_aca / cert_adv (certified non-negative evidence fusion, class CertDeltaFiLM), cert_rich, cert_noaca. Pre-stated rule: main model = argmax of the mean of {clean, adaptive} x {short (5-15 ms), mixed (5-100 ms)} real-validation AUC. Result: dfm4_adv 0.9511 > dfm4 0.9494 > cert_adv 0.9490 > cert_aca 0.9473. Main model dfm5 = dfm4_adv recipe. The certified variant cert_adv (dfm5c) is reported as DeltaFiLM-C because it carries the provable floor (paper Theorem 2) and has the highest worst-case (adaptive, mixed) validation AUC. Controls receive the same adversarial recipe (mlp_ctx_adv) after a validation hyper-parameter search. All other settings unchanged. Addendum (before any v4 training on the full pipeline): a budget audit found that the v3.1 dfm4 family had no max_steps cap while every baseline (and dfm3) used 120 steps/epoch; v3.1 comparisons are therefore superseded. v4 applies the same budget to every learned model (max_steps=120, <=40 epochs). The design comparison was re-run under this cap on validation (res/val_v4_cap.csv): balanced criterion dfm4_adv 0.9496 (dense 128) > dfm_adv_d256 0.9472 > cert_adv 0.9471; Pair-MLP width search under the adversarial recipe: mlp_h3 [256,256,128] 0.9501 > mlp_h512 0.9494 > mlp_h256 > mlp_h128. Hence dfm5 = dfm4_adv (dense 128) and the control mlp_ctx_adv = mlp_h3, both with the adversarial recipe. GBDT models now early-stop on the surrogate validation pairs, like the neural models.",
+ "revision_v5": "v5 (2026-11-23): certified variants re-designed on validation only after the v4 review found that the v4 certified floor did not exceed a CSI-only detector on test. Rule fixed before training: maximise mean(clean AUC, certified AUC floor) over mixed and short validation ages. cert_adv .9450, cert_aux_cs .9463, certmlp_aux_cs .9481 (val_v5.csv). dfm6c and mlp6c are scored once on test.",
+ "revision_v7": "v7 (2026-11-25): certified-term conditioning ablations dfm6c_nofilm / dfm6c_late (fixed by definition); multi-frame alerting and session calibration (rule fixed a priori, checked on validation streams, scored once).",
+ "revision_v8": "Added dfm2i (attacker-independent baseline). Nothing else in the frozen configuration changed.",
+ "revision_v20": "v20 (2026-12-07): hardened certified variant DeltaFiLM-C+ (dfm7c_cap), selected on validation only; dfm6c stays the main pre-registered model.",
+ "revision_v26": "Round-3 review: IBP-certified DeltaFiLM (dfmB, joint x-ball eps=0.01 and evidence box; dfmBe, evidence box only), fixed before any run."
+}

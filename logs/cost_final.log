@@ -1,0 +1,14 @@
+/home/claude/work/cost_final.py:56: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(Wrap(model).eval(), (x, c), path, input_names=['rel', 'ctx'], output_names=['s'], opset_version=17, dynamo=False)
+dfm5 {'params': 66165, 'macs': 194728, 'eager_us': 733.0109997383261, 'onnx_us': 50.14350017518154, 'max_abs_diff': 7.450580596923828e-09}
+dfm6c {'params': 66038, 'macs': 194584, 'eager_us': 836.9964998564683, 'onnx_us': 53.37149968909216, 'max_abs_diff': 0.0}
+mlp6c {'params': 140418, 'macs': 138464, 'eager_us': 103.01499969500583, 'onnx_us': 20.965499516023556, 'max_abs_diff': 0.0}
+mlp_ctx_adv {'params': 140801, 'macs': 138880, 'eager_us': 65.21349951071898, 'onnx_us': 15.605999578838237, 'max_abs_diff': 1.1175870895385742e-08}
+dfm3_csi {'params': 54468, 'macs': 183416, 'eager_us': 854.3589997316303, 'onnx_us': 45.31800004770048, 'max_abs_diff': 0.0}
+mlp_ctx_aca {'params': 29057, 'macs': 28480, 'eager_us': 41.77349956080434, 'onnx_us': 9.076999958779197, 'max_abs_diff': 0.0}
+cnn {'params': 56100, 'macs': 481440, 'eager_us': 157.77549970152904, 'onnx_us': 28.072499844711274, 'max_abs_diff': 1.4901161193847656e-08}
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+fcn {'params': 264708, 'macs': 26843136, 'eager_us': 995.2665000128036, 'onnx_us': 481.2649999621499, 'max_abs_diff': 3.725290298461914e-09}
+litenp {'params': 4234, 'macs': 4233, 'eager_us': 30.668999897898175, 'onnx_us': 8.611999874119647, 'max_abs_diff': 2.384185791015625e-07}
+mlp {'params': 28417, 'macs': 27840, 'eager_us': 39.67850034314324, 'onnx_us': 10.8195004031586, 'max_abs_diff': 1.4901161193847656e-08}

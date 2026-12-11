@@ -1,0 +1,4 @@
+dfm5_s0 val 0.897 ep 24 303s
+dfm5_s1 val 0.901 ep 19 231s
+mlp_ctx_adv_s0 val 0.8948 ep 18 28s
+mlp_ctx_adv_s1 val 0.8928 ep 15 23s

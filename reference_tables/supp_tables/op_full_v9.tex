@@ -1,0 +1,47 @@
+\begin{tabular}{@{}l l c c cc c cc cc ccc@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Impostor-free streams} & \multicolumn{4}{c}{Impostor frames (\%)} & \multicolumn{3}{c}{Station alerts under C2$^\star$}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-11}\cmidrule(l){12-14}
+Detector & Maintenance & $q$ & $k_b$ & FAR (\%) & abstain (\%) & false alerts & $P_D$ clean & $P_D$ C2$^\star$ & abstain & captured & streams & delay (s) & coverage (\%)\\
+\midrule
+DeltaFiLM-C & anchored & 1 & 1 & -- & -- & 0 & 85.6 & 82.9 & 3.0 & 0.0 & 28/28 & 0.22 & 97.2\\
+DeltaFiLM-C & anchored & 0.75 & 4 & 0.75 & 26.1 & 0 & 80.9 & 77.7 & 12.7 & 0.0 & 28/28 & 0.79 & 74.9\\
+DeltaFiLM-C & anchored & 0.5 & 5 & 0.57 & 49.2 & 0 & 77.1 & 73.1 & 32.6 & 0.0 & 28/28 & 1.02 & 49.0\\
+DeltaFiLM-C & anchored & 0.25 & 7 & 0.36 & 74.4 & 0 & 75.4 & 71.2 & 61.7 & 0.0 & 14/28 & 8.88 & 1.2\\
+DeltaFiLM-C & chain & 0.75 & 4 & 0.65 & 4.8 & 0 & 83.6 & 80.5 & 3.8 & 1.8 & 28/28 & 0.57 & 85.6\\
+DeltaFiLM-C & chain & 0.5 & 5 & 0.51 & 7.0 & 0 & 81.8 & 78.1 & 5.9 & 3.6 & 28/28 & 0.61 & 87.8\\
+DeltaFiLM-C & chain & 0.25 & 7 & 0.33 & 12.9 & 0 & 80.8 & 77.0 & 12.1 & 7.2 & 28/28 & 0.94 & 64.0\\
+\addlinespace
+DeltaFiLM-I & anchored & 1 & 1 & -- & -- & 0 & 82.5 & 82.5 & 3.0 & 0.0 & 28/28 & 0.19 & 97.0\\
+DeltaFiLM-I & anchored & 0.75 & 4 & 0.54 & 26.1 & 0 & 76.9 & 76.9 & 12.7 & 0.0 & 28/28 & 0.81 & 76.5\\
+DeltaFiLM-I & anchored & 0.5 & 5 & 0.45 & 49.2 & 0 & 72.8 & 72.8 & 32.6 & 0.0 & 28/28 & 0.93 & 48.4\\
+DeltaFiLM-I & anchored & 0.25 & 6 & 0.20 & 74.4 & 0 & 68.3 & 68.3 & 61.7 & 0.0 & 18/28 & 6.01 & 3.9\\
+DeltaFiLM-I & chain & 0.75 & 4 & 0.51 & 4.8 & 0 & 79.1 & 79.1 & 3.9 & 2.0 & 28/28 & 0.64 & 84.8\\
+DeltaFiLM-I & chain & 0.5 & 5 & 0.35 & 6.9 & 0 & 76.7 & 76.7 & 5.8 & 3.9 & 28/28 & 0.59 & 85.0\\
+DeltaFiLM-I & chain & 0.25 & 7 & 0.19 & 12.7 & 0 & 73.2 & 73.2 & 11.9 & 8.7 & 28/28 & 1.07 & 56.2\\
+\addlinespace
+Pair-MLP+ctx, conv. & anchored & 1 & 1 & -- & -- & 0 & 81.2 & 57.6 & 3.0 & 0.0 & 28/28 & 0.19 & 89.2\\
+Pair-MLP+ctx, conv. & anchored & 0.75 & 4 & 0.60 & 26.1 & 0 & 75.7 & 49.4 & 12.7 & 0.0 & 27/28 & 1.59 & 39.3\\
+Pair-MLP+ctx, conv. & anchored & 0.5 & 5 & 0.34 & 49.2 & 0 & 69.2 & 40.8 & 32.6 & 0.0 & 26/28 & 3.94 & 13.5\\
+Pair-MLP+ctx, conv. & anchored & 0.25 & 6 & 0.19 & 74.4 & 0 & 64.5 & 34.7 & 61.7 & 0.0 & 8/28 & 19.79 & 0.7\\
+Pair-MLP+ctx, conv. & chain & 0.75 & 4 & 0.54 & 4.8 & 0 & 77.2 & 51.5 & 3.8 & 4.8 & 27/28 & 0.86 & 59.2\\
+Pair-MLP+ctx, conv. & chain & 0.5 & 5 & 0.29 & 6.8 & 0 & 72.5 & 44.4 & 5.8 & 8.5 & 27/28 & 0.95 & 57.9\\
+Pair-MLP+ctx, conv. & chain & 0.25 & 6 & 0.13 & 12.3 & 0 & 69.4 & 39.9 & 12.7 & 16.9 & 27/28 & 1.01 & 44.2\\
+\addlinespace
+DeltaFiLM-CSI & anchored & 1 & 1 & -- & -- & 0 & 57.4 & 57.4 & 3.0 & 0.0 & 28/28 & 0.20 & 88.1\\
+DeltaFiLM-CSI & anchored & 0.75 & 4 & 0.14 & 26.1 & 0 & 39.6 & 39.6 & 12.7 & 0.0 & 25/28 & 1.93 & 31.5\\
+DeltaFiLM-CSI & anchored & 0.5 & 5 & 0.04 & 49.2 & 0 & 21.0 & 21.0 & 32.6 & 0.0 & 15/28 & 11.09 & 4.8\\
+DeltaFiLM-CSI & anchored & 0.25 & 6 & 0.00 & 74.4 & 0 & 7.7 & 7.7 & 61.7 & 0.0 & 0/28 & nan & 0.0\\
+DeltaFiLM-CSI & chain & 0.75 & 4 & 0.14 & 4.7 & 0 & 39.7 & 39.7 & 3.8 & 6.1 & 27/28 & 1.49 & 39.3\\
+DeltaFiLM-CSI & chain & 0.5 & 5 & 0.03 & 6.7 & 0 & 20.9 & 20.9 & 5.7 & 13.1 & 19/28 & 4.57 & 13.2\\
+DeltaFiLM-CSI & chain & 0.25 & 6 & 0.00 & 12.0 & 0 & 7.0 & 7.0 & 11.4 & 31.1 & 10/28 & 27.44 & 1.2\\
+\addlinespace
+CNN-Siamese & anchored & 1 & 1 & -- & -- & 0 & 52.0 & 52.0 & 3.0 & 0.0 & 28/28 & 0.33 & 85.3\\
+CNN-Siamese & anchored & 0.75 & 4 & 0.26 & 26.1 & 0 & 36.4 & 36.4 & 12.7 & 0.0 & 25/28 & 2.04 & 27.2\\
+CNN-Siamese & anchored & 0.5 & 5 & 0.07 & 49.2 & 0 & 20.1 & 20.1 & 32.6 & 0.0 & 17/28 & 11.98 & 4.6\\
+CNN-Siamese & anchored & 0.25 & 6 & 0.00 & 74.4 & 0 & 6.8 & 6.8 & 61.7 & 0.0 & 1/28 & 30.52 & 0.0\\
+CNN-Siamese & chain & 0.75 & 4 & 0.22 & 4.7 & 0 & 36.4 & 36.4 & 3.8 & 6.5 & 26/28 & 1.81 & 32.8\\
+CNN-Siamese & chain & 0.5 & 5 & 0.05 & 6.7 & 0 & 20.1 & 20.1 & 5.7 & 13.3 & 22/28 & 9.47 & 13.0\\
+CNN-Siamese & chain & 0.25 & 6 & 0.00 & 12.0 & 0 & 6.4 & 6.4 & 11.4 & 31.5 & 6/28 & 29.79 & 1.0\\
+\bottomrule
+\end{tabular}

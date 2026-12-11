@@ -1,0 +1,8 @@
+cnn_s0 val 0.8587 ep 10 499s
+cnn_s1 val 0.8613 ep 9 73s
+cnn_s2 val 0.8614 ep 11 68s
+cnn_s3 val 0.8642 ep 8 55s
+cnn_s4 val 0.8609 ep 7 48s
+litenp_s0 val 0.8154 ep 34 23s
+litenp_s1 val 0.8208 ep 40 25s
+litenp_s2 val 0.8198 ep 30 21s

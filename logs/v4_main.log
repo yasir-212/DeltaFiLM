@@ -1,0 +1,15 @@
+dfm5_s0 val 0.8986 ep 21 255s
+dfm5_s1 val 0.8982 ep 17 212s
+dfm5_s2 val 0.8964 ep 17 218s
+dfm5_s3 val 0.8973 ep 18 226s
+dfm5_s4 val 0.8979 ep 15 184s
+dfm5c_s0 val 0.8971 ep 18 142s
+dfm5c_s1 val 0.8964 ep 19 145s
+dfm5c_s2 val 0.8991 ep 26 195s
+dfm5c_s3 val 0.9006 ep 20 150s
+dfm5c_s4 val 0.8979 ep 24 171s
+mlp_ctx_adv_s0 val 0.8944 ep 21 32s
+mlp_ctx_adv_s1 val 0.8933 ep 21 31s
+mlp_ctx_adv_s2 val 0.8961 ep 28 43s
+mlp_ctx_adv_s3 val 0.8966 ep 20 30s
+mlp_ctx_adv_s4 val 0.8945 ep 14 22s

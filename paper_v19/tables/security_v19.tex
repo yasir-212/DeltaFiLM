@@ -1,0 +1,26 @@
+\begin{tabular}{@{}l ccccccc cc@{}}
+\toprule
+ & \multicolumn{7}{c}{Mean AUC under attack} & \multicolumn{2}{c}{$P_D$ at 1\% FAR (\%)}\\
+\cmidrule(lr){2-8}\cmidrule(l){9-10}
+Detector & clean & C2$^\star$ & C2$^\star$+C4 & C1 & C3$^\dagger$ & C1--C4$^\dagger$ & signal & C2$^\star$ & signal\\
+\midrule
+Pearson~\cite{liu2018finegrained} & .916 & .916 & .913 & .851 & .911 & .807 & .917 & 44.9 & 45.3\\
+NP, age-whitened~\cite{xiao2008timevariant} & .934 & .934 & .931 & .882 & .924 & .836 & .933 & 49.7 & 47.2\\
+NeuralPred~\cite{guo2026consecutive,cheng2026apeg} & .940 & .940 & .938 & .887 & .933 & .843 & .939 & 53.6 & 51.9\\
+LiteNP-Net~\cite{guo2026litenp} & .931 & .931 & .913 & .879 & .926 & .837 & .933 & 61.1 & 60.1\\
+FCN-Siamese~\cite{zhang2025sliding} & .959 & .959 & .958 & .927 & .950 & .889 & .947 & 60.6 & 55.6\\
+CNN-Siamese~\cite{guo2025synthetic} & .971 & .971 & .969 & .939 & .966 & .910 & .966 & 71.3 & 66.8\\
+\addlinespace[2pt]
+DeltaFiLM-CSI & .981 & .981 & .977 & .962 & .976 & .942 & .975 & 77.7 & 73.4\\
+DeltaFiLM-I & .983 & \textbf{.983} & \textbf{.981} & .966 & .980 & \textbf{.949} & .978 & \textbf{81.8} & 76.6\\
+\addlinespace[2pt]
+Pair-MLP+ctx, conv. & .983 & .950 & .941 & .969 & .979 & .868 & .948 & 55.3 & 53.9\\
+DeltaFiLM, conv. & \textbf{.987} & .967 & .961 & \textbf{.975} & .983 & .904 & .964 & 68.9 & 67.5\\
+\addlinespace[2pt]
+Pair-MLP+ctx, adv.\ ACA & .986 & .979 & .975 & .974 & \textbf{.984} & .941 & .978 & 75.5 & 74.4\\
+DeltaFiLM, ACA & .986 & .980 & .977 & .970 & .981 & .935 & .978 & 80.0 & 78.4\\
+\addlinespace[2pt]
+Pair-MLP-C & .984 & .982 & .979 & .968 & .982 & \textbf{.949} & \textbf{.980} & 78.6 & 77.8\\
+\textbf{DeltaFiLM-C} & .986 & \textbf{.983} & .979 & .970 & .982 & .946 & \textbf{.980} & 81.6 & \textbf{79.7}\\
+\bottomrule
+\end{tabular}

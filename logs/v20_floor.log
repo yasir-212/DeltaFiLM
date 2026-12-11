@@ -1,0 +1,30 @@
+dfm7c_cap 1 3
+dfm7c_cap 1 6
+dfm7c_cap 1 9
+dfm7c_cap 1 12
+dfm7c_cap 1 18
+dfm7c_cap 1 24
+dfm7c_cap 1 36
+dfm7c_cap 2 3
+dfm7c_cap 2 6
+dfm7c_cap 2 9
+dfm7c_cap 2 12
+dfm7c_cap 2 18
+dfm7c_cap 2 24
+dfm7c_cap 2 36
+dfm7c_cap 3 3
+dfm7c_cap 3 6
+dfm7c_cap 3 9
+dfm7c_cap 3 12
+dfm7c_cap 3 18
+dfm7c_cap 3 24
+dfm7c_cap 3 36
+dfm7c_cap 4 3
+dfm7c_cap 4 6
+dfm7c_cap 4 9
+dfm7c_cap 4 12
+dfm7c_cap 4 18
+dfm7c_cap 4 24
+dfm7c_cap 4 36
+dfm6c {'adapt': [0.738, 0.8165, 0.8784, 0.9288, 0.9576], 'clean': [0.7815, 0.8482, 0.8991, 0.9399, 0.965], 'floor': [0.7327, 0.8135, 0.8756, 0.9273, 0.957], 'auc_clean': 0.9855, 'auc_adapt': 0.9826, 'auc_floor': 0.982}
+dfm7c_cap {'adapt': [0.7481, 0.8244, 0.8753, 0.9286, 0.9566], 'clean': [0.7834, 0.847, 0.8922, 0.9369, 0.9626], 'floor': [0.7344, 0.8154, 0.8698, 0.9229, 0.9533], 'auc_clean': 0.9843, 'auc_adapt': 0.9819, 'auc_floor': 0.9804}

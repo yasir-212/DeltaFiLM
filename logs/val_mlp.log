@@ -1,0 +1,4 @@
+{'variant': 'mlp_h128', 'seed': 0, 'val_clean': 0.9193994941050089, 'val_forged': 0.9014758091936046, 'val_adaptive': 0.885879458771276, 'sel_val': 0.8926541993885768, 'epochs': 10, 'params': 29057, 'sec': 22.426681995391846}
+{'variant': 'mlp_h256', 'seed': 0, 'val_clean': 0.9261298258345341, 'val_forged': 0.905712966692843, 'val_adaptive': 0.891070683006462, 'sel_val': 0.8927751272533551, 'epochs': 10, 'params': 74497, 'sec': 27.96401047706604}
+{'variant': 'mlp_h512', 'seed': 0, 'val_clean': 0.9294655776426902, 'val_forged': 0.9116956785568323, 'val_adaptive': 0.8965503050055709, 'sel_val': 0.8933754034910233, 'epochs': 12, 'params': 214529, 'sec': 54.25821232795715}
+{'variant': 'mlp_h3', 'seed': 0, 'val_clean': 0.9232704181113288, 'val_forged': 0.9079652872366464, 'val_adaptive': 0.8941901190790557, 'sel_val': 0.8949020488924325, 'epochs': 10, 'params': 140801, 'sec': 39.718310594558716}

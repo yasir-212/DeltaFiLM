@@ -1,0 +1,14 @@
+\begin{tabular}{@{}l l c c c c c@{}}
+\toprule
+ & & \multicolumn{4}{c}{Benchmark, power range of the attacker} & External\\
+\cmidrule(lr){3-6}\cmidrule(l){7-7}
+Certificate & Needs & $\pm9$\,dB & $\pm30$\,dB & $\pm60$\,dB & unbounded & $\pm9$\,dB\\
+\midrule
+\textbf{DeltaFiLM-C}, our floor & $\varphi\ge0$ only & \textbf{.9820} & \textbf{.9820} & \textbf{.9820} & \textbf{.9820} & \textbf{.956}\\
+DeltaFiLM-M, corner bound & $\mathbf{e}_{\rm lo}$ & .9764 & .9680 & .9533 & .2217 & .944\\
+DeltaFiLM-IBP, box only: box bound & box of $\mathcal{E}$ & .9800 & .9739 & .9576 & none & .952\\
+DeltaFiLM-IBP, CSI + box: box bound & box of $\mathcal{E}$ & .9781 & .9768 & .9722 & none & .941\\
+\quad CSI ball and box & box, $\epsilon$ & .9306 & -- & -- & none & .903\\
+\quad CSI ball only$^\dagger$ & $\epsilon$, $\mathbf{e}$ fixed & .9432 & -- & -- & -- & --\\
+\bottomrule
+\end{tabular}

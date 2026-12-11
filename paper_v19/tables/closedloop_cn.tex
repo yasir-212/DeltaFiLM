@@ -1,0 +1,26 @@
+\begin{tabular}{@{}l l r r r r r@{}}
+\toprule
+Detector & Policy & FAR (\%) & $P_D$ (\%) & Captures & Captured (\%) & Re-anch./s\\
+\midrule
+\textbf{DeltaFiLM} & oracle (genie) & 3.0 & 91.8 & 0 & 0.0 & 0.00\\
+ & naive & 11.4 & 89.3 & 849 & 3.5 & 0.00\\
+ & guarded & 12.1 & 62.0 & 11 & 0.1 & 6.84\\
+ & confirm-2 & 12.9 & 64.8 & 380 & 1.1 & 0.92\\
+ & age-aware mode & 5.6 & 80.9 & 485 & 2.3 & 0.86\\
+ & fresh mode & 9.0 & 90.2 & 812 & 2.7 & 0.35\\
+\midrule
+\textbf{DeltaFiLM-C} & oracle (genie) & 2.9 & 90.1 & 0 & 0.0 & 0.00\\
+ & naive & 10.8 & 87.6 & 1,007 & 3.6 & 0.00\\
+ & guarded & 9.9 & 56.9 & 16 & 0.1 & 6.94\\
+ & confirm-2 & 10.1 & 60.9 & 438 & 1.2 & 0.62\\
+ & age-aware mode & 5.9 & 77.6 & 592 & 2.8 & 0.58\\
+ & fresh mode & 5.5 & 89.5 & 903 & 1.8 & 1.23\\
+\midrule
+\textbf{Pair-MLP-C} & oracle (genie) & 4.2 & 93.1 & 0 & 0.0 & 0.00\\
+ & naive & 16.2 & 88.7 & 812 & 4.9 & 0.00\\
+ & guarded & 15.0 & 65.6 & 19 & 0.2 & 6.75\\
+ & confirm-2 & 15.0 & 68.1 & 288 & 0.8 & 1.14\\
+ & age-aware mode & 6.4 & 80.2 & 545 & 2.7 & 0.63\\
+ & fresh mode & 11.8 & 90.7 & 736 & 2.8 & 0.51\\
+\bottomrule
+\end{tabular}

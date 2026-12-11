@@ -1,0 +1,16 @@
+k_binom 7
+test cnn 1_3 tau=1.201 33s
+test cnn 1_6 tau=2.261 12s
+test cnn 1_9 tau=0.527 6s
+test cnn 1_12 tau=1.506 13s
+test cnn 1_18 tau=1.144 6s
+test cnn 1_24 tau=1.036 6s
+test cnn 1_36 tau=2.011 3s
+test cnn 2_3 tau=0.200 16s
+test cnn 2_6 tau=-0.627 7s
+test cnn 2_9 tau=-0.314 49s
+test cnn 2_12 tau=-0.990 50s
+test cnn 2_18 tau=-1.440 7s
+test cnn 2_24 tau=-0.539 6s
+test cnn 2_36 tau=-0.312 6s
+test cnn 3_3 tau=1.350 34s

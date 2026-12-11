@@ -1,0 +1,18 @@
+\begin{tabular}{@{}l l c c cc c cc cc ccc@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Impostor-free streams} & \multicolumn{4}{c}{Impostor frames (\%)} & \multicolumn{3}{c}{Station alerts under C2$^\star$}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-11}\cmidrule(l){12-14}
+Detector & Maintenance & $q$ & $k_b$ & FAR (\%) & abstain (\%) & false alerts & $P_D$ clean & $P_D$ C2$^\star$ & abstain & captured & streams & delay (s) & coverage (\%)\\
+\midrule
+DeltaFiLM-C & anchored & 1 & 1 & -- & -- & 0 & 85.6 & 82.9 & 3.0 & 0.0 & 28/28 & 0.22 & 97.2\\
+DeltaFiLM-C & chain & 0.75 & 4 & 0.65 & 4.8 & 0 & 83.6 & 80.5 & 3.8 & 1.8 & 28/28 & 0.57 & 85.6\\
+DeltaFiLM-C & chain & 0.5 & 5 & 0.51 & 7.0 & 0 & 81.8 & 78.1 & 5.9 & 3.6 & 28/28 & 0.61 & 87.8\\
+DeltaFiLM-C & chain & 0.25 & 7 & 0.33 & 12.9 & 0 & 80.8 & 77.0 & 12.1 & 7.2 & 28/28 & 0.94 & 64.0\\
+DeltaFiLM-C & anchored & 0.5 & 5 & 0.57 & 49.2 & 0 & 77.1 & 73.1 & 32.6 & 0.0 & 28/28 & 1.02 & 49.0\\
+\addlinespace
+DeltaFiLM-I & chain & 0.5 & 5 & 0.35 & 6.9 & 0 & 76.7 & 76.7 & 5.8 & 3.9 & 28/28 & 0.59 & 85.0\\
+Pair-MLP+ctx, conv. & chain & 0.5 & 5 & 0.29 & 6.8 & 0 & 72.5 & 44.4 & 5.8 & 8.5 & 27/28 & 0.95 & 57.9\\
+DeltaFiLM-CSI & chain & 0.5 & 5 & 0.03 & 6.7 & 0 & 20.9 & 20.9 & 5.7 & 13.1 & 19/28 & 4.57 & 13.2\\
+CNN-Siamese & chain & 0.5 & 5 & 0.05 & 6.7 & 0 & 20.1 & 20.1 & 5.7 & 13.3 & 22/28 & 9.47 & 13.0\\
+\bottomrule
+\end{tabular}

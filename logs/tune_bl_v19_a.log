@@ -1,0 +1,16 @@
+{'variant': 'litenp_pub', 'seed': 0, 'params': 4234, 'epochs': 34, 'mix_clean': 0.8397, 'short_clean': 0.9328, 'crit': 0.8862, 'sec': 16.2295}
+{'variant': 'litenp_pub', 'seed': 1, 'params': 4234, 'epochs': 40, 'mix_clean': 0.8412, 'short_clean': 0.935, 'crit': 0.8881, 'sec': 5.478}
+{'variant': 'litenp_l16', 'seed': 0, 'params': 5866, 'epochs': 34, 'mix_clean': 0.8461, 'short_clean': 0.9381, 'crit': 0.8921, 'sec': 4.5086}
+{'variant': 'litenp_l16', 'seed': 1, 'params': 5866, 'epochs': 40, 'mix_clean': 0.8458, 'short_clean': 0.9432, 'crit': 0.8945, 'sec': 5.3742}
+{'variant': 'litenp_l32', 'seed': 0, 'params': 9130, 'epochs': 34, 'mix_clean': 0.8525, 'short_clean': 0.9487, 'crit': 0.9006, 'sec': 4.701}
+{'variant': 'litenp_l32', 'seed': 1, 'params': 9130, 'epochs': 40, 'mix_clean': 0.8521, 'short_clean': 0.9478, 'crit': 0.9, 'sec': 5.8473}
+{'variant': 'cnn_pub', 'seed': 0, 'params': 56100, 'epochs': 8, 'mix_clean': 0.8704, 'short_clean': 0.9842, 'crit': 0.9273, 'sec': 15.6575}
+{'variant': 'cnn_pub', 'seed': 1, 'params': 56100, 'epochs': 9, 'mix_clean': 0.8768, 'short_clean': 0.9787, 'crit': 0.9277, 'sec': 19.1002}
+{'variant': 'cnn_w2', 'seed': 0, 'params': 119332, 'epochs': 10, 'mix_clean': 0.8737, 'short_clean': 0.9784, 'crit': 0.9261, 'sec': 53.0675}
+{'variant': 'cnn_w2', 'seed': 1, 'params': 119332, 'epochs': 10, 'mix_clean': 0.8856, 'short_clean': 0.9855, 'crit': 0.9355, 'sec': 54.3747}
+{'variant': 'cnn_w2e64', 'seed': 0, 'params': 223812, 'epochs': 7, 'mix_clean': 0.8715, 'short_clean': 0.9828, 'crit': 0.9271, 'sec': 41.3124}
+{'variant': 'cnn_w2e64', 'seed': 1, 'params': 223812, 'epochs': 10, 'mix_clean': 0.8808, 'short_clean': 0.9828, 'crit': 0.9318, 'sec': 56.0628}
+{'variant': 'cnn_w4e64', 'seed': 0, 'params': 476228, 'epochs': 11, 'mix_clean': 0.8796, 'short_clean': 0.9851, 'crit': 0.9324, 'sec': 254.9772}
+{'variant': 'cnn_w4e64', 'seed': 1, 'params': 476228, 'epochs': 10, 'mix_clean': 0.8825, 'short_clean': 0.9852, 'crit': 0.9339, 'sec': 173.0115}
+{'variant': 'cnn_bce', 'seed': 0, 'params': 56100, 'epochs': 8, 'mix_clean': 0.8732, 'short_clean': 0.9838, 'crit': 0.9285, 'sec': 18.6917}
+{'variant': 'cnn_bce', 'seed': 1, 'params': 56100, 'epochs': 9, 'mix_clean': 0.8742, 'short_clean': 0.9793, 'crit': 0.9268, 'sec': 18.0584}

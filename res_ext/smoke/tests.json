@@ -1,0 +1,537 @@
+{
+ "A|mixed": {
+  "wilcoxon": {
+   "auc|dfm6c_vs_pearson": {
+    "diff": 0.08927370570671465,
+    "p": 0.015625,
+    "wins": 7,
+    "n": 8,
+    "p_holm": 0.09375
+   },
+   "auc|dfm6c_vs_cnn": {
+    "diff": 0.034174115471940505,
+    "p": 0.0390625,
+    "wins": 6,
+    "n": 8,
+    "p_holm": 0.1171875
+   },
+   "auc|dfm6c_vs_dfm3_csi": {
+    "diff": 0.026765391886836465,
+    "p": 0.015625,
+    "wins": 7,
+    "n": 8,
+    "p_holm": 0.09375
+   },
+   "auc|dfm6c_vs_mlp_ctx": {
+    "diff": -0.00723839660114417,
+    "p": 0.7421875,
+    "wins": 3,
+    "n": 8,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.0032382730374082985,
+    "p": 0.640625,
+    "wins": 2,
+    "n": 8,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm5": {
+    "diff": -0.013239253076082425,
+    "p": 0.0078125,
+    "wins": 0,
+    "n": 8,
+    "p_holm": 0.0546875
+   },
+   "auc|dfm6c_vs_dfm2i": {
+    "diff": 0.008736367527664282,
+    "p": 0.0234375,
+    "wins": 7,
+    "n": 8,
+    "p_holm": 0.09375
+   },
+   "auc_c2|dfm6c_vs_pearson": {
+    "diff": 0.06783546535063788,
+    "p": 0.0390625,
+    "wins": 6,
+    "n": 8,
+    "p_holm": 0.15625
+   },
+   "auc_c2|dfm6c_vs_cnn": {
+    "diff": 0.012735875115863729,
+    "p": 0.640625,
+    "wins": 6,
+    "n": 8,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm3_csi": {
+    "diff": 0.005327151530759688,
+    "p": 0.7421875,
+    "wins": 6,
+    "n": 8,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx": {
+    "diff": 0.14623460924558845,
+    "p": 0.0078125,
+    "wins": 8,
+    "n": 8,
+    "p_holm": 0.0546875
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.08457655652209484,
+    "p": 0.0078125,
+    "wins": 8,
+    "n": 8,
+    "p_holm": 0.0546875
+   },
+   "auc_c2|dfm6c_vs_dfm5": {
+    "diff": 0.006391075084198658,
+    "p": 0.0234375,
+    "wins": 7,
+    "n": 8,
+    "p_holm": 0.1171875
+   },
+   "auc_c2|dfm6c_vs_dfm2i": {
+    "diff": -0.012701872828412494,
+    "p": 0.078125,
+    "wins": 2,
+    "n": 8,
+    "p_holm": 0.234375
+   }
+  },
+  "hypotheses": {
+   "H1": true,
+   "H2": true,
+   "H3": true
+  }
+ },
+ "A|short": {
+  "wilcoxon": {
+   "auc|dfm6c_vs_pearson": {
+    "diff": 0.062017518273204036,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc|dfm6c_vs_cnn": {
+    "diff": 0.010933098252943751,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc|dfm6c_vs_dfm3_csi": {
+    "diff": 0.0028127103998835667,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc|dfm6c_vs_mlp_ctx": {
+    "diff": 0.0031881879204312402,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.0014010721474102539,
+    "p": 0.25,
+    "wins": 3,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc|dfm6c_vs_dfm5": {
+    "diff": 0.0002806743637803477,
+    "p": 0.875,
+    "wins": 2,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc|dfm6c_vs_dfm2i": {
+    "diff": 0.0014213510984056599,
+    "p": 0.25,
+    "wins": 3,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc_c2|dfm6c_vs_pearson": {
+    "diff": 0.05954521725268094,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc_c2|dfm6c_vs_cnn": {
+    "diff": 0.008460797232420658,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc_c2|dfm6c_vs_dfm3_csi": {
+    "diff": 0.00034040937936047344,
+    "p": 0.875,
+    "wins": 2,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx": {
+    "diff": 0.030454771331606123,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.012107173237382557,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc_c2|dfm6c_vs_dfm5": {
+    "diff": 0.002720371769598634,
+    "p": 0.125,
+    "wins": 4,
+    "n": 4,
+    "p_holm": 0.875
+   },
+   "auc_c2|dfm6c_vs_dfm2i": {
+    "diff": -0.0010509499221174334,
+    "p": 0.25,
+    "wins": 1,
+    "n": 4,
+    "p_holm": 0.875
+   }
+  },
+  "hypotheses": {
+   "H1": true,
+   "H2": true,
+   "H3": true
+  }
+ },
+ "A_test|mixed": {
+  "wilcoxon": {
+   "auc|dfm6c_vs_pearson": {
+    "diff": 0.08694882545288374,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_cnn": {
+    "diff": 0.03799978494726208,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm3_csi": {
+    "diff": 0.03250329114059114,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_mlp_ctx": {
+    "diff": 0.019221778120506128,
+    "p": 1.0,
+    "wins": 1,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.03538526738931369,
+    "p": 1.0,
+    "wins": 1,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm5": {
+    "diff": -0.00926903769175047,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm2i": {
+    "diff": 0.012245916274749524,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_pearson": {
+    "diff": 0.07747084764263806,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_cnn": {
+    "diff": 0.02852180713701641,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm3_csi": {
+    "diff": 0.023025313330345465,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx": {
+    "diff": 0.1300195949534091,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.08781473284380209,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm5": {
+    "diff": 0.0006882776597595952,
+    "p": 1.0,
+    "wins": 1,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm2i": {
+    "diff": 0.0027679384645038496,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   }
+  },
+  "hypotheses": {
+   "H1": true,
+   "H2": true,
+   "H3": true
+  }
+ },
+ "A_test|short": {
+  "wilcoxon": {
+   "auc|dfm6c_vs_pearson": {
+    "diff": 0.03895806716119088,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_cnn": {
+    "diff": 0.006426269521939032,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm3_csi": {
+    "diff": 0.005720714707957653,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_mlp_ctx": {
+    "diff": 0.0002097595392920315,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.001067866745485646,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm5": {
+    "diff": 0.0014301786769894687,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm2i": {
+    "diff": 0.003451497873801279,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_pearson": {
+    "diff": 0.036078640758185676,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_cnn": {
+    "diff": 0.003546843118933829,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm3_csi": {
+    "diff": 0.0028412883049524496,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx": {
+    "diff": 0.012337674720162006,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx_aca": {
+    "diff": 0.00596861234530266,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm5": {
+    "diff": 0.0044049503251274436,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm2i": {
+    "diff": 0.0005720714707960761,
+    "p": 1.0,
+    "wins": 1,
+    "n": 1,
+    "p_holm": 1.0
+   }
+  },
+  "hypotheses": {
+   "H1": true,
+   "H2": true,
+   "H3": true
+  }
+ },
+ "B|mixed": {
+  "wilcoxon": {
+   "auc|dfm6c_vs_pearson": {
+    "diff": -0.0611846658827504,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_cnn": {
+    "diff": -0.054541878645904485,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm3_csi": {
+    "diff": 0.040674369015066936,
+    "p": 1.0,
+    "wins": 1,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_mlp_ctx": {
+    "diff": -0.011018206637825878,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_mlp_ctx_aca": {
+    "diff": -0.005172049636072151,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm5": {
+    "diff": 0.07496421333898046,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc|dfm6c_vs_dfm2i": {
+    "diff": 0.02487320071099186,
+    "p": 0.5,
+    "wins": 2,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_pearson": {
+    "diff": -0.35786741118796306,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_cnn": {
+    "diff": -0.3512246239511172,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm3_csi": {
+    "diff": -0.2560083762901457,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx": {
+    "diff": -0.08036982900157072,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_mlp_ctx_aca": {
+    "diff": -0.15884459118565647,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm5": {
+    "diff": 0.022092240964950327,
+    "p": 1.0,
+    "wins": 1,
+    "n": 2,
+    "p_holm": 1.0
+   },
+   "auc_c2|dfm6c_vs_dfm2i": {
+    "diff": -0.2718095445942208,
+    "p": 0.5,
+    "wins": 0,
+    "n": 2,
+    "p_holm": 1.0
+   }
+  },
+  "hypotheses": {
+   "H1": false,
+   "H2": false,
+   "H3": true
+  }
+ }
+}

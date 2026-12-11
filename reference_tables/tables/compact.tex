@@ -1,0 +1,19 @@
+\begin{tabular}{l cc cc c c}
+\toprule
+ & \multicolumn{2}{c}{Ensemble ($\Pshort$)} & \multicolumn{2}{c}{Session calibration ($\Pshort$)} & $\Pmixed$ & $\Pleg$\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & AUC & $P_D$/FAR @1\% & $P_D$/FAR @1\% & $P_D$/FAR @5\% & AUC & AUC\\
+\midrule
+CNN-Siamese~\cite{guo2025synthetic} & .9705 & 76.8/1.8 & 74.0/3.3 & 86.6/9.8 & .7739 & .960\\
+FCN-Siamese~\cite{zhang2025sliding} & .9592 & 66.0/1.4 & 62.2/2.2 & 82.0/7.6 & .7693 & .954\\
+NeuralPred~\cite{guo2026consecutive,cheng2026apeg} & .9399 & 61.0/1.8 & 67.0/4.3 & 82.4/13.2 & .7702 & .748\\
+DeltaFiLM-CSI (ours) & .9805 & 86.1/2.4 & 79.5/3.1 & 89.4/8.3 & .7938 & .968\\
+Pair-MLP+ctx & .9834 & 88.8/2.7 & 80.2/2.1 & 91.7/5.9 & .8374 & .986\\
+GBDT+ctx, ACA (ours) & .9789 & 85.3/2.5 & 78.8/2.1 & 89.6/5.8 & .8258 & .982\\
+Pair-MLP+ctx, ACA (ours) & .9855 & 89.6/2.5 & 82.5/2.2 & 92.8/\textbf{5.4} & \textbf{.8424} & \textbf{.989}\\
+Pair-MLP+ctx, adv.\ ACA (ours) & \textbf{.9865} & 89.6/2.1 & \textbf{83.6}/2.0 & 92.2/5.4 & .8404 & .987\\
+\textbf{DeltaFiLM (ours)} & .9859 & \textbf{91.2}/2.4 & 83.1/2.0 & 92.3/6.4 & .8362 & .986\\
+\textbf{DeltaFiLM-C (ours)} & .9855 & 90.1/2.1 & 83.0/2.1 & 92.0/6.6 & .8330 & .985\\
+\textbf{Pair-MLP-C (ours)} & .9844 & 90.7/2.7 & 82.7/2.2 & 91.4/5.5 & .8353 & .985\\
+\bottomrule
+\end{tabular}

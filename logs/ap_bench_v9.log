@@ -1,0 +1,6 @@
+{'N': 1, 'frames': 890, 'abstained': 38, 'sec': 0.105, 'us_per_frame': 118.175, 'offered_fps': 89.0, 'cpu_load': 0.011, 'batches': 822, 'mean_batch': 1.083}
+{'N': 8, 'frames': 7228, 'abstained': 210, 'sec': 0.544, 'us_per_frame': 75.249, 'offered_fps': 722.8, 'cpu_load': 0.054, 'batches': 2991, 'mean_batch': 2.417}
+{'N': 32, 'frames': 28089, 'abstained': 940, 'sec': 1.727, 'us_per_frame': 61.48, 'offered_fps': 2808.9, 'cpu_load': 0.173, 'batches': 4276, 'mean_batch': 6.569}
+{'N': 128, 'frames': 109697, 'abstained': 3724, 'sec': 5.723, 'us_per_frame': 52.174, 'offered_fps': 10969.7, 'cpu_load': 0.572, 'batches': 4780, 'mean_batch': 22.949}
+{'N': 256, 'frames': 87936, 'abstained': 2674, 'sec': 4.294, 'us_per_frame': 48.833, 'offered_fps': 21984.0, 'cpu_load': 1.074, 'batches': 1956, 'mean_batch': 44.957}
+{'N': 512, 'frames': 177239, 'abstained': 5168, 'sec': 8.202, 'us_per_frame': 46.279, 'offered_fps': 44309.75, 'cpu_load': 2.051, 'batches': 1978, 'mean_batch': 89.605}

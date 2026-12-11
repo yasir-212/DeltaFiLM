@@ -1,0 +1,18 @@
+\begin{tabular}{l r c c c c c}
+\toprule
+ & & \multicolumn{2}{c}{$\Pmixed$-val.} & \multicolumn{2}{c}{$\Pshort$-val.} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Design option (adversarial ACA unless stated) & Params & clean & C2$^\star$ & clean & C2$^\star$ & balanced\\
+\midrule
+DeltaFiLM, adversarial ACA (selected) & 66,165 & .9187 & .8941 & .9965 & .9891 & .9496\\
+DeltaFiLM, random ACA & 66,165 & .9205 & .8741 & .9950 & .9854 & .9438\\
+DeltaFiLM, dense branch 256 & 116,661 & .9147 & .8896 & -- & -- & --\\
+DeltaFiLM, dense branch 512 & 266,805 & .9150 & .8929 & -- & -- & --\\
+DeltaFiLM-C, adversarial ACA (selected) & 66,038 & .9105 & .8948 & .9938 & .9894 & .9471\\
+DeltaFiLM-C, dense branch 512 & 266,678 & .9101 & .8957 & -- & -- & --\\
+Pair-MLP+ctx, 128-64 & 29,057 & .9212 & .8881 & .9916 & .9817 & .9457\\
+Pair-MLP+ctx, 256-128 & 74,497 & .9236 & .8887 & .9932 & .9823 & .9469\\
+Pair-MLP+ctx, 512-256 & 214,529 & .9276 & .8956 & .9925 & .9819 & .9494\\
+Pair-MLP+ctx, 256-256-128 (selected) & 140,801 & .9249 & .8942 & .9945 & .9867 & .9501\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,327 @@
+== floor ablation Wed Nov 25 05:23:42 CST 2026
+dfm6c_nofilm 1 3
+dfm6c_nofilm 1 6
+dfm6c_nofilm 1 9
+dfm6c_nofilm 1 12
+dfm6c_nofilm 1 18
+dfm6c_nofilm 1 24
+dfm6c_nofilm 1 36
+dfm6c_nofilm 2 3
+dfm6c_nofilm 2 6
+dfm6c_nofilm 2 9
+dfm6c_nofilm 2 12
+dfm6c_nofilm 2 18
+dfm6c_nofilm 2 24
+dfm6c_nofilm 2 36
+dfm6c_nofilm 3 3
+dfm6c_nofilm 3 6
+dfm6c_nofilm 3 9
+dfm6c_nofilm 3 12
+dfm6c_nofilm 3 18
+dfm6c_nofilm 3 24
+dfm6c_nofilm 3 36
+dfm6c_nofilm 4 3
+dfm6c_nofilm 4 6
+dfm6c_nofilm 4 9
+dfm6c_nofilm 4 12
+dfm6c_nofilm 4 18
+dfm6c_nofilm 4 24
+dfm6c_nofilm 4 36
+dfm6c_late 1 3
+dfm6c_late 1 6
+dfm6c_late 1 9
+dfm6c_late 1 12
+dfm6c_late 1 18
+dfm6c_late 1 24
+dfm6c_late 1 36
+dfm6c_late 2 3
+dfm6c_late 2 6
+dfm6c_late 2 9
+dfm6c_late 2 12
+dfm6c_late 2 18
+dfm6c_late 2 24
+dfm6c_late 2 36
+dfm6c_late 3 3
+dfm6c_late 3 6
+dfm6c_late 3 9
+dfm6c_late 3 12
+dfm6c_late 3 18
+dfm6c_late 3 24
+dfm6c_late 3 36
+dfm6c_late 4 3
+dfm6c_late 4 6
+dfm6c_late 4 9
+dfm6c_late 4 12
+dfm6c_late 4 18
+dfm6c_late 4 24
+dfm6c_late 4 36
+== sigattack Wed Nov 25 05:25:31 CST 2026
+dfm6c 1 3
+dfm6c 1 6
+dfm6c 1 9
+dfm6c 1 12
+dfm6c 1 18
+dfm6c 1 24
+dfm6c 1 36
+dfm6c 2 3
+dfm6c 2 6
+dfm6c 2 9
+dfm6c 2 12
+dfm6c 2 18
+dfm6c 2 24
+dfm6c 2 36
+dfm6c 3 3
+dfm6c 3 6
+dfm6c 3 9
+dfm6c 3 12
+dfm6c 3 18
+dfm6c 3 24
+dfm6c 3 36
+dfm6c 4 3
+dfm6c 4 6
+dfm6c 4 9
+dfm6c 4 12
+dfm6c 4 18
+dfm6c 4 24
+dfm6c 4 36
+mlp6c 1 3
+mlp6c 1 6
+mlp6c 1 9
+mlp6c 1 12
+mlp6c 1 18
+mlp6c 1 24
+mlp6c 1 36
+mlp6c 2 3
+mlp6c 2 6
+mlp6c 2 9
+mlp6c 2 12
+mlp6c 2 18
+mlp6c 2 24
+mlp6c 2 36
+mlp6c 3 3
+mlp6c 3 6
+mlp6c 3 9
+mlp6c 3 12
+mlp6c 3 18
+mlp6c 3 24
+mlp6c 3 36
+mlp6c 4 3
+mlp6c 4 6
+mlp6c 4 9
+mlp6c 4 12
+mlp6c 4 18
+mlp6c 4 24
+mlp6c 4 36
+dfm5 1 3
+dfm5 1 6
+dfm5 1 9
+dfm5 1 12
+dfm5 1 18
+dfm5 1 24
+dfm5 1 36
+dfm5 2 3
+dfm5 2 6
+dfm5 2 9
+dfm5 2 12
+dfm5 2 18
+dfm5 2 24
+dfm5 2 36
+dfm5 3 3
+dfm5 3 6
+dfm5 3 9
+dfm5 3 12
+dfm5 3 18
+dfm5 3 24
+dfm5 3 36
+dfm5 4 3
+dfm5 4 6
+dfm5 4 9
+dfm5 4 12
+dfm5 4 18
+dfm5 4 24
+dfm5 4 36
+mlp_ctx_adv 1 3
+mlp_ctx_adv 1 6
+mlp_ctx_adv 1 9
+mlp_ctx_adv 1 12
+mlp_ctx_adv 1 18
+mlp_ctx_adv 1 24
+mlp_ctx_adv 1 36
+mlp_ctx_adv 2 3
+mlp_ctx_adv 2 6
+mlp_ctx_adv 2 9
+mlp_ctx_adv 2 12
+mlp_ctx_adv 2 18
+mlp_ctx_adv 2 24
+mlp_ctx_adv 2 36
+mlp_ctx_adv 3 3
+mlp_ctx_adv 3 6
+mlp_ctx_adv 3 9
+mlp_ctx_adv 3 12
+mlp_ctx_adv 3 18
+mlp_ctx_adv 3 24
+mlp_ctx_adv 3 36
+mlp_ctx_adv 4 3
+mlp_ctx_adv 4 6
+mlp_ctx_adv 4 9
+mlp_ctx_adv 4 12
+mlp_ctx_adv 4 18
+mlp_ctx_adv 4 24
+mlp_ctx_adv 4 36
+mlp_ctx 1 3
+mlp_ctx 1 6
+mlp_ctx 1 9
+mlp_ctx 1 12
+mlp_ctx 1 18
+mlp_ctx 1 24
+mlp_ctx 1 36
+mlp_ctx 2 3
+mlp_ctx 2 6
+mlp_ctx 2 9
+mlp_ctx 2 12
+mlp_ctx 2 18
+mlp_ctx 2 24
+mlp_ctx 2 36
+mlp_ctx 3 3
+mlp_ctx 3 6
+mlp_ctx 3 9
+mlp_ctx 3 12
+mlp_ctx 3 18
+mlp_ctx 3 24
+mlp_ctx 3 36
+mlp_ctx 4 3
+mlp_ctx 4 6
+mlp_ctx 4 9
+mlp_ctx 4 12
+mlp_ctx 4 18
+mlp_ctx 4 24
+mlp_ctx 4 36
+dfm3_csi 1 3
+dfm3_csi 1 6
+dfm3_csi 1 9
+dfm3_csi 1 12
+dfm3_csi 1 18
+dfm3_csi 1 24
+dfm3_csi 1 36
+dfm3_csi 2 3
+dfm3_csi 2 6
+dfm3_csi 2 9
+dfm3_csi 2 12
+dfm3_csi 2 18
+dfm3_csi 2 24
+dfm3_csi 2 36
+dfm3_csi 3 3
+dfm3_csi 3 6
+dfm3_csi 3 9
+dfm3_csi 3 12
+dfm3_csi 3 18
+dfm3_csi 3 24
+dfm3_csi 3 36
+dfm3_csi 4 3
+dfm3_csi 4 6
+dfm3_csi 4 9
+dfm3_csi 4 12
+dfm3_csi 4 18
+dfm3_csi 4 24
+dfm3_csi 4 36
+cnn 1 3
+cnn 1 6
+cnn 1 9
+cnn 1 12
+cnn 1 18
+cnn 1 24
+cnn 1 36
+cnn 2 3
+cnn 2 6
+cnn 2 9
+cnn 2 12
+cnn 2 18
+cnn 2 24
+cnn 2 36
+cnn 3 3
+cnn 3 6
+cnn 3 9
+cnn 3 12
+cnn 3 18
+cnn 3 24
+cnn 3 36
+cnn 4 3
+cnn 4 6
+cnn 4 9
+cnn 4 12
+cnn 4 18
+cnn 4 24
+cnn 4 36
+dfm6c {'auc_clean': 0.9855, 'auc_sig': 0.9617, 'clean': [0.7815, 0.8482, 0.8991, 0.9399, 0.965], 'sig': [0.6439, 0.7252, 0.7992, 0.8653, 0.9085], 'floor': [0.7327, 0.8135, 0.8756, 0.9273, 0.957], 'frac_sc_lowered': 0.5645, 'mean_sc_change': -1.0463, 'viol_vs_floor': [-0.0887, -0.0883, -0.0764, -0.0621, -0.0485]}
+mlp6c {'auc_clean': 0.9844, 'auc_sig': 0.9604, 'clean': [0.7408, 0.8195, 0.878, 0.9405, 0.9644], 'sig': [0.5952, 0.6924, 0.7718, 0.8635, 0.9121], 'floor': [0.6961, 0.7845, 0.8522, 0.927, 0.9571], 'frac_sc_lowered': 0.5903, 'mean_sc_change': -1.1166, 'viol_vs_floor': [-0.1009, -0.0922, -0.0804, -0.0635, -0.045]}
+dfm5 {'auc_clean': 0.9859, 'auc_sig': 0.9614, 'clean': [0.7854, 0.8521, 0.9034, 0.9445, 0.968], 'sig': [0.6433, 0.7243, 0.7959, 0.8693, 0.907]}
+mlp_ctx_adv {'auc_clean': 0.9865, 'auc_sig': 0.9611, 'clean': [0.7496, 0.8297, 0.8908, 0.9468, 0.9715], 'sig': [0.5781, 0.6825, 0.7685, 0.8571, 0.9107]}
+mlp_ctx {'auc_clean': 0.9834, 'auc_sig': 0.9313, 'clean': [0.7241, 0.8055, 0.8668, 0.9275, 0.96], 'sig': [0.3733, 0.4953, 0.5989, 0.7263, 0.8155]}
+dfm3_csi {'auc_clean': 0.9805, 'auc_sig': 0.9488, 'clean': [0.713, 0.7791, 0.8483, 0.9143, 0.9505], 'sig': [0.5596, 0.6386, 0.7289, 0.8145, 0.8787]}
+cnn {'auc_clean': 0.9705, 'auc_sig': 0.9374, 'clean': [0.6233, 0.7155, 0.7772, 0.8585, 0.9123], 'sig': [0.4283, 0.545, 0.6323, 0.751, 0.8349]}
+== lock design Wed Nov 25 05:29:08 CST 2026
+{'L': 2, 'FAR': np.float64(0.023791618810391584), 'PD': np.float64(0.9467182731736896), 'p_capture': 0.05439330543933055, 'reanchor_per_s': np.float64(0.7930065708605224)}
+{'L': 3, 'FAR': np.float64(0.030726471512368198), 'PD': np.float64(0.9467182731736896), 'p_capture': 0.05439330543933055, 'reanchor_per_s': np.float64(0.6758301545594314)}
+{'L': 5, 'FAR': np.float64(0.03952739837428943), 'PD': np.float64(0.9467182731736896), 'p_capture': 0.05439330543933055, 'reanchor_per_s': np.float64(0.5742314624905235)}
+{'L': 8, 'FAR': np.float64(0.05530664989877271), 'PD': np.float64(0.9475370728134177), 'p_capture': 0.0502092050209205, 'reanchor_per_s': np.float64(0.41642333765868705)}
+selected {'L': np.float64(8.0), 'FAR': np.float64(0.05530664989877271), 'PD': np.float64(0.9475370728134177), 'p_capture': np.float64(0.0502092050209205), 'reanchor_per_s': np.float64(0.41642333765868705)}
+{'L': 2, 'FAR': np.float64(0.03766331029194087), 'PD': np.float64(0.8453420258873464), 'p_capture': 0.15481171548117154, 'reanchor_per_s': np.float64(1.5150175887998267)}
+{'L': 3, 'FAR': np.float64(0.04704783545019317), 'PD': np.float64(0.8453420258873464), 'p_capture': 0.15481171548117154, 'reanchor_per_s': np.float64(1.2885926864343895)}
+{'L': 5, 'FAR': np.float64(0.06568695194261047), 'PD': np.float64(0.8453420258873464), 'p_capture': 0.15481171548117154, 'reanchor_per_s': np.float64(1.1669368555993707)}
+{'L': 8, 'FAR': np.float64(0.08985446968209165), 'PD': np.float64(0.8509917434014707), 'p_capture': 0.1506276150627615, 'reanchor_per_s': np.float64(1.108348647448825)}
+selected {'L': np.float64(8.0), 'FAR': np.float64(0.08985446968209165), 'PD': np.float64(0.8509917434014707), 'p_capture': np.float64(0.1506276150627615), 'reanchor_per_s': np.float64(1.108348647448825)}
+{'L': 2, 'FAR': np.float64(0.03462209522894991), 'PD': np.float64(0.7387542295427337), 'p_capture': 0.2594142259414226, 'reanchor_per_s': np.float64(1.203363322671558)}
+{'L': 3, 'FAR': np.float64(0.0419663884326213), 'PD': np.float64(0.7357512265397306), 'p_capture': 0.26359832635983266, 'reanchor_per_s': np.float64(0.9645310755354483)}
+{'L': 5, 'FAR': np.float64(0.05478691460242343), 'PD': np.float64(0.7357512265397306), 'p_capture': 0.26359832635983266, 'reanchor_per_s': np.float64(0.9645310755354483)}
+{'L': 8, 'FAR': np.float64(0.067815140139467), 'PD': np.float64(0.7297452205337246), 'p_capture': 0.26778242677824265, 'reanchor_per_s': np.float64(0.830467899929757)}
+selected {'L': np.float64(2.0), 'FAR': np.float64(0.03462209522894991), 'PD': np.float64(0.7387542295427337), 'p_capture': np.float64(0.2594142259414226), 'reanchor_per_s': np.float64(1.203363322671558)}
+== stream val Wed Nov 25 05:29:37 CST 2026
+k_binom 7
+val dfm6c val_S2 tau=0.913 1s
+val dfm6c val_S3 tau=1.237 2s
+val dfm6c val_S4 tau=0.115 2s
+val mlp6c val_S2 tau=1.605 0s
+val mlp6c val_S3 tau=1.102 0s
+val mlp6c val_S4 tau=1.386 0s
+val dfm5 val_S2 tau=1.245 1s
+val dfm5 val_S3 tau=1.531 1s
+val dfm5 val_S4 tau=0.792 2s
+val mlp_ctx val_S2 tau=1.039 0s
+val mlp_ctx val_S3 tau=0.152 0s
+val mlp_ctx val_S4 tau=1.031 0s
+val dfm3_csi val_S2 tau=2.540 1s
+val dfm3_csi val_S3 tau=-0.115 1s
+val dfm3_csi val_S4 tau=-0.312 2s
+val cnn val_S2 tau=2.536 0s
+val cnn val_S3 tau=0.743 0s
+val cnn val_S4 tau=0.817 1s
+== stream test Wed Nov 25 05:29:58 CST 2026
+k_binom 7
+test dfm6c 1_3 tau=5.303 6s
+test dfm6c 1_6 tau=3.406 9s
+test dfm6c 1_9 tau=3.882 7s
+test dfm6c 1_12 tau=5.072 7s
+test dfm6c 1_18 tau=4.870 7s
+test dfm6c 1_24 tau=4.813 11s
+test dfm6c 1_36 tau=4.431 5s
+test dfm6c 2_3 tau=0.259 11s
+test dfm6c 2_6 tau=1.859 11s
+test dfm6c 2_9 tau=1.245 10s
+test dfm6c 2_12 tau=0.968 130s
+test dfm6c 2_18 tau=-0.250 90s
+test dfm6c 2_24 tau=-0.639 12s
+test dfm6c 2_36 tau=-0.060 10s
+test dfm6c 3_3 tau=3.671 10s
+test dfm6c 3_6 tau=2.575 9s
+test dfm6c 3_9 tau=4.120 10s
+test dfm6c 3_12 tau=2.719 32s
+test dfm6c 3_18 tau=2.093 78s
+test dfm6c 3_24 tau=2.361 10s
+test dfm6c 3_36 tau=2.080 10s
+test dfm6c 4_3 tau=0.350 20s
+test dfm6c 4_6 tau=2.195 53s
+test dfm6c 4_9 tau=1.724 206s
+test dfm6c 4_12 tau=1.480 19s
+test dfm6c 4_18 tau=1.371 20s
+test dfm6c 4_24 tau=2.863 28s
+test dfm6c 4_36 tau=2.762 18s

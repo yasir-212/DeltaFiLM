@@ -1,0 +1,14 @@
+\begin{tabular}{l cccc c}
+\toprule
+Held-out environment & S1 & S2 & S3 & S4 & mean\\
+\midrule
+Pearson~\cite{liu2018finegrained} & .897 & .964 & .919 & .883 & .916\\
+CNN-Siamese~\cite{guo2025synthetic} & .943 & .985 & .948 & .941 & .954\\
+DeltaFiLM-CSI (ours) & .964 & .990 & .964 & .958 & .969\\
+GBDT+ctx~\cite{ke2017lightgbm} & .956 & .973 & \textbf{.984} & .967 & .970\\
+Pair-MLP+ctx, adv.\ ACA (ours) & \textbf{.973} & .985 & .983 & \textbf{.978} & .979\\
+\textbf{DeltaFiLM (ours)} & .972 & \textbf{.991} & .981 & .975 & \textbf{.980}\\
+\textbf{DeltaFiLM-C (ours)} & .972 & \textbf{.991} & .974 & .970 & .977\\
+\textbf{Pair-MLP-C (ours)} & .970 & .990 & .979 & .973 & .978\\
+\bottomrule
+\end{tabular}

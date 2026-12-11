@@ -1,0 +1,66 @@
+{
+ "files": 4,
+ "rows": 12746,
+ "kept": 12746,
+ "recordings": 4,
+ "transmitters": 8,
+ "streams": 8,
+ "groups": 4,
+ "pairs_mixed": {
+  "room1/session_12.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   1550,
+   1550
+  ],
+  "room2/session_18.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   2074,
+   2074
+  ],
+  "room3/session_24.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   2073,
+   2073
+  ],
+  "room3/session_24.csv|24:0A:C4:C7:41:24->24:0A:C4:C7:30:90": [
+   52,
+   52
+  ],
+  "room4/session_36.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   4040,
+   4040
+  ],
+  "room4/session_36.csv|24:0A:C4:C7:41:24->24:0A:C4:C7:30:90": [
+   84,
+   84
+  ]
+ },
+ "pairs_short": {
+  "room1/session_12.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   154,
+   154
+  ],
+  "room2/session_18.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   208,
+   208
+  ],
+  "room3/session_24.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   229,
+   229
+  ],
+  "room4/session_36.csv|24:0A:C4:C7:30:90->24:0A:C4:C7:41:24": [
+   394,
+   394
+  ]
+ },
+ "arm_B": "run",
+ "split": {
+  "test": [
+   "room3"
+  ],
+  "val": [
+   "room1"
+  ],
+  "train": [
+   "room2",
+   "room4"
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+dfm_csi+power OR-fusion clean: mixed 0.9016 short 0.9828 | CSI alone mixed 0.8760 | power alone mixed 0.8119 | PD@5% (reject if min p<=.025): 0.499 FAR 0.048
+dfm_csi+power OR-fusion forged: mixed 0.8441 short 0.9587 | CSI alone mixed 0.8760 | power alone mixed 0.5348 | PD@5% (reject if min p<=.025): 0.332 FAR 0.048
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+mlp+power OR-fusion clean: mixed 0.9015 short 0.9804 | CSI alone mixed 0.8749 | power alone mixed 0.8119 | PD@5% (reject if min p<=.025): 0.457 FAR 0.040
+mlp+power OR-fusion forged: mixed 0.8335 short 0.9510 | CSI alone mixed 0.8749 | power alone mixed 0.5348 | PD@5% (reject if min p<=.025): 0.273 FAR 0.040

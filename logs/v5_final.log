@@ -1,0 +1,11 @@
+mlp6c_s0 val 0.8937 ep 21 875s
+mlp6c_s1 val 0.893 ep 20 21s
+mlp6c_s2 val 0.8963 ep 28 30s
+mlp6c_s3 val 0.8954 ep 20 20s
+mlp6c_s4 val 0.8968 ep 23 24s
+dfm6c_s0 val 0.8955 ep 18 123s
+dfm6c_s1 val 0.8953 ep 15 105s
+dfm6c_s2 val 0.8976 ep 31 210s
+dfm6c_s3 val 0.8989 ep 20 133s
+dfm6c_s4 val 0.8976 ep 24 154s
+TRAIN_DONE

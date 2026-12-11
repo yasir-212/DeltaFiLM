@@ -1,0 +1,5 @@
+/home/claude/work/cost_v5.py:56: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(Wrap(model).eval(), (x, c), path, input_names=['rel', 'ctx'], output_names=['s'], opset_version=17, dynamo=False)
+dfm6c {'params': 66038, 'macs': 194584, 'eager_us': 793.1204997930763, 'onnx_us': 54.19350009105983, 'max_abs_diff': 0.0}
+mlp6c {'params': 140418, 'macs': 138464, 'eager_us': 94.67549989494728, 'onnx_us': 20.287999859647243, 'max_abs_diff': 0.0}
+dfm5 {'params': 66165, 'macs': 194728, 'eager_us': 778.3004998600518, 'onnx_us': 49.53450002176396, 'max_abs_diff': 0.0}

@@ -1,0 +1,37 @@
+{
+ "dfm": {
+  "params": 32053,
+  "macs": 161320,
+  "latency_us_median": 680.5285001973971
+ },
+ "dfm_csi": {
+  "params": 24580,
+  "macs": 154104,
+  "latency_us_median": 628.828999651887
+ },
+ "cnn": {
+  "params": 56100,
+  "macs": 481440,
+  "latency_us_median": 121.08400005672593
+ },
+ "fcn": {
+  "params": 264708,
+  "macs": 26843136,
+  "latency_us_median": 829.4609997392399
+ },
+ "litenp": {
+  "params": 4234,
+  "macs": 4233,
+  "latency_us_median": 30.30600055353716
+ },
+ "mlp": {
+  "params": 28417,
+  "macs": 27840,
+  "latency_us_median": 52.484499974525534
+ },
+ "mlp_ctx": {
+  "params": 29057,
+  "macs": 28480,
+  "latency_us_median": 41.05400057596853
+ }
+}

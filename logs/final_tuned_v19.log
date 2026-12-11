@@ -1,0 +1,10 @@
+litenp_tuned_s0 val 0.8285 ep 34 110s
+litenp_tuned_s1 val 0.8292 ep 40 136s
+litenp_tuned_s2 val 0.8321 ep 40 126s
+litenp_tuned_s3 val 0.8324 ep 40 163s
+litenp_tuned_s4 val 0.8316 ep 30 142s
+cnn_tuned_s0 val 0.8609 ep 7 665s
+cnn_tuned_s1 val 0.8674 ep 10 939s
+cnn_tuned_s2 val 0.8647 ep 7 597s
+cnn_tuned_s3 val 0.8648 ep 8 339s
+cnn_tuned_s4 val 0.8648 ep 10 104s

@@ -1,0 +1,8 @@
+{'variant': 'dfm3_csi', 'seed': 0, 'params': 54468, 'mix_clean': 0.8837, 'mix_adapt': 0.8837, 'mix_floor': nan, 'short_clean': 0.9862, 'short_adapt': 0.9862, 'short_floor': nan, 'sec': 9.041}
+{'variant': 'dfm3_csi', 'seed': 1, 'params': 54468, 'mix_clean': 0.8752, 'mix_adapt': 0.8752, 'mix_floor': nan, 'short_clean': 0.983, 'short_adapt': 0.983, 'short_floor': nan, 'sec': 4.994}
+{'variant': 'cert_adv', 'seed': 0, 'params': 66038, 'mix_clean': 0.9138, 'mix_adapt': 0.8984, 'mix_floor': 0.8831, 'short_clean': 0.9939, 'short_adapt': 0.9911, 'short_floor': 0.9887, 'sec': 1.0277}
+{'variant': 'cert_adv', 'seed': 1, 'params': 66038, 'mix_clean': 0.9123, 'mix_adapt': 0.8992, 'mix_floor': 0.887, 'short_clean': 0.9932, 'short_adapt': 0.9896, 'short_floor': 0.9875, 'sec': 0.418}
+{'variant': 'dfm5', 'seed': 0, 'params': 66165, 'mix_clean': 0.9203, 'mix_adapt': 0.8948, 'mix_floor': nan, 'short_clean': 0.9957, 'short_adapt': 0.9867, 'short_floor': nan, 'sec': 5.0838}
+{'variant': 'dfm5', 'seed': 1, 'params': 66165, 'mix_clean': 0.9171, 'mix_adapt': 0.8934, 'mix_floor': nan, 'short_clean': 0.9973, 'short_adapt': 0.9916, 'short_floor': nan, 'sec': 4.5235}
+{'variant': 'mlp_ctx_adv', 'seed': 0, 'params': 140801, 'mix_clean': 0.9241, 'mix_adapt': 0.894, 'mix_floor': nan, 'short_clean': 0.9936, 'short_adapt': 0.9864, 'short_floor': nan, 'sec': 0.8682}
+{'variant': 'mlp_ctx_adv', 'seed': 1, 'params': 140801, 'mix_clean': 0.9258, 'mix_adapt': 0.8945, 'mix_floor': nan, 'short_clean': 0.9953, 'short_adapt': 0.9869, 'short_floor': nan, 'sec': 0.6662}

@@ -1,0 +1,32 @@
+dfm6c 1_3 5s {1.0: (True, 0.3, True, 0.6), 0.75: (False, nan, False, nan), 0.5: (False, nan, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 1_6 7s {1.0: (True, 0.16, True, 0.16), 0.75: (True, 0.97, False, nan), 0.5: (True, 2.95, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 1_9 5s {1.0: (True, 0.12, True, 0.12), 0.75: (True, 0.65, True, 0.65), 0.5: (True, 2.07, True, 2.17), 0.25: (False, nan, False, nan)}
+dfm6c 1_12 6s {1.0: (True, 0.29, True, 3.68), 0.75: (False, nan, False, nan), 0.5: (False, nan, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 1_18 6s {1.0: (True, 0.54, True, 0.64), 0.75: (True, 6.96, False, nan), 0.5: (True, 2.31, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 1_24 6s {1.0: (True, 2.43, True, 2.43), 0.75: (True, 8.99, False, nan), 0.5: (False, nan, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 1_36 4s {1.0: (True, 1.41, True, 1.41), 0.75: (True, 10.92, False, nan), 0.5: (True, 9.59, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 2_3 10s {1.0: (True, 0.68, True, 0.68), 0.75: (True, 1.27, True, 1.27), 0.5: (True, 0.59, True, 0.68), 0.25: (False, nan, False, nan)}
+dfm6c 2_6 11s {1.0: (True, 0.02, True, 0.02), 0.75: (True, 0.79, True, 0.79), 0.5: (True, 1.28, True, 1.28), 0.25: (False, nan, False, nan)}
+dfm6c 2_9 10s {1.0: (True, 0.28, True, 0.28), 0.75: (True, 2.09, True, 2.09), 0.5: (True, 0.95, True, 1.36), 0.25: (True, 11.73, True, 27.95)}
+dfm6c 2_12 10s {1.0: (True, 0.49, True, 0.49), 0.75: (True, 0.87, True, 0.97), 0.5: (True, 2.3, True, 2.3), 0.25: (True, 13.84, True, 17.82)}
+dfm6c 2_18 9s {1.0: (True, 0.1, True, 0.1), 0.75: (True, 0.49, True, 0.49), 0.5: (True, 0.61, True, 0.61), 0.25: (False, nan, False, nan)}
+dfm6c 2_24 8s {1.0: (True, 0.2, True, 0.31), 0.75: (True, 0.38, True, 0.38), 0.5: (True, 1.86, True, 1.86), 0.25: (True, 23.21, True, 23.21)}
+dfm6c 2_36 9s {1.0: (True, 0.57, True, 0.57), 0.75: (True, 0.48, True, 0.48), 0.5: (True, 0.81, True, 0.91), 0.25: (False, nan, False, nan)}
+dfm6c 3_3 9s {1.0: (True, 1.26, True, 4.14), 0.75: (True, 4.94, True, 19.87), 0.5: (True, 7.94, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 3_6 9s {1.0: (True, 0.63, True, 2.29), 0.75: (True, 6.11, True, 9.77), 0.5: (True, 5.05, True, 10.46), 0.25: (False, nan, False, nan)}
+dfm6c 3_9 8s {1.0: (True, 0.16, True, 4.84), 0.75: (True, 4.47, False, nan), 0.5: (True, 13.03, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 3_12 9s {1.0: (True, 0.82, True, 2.6), 0.75: (True, 0.36, True, 13.19), 0.5: (True, 6.67, True, 30.1), 0.25: (False, nan, False, nan)}
+dfm6c 3_18 7s {1.0: (True, 0.11, True, 1.94), 0.75: (True, 0.52, True, 5.95), 0.5: (True, 1.95, True, 23.86), 0.25: (False, nan, False, nan)}
+dfm6c 3_24 9s {1.0: (True, 0.01, True, 0.53), 0.75: (True, 1.42, True, 5.03), 0.5: (True, 1.96, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 3_36 9s {1.0: (True, 0.08, True, 2.36), 0.75: (True, 2.04, True, 8.82), 0.5: (True, 0.7, True, 7.56), 0.25: (True, 5.29, False, nan)}
+dfm6c 4_3 21s {1.0: (True, 0.16, True, 0.16), 0.75: (True, 0.84, True, 0.84), 0.5: (True, 34.05, False, nan), 0.25: (False, nan, False, nan)}
+dfm6c 4_6 22s {1.0: (True, 0.31, True, 0.31), 0.75: (True, 4.79, True, 5.19), 0.5: (True, 3.84, True, 16.87), 0.25: (True, 13.62, False, nan)}
+dfm6c 4_9 21s {1.0: (True, 0.5, True, 0.7), 0.75: (True, 1.38, True, 1.58), 0.5: (True, 0.71, True, 1.0), 0.25: (False, nan, False, nan)}
+dfm6c 4_12 22s {1.0: (True, 0.57, True, 0.57), 0.75: (True, 0.99, True, 0.99), 0.5: (True, 3.45, True, 3.55), 0.25: (True, 17.47, False, nan)}
+dfm6c 4_18 21s {1.0: (True, 0.25, True, 0.25), 0.75: (True, 2.2, True, 3.4), 0.5: (True, 4.98, True, 4.98), 0.25: (True, 26.32, False, nan)}
+dfm6c 4_24 21s {1.0: (True, 0.02, True, 0.02), 0.75: (True, 0.88, True, 1.51), 0.5: (True, 8.57, True, 8.57), 0.25: (False, nan, False, nan)}
+dfm6c 4_36 21s {1.0: (True, 0.08, True, 0.08), 0.75: (True, 1.31, True, 1.9), 0.5: (True, 1.31, True, 2.41), 0.25: (True, 34.95, False, nan)}
+dfm6c 1.0 {'obs': {'alerted': 28, 'n': 28, 'delay_med': 0.2243084999999992, 'delay_max': 0.8199490000000224, 'rej_all': 0.8059044714535099}, 'cert': {'alerted': 28, 'n': 28, 'delay_med': 0.2879120000000003, 'delay_max': 2.433143000000011, 'rej_all': 0.5823402362780771, 'cover': 0.8573350107147082}, 'ota': {'alerted': 28, 'n': 28, 'delay_med': 0.5709094999999906, 'delay_max': 4.844811000000002, 'rej_all': 0.37967938539121143, 'cover': 0.677091655823901}, 'decided': 0.9697903140192212}
+dfm6c 0.75 {'obs': {'alerted': 28, 'n': 28, 'delay_med': 0.793655999999999, 'delay_max': 3.298860999999975, 'rej_all': 0.6814250902170242}, 'cert': {'alerted': 26, 'n': 28, 'delay_med': 1.2921304999999994, 'delay_max': 10.92240299999999, 'rej_all': 0.4838704216219763, 'cover': 0.4806232144393431}, 'ota': {'alerted': 21, 'n': 28, 'delay_med': 1.5833589999999966, 'delay_max': 19.870432, 'rej_all': 0.3087284854234607, 'cover': 0.2986036886435373}, 'decided': 0.8727110707650619}
+dfm6c 0.5 {'obs': {'alerted': 28, 'n': 28, 'delay_med': 1.018167499999996, 'delay_max': 7.652891000000003, 'rej_all': 0.49587663176018854}, 'cert': {'alerted': 25, 'n': 28, 'delay_med': 2.3035359999999927, 'delay_max': 34.052848000000026, 'rej_all': 0.34131886597307626, 'cover': 0.25424946793565467}, 'ota': {'alerted': 18, 'n': 28, 'delay_med': 2.3548839999999984, 'delay_max': 30.101381999999983, 'rej_all': 0.20774262706959026, 'cover': 0.13824326106505044}, 'decided': 0.6738474211080787}
+dfm6c 0.25 {'obs': {'alerted': 14, 'n': 28, 'delay_med': 8.8808975, 'delay_max': 23.206087, 'rej_all': 0.27462952627567444}, 'cert': {'alerted': 8, 'n': 28, 'delay_med': 15.652683000000005, 'delay_max': 34.948055999999994, 'rej_all': 0.18432918882577634, 'cover': 0.006129674688331257}, 'ota': {'alerted': 3, 'n': 28, 'delay_med': 23.206087, 'delay_max': 27.954969000000002, 'rej_all': 0.10324844897498267, 'cover': 0.0035302031945354815}, 'decided': 0.38250520009926847}

@@ -1,0 +1,6 @@
+HY_film_age_snr 0 0.8845 0.9846
+HY_cnn_bce 0 0.8782 0.9803
+AG_film_age_snr 0 0.8697 0.9841
+AG_cnn_bce 0 0.8773 0.9809
+AG_mlp 0 0.8663 0.9791
+AW_cnn_bce 0 0.8408 0.9519

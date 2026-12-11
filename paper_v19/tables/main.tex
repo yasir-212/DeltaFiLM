@@ -1,0 +1,40 @@
+\begin{tabular}{l c c c c c c c r}
+\toprule
+ & \multicolumn{3}{c}{AUC} & EER & \multicolumn{2}{c}{$P_D$\,(\%) / achieved FAR\,(\%)} & ROC-der. & \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-7}
+Method & mean$\pm$sd & min & $0.25\lambda_0$ & (\%) & target 1\% & target 5\% & $P_D$@1\% & Params\\
+\midrule
+\multicolumn{9}{l}{\emph{Training-free statistics}}\\
+Pearson~\cite{liu2018finegrained} & .9157 & .743 & .851 & 16.3 & 51.3 / 2.3 & 63.2 / 6.0 & 45.2 & 0\\
+NP (Euclidean)~\cite{xiao2008timevariant} & .9333 & .781 & .881 & 14.0 & 58.3 / 2.2 & 69.9 / 5.9 & 49.3 & 0\\
+NP (whitened) & .9319 & .779 & .879 & 14.1 & 57.0 / 2.0 & 69.4 / 5.9 & 48.2 & 0\\
+NP (age-whitened) & .9340 & .781 & .882 & 14.0 & 58.8 / 2.2 & 70.3 / 5.7 & 49.7 & 0\\
+\midrule
+\multicolumn{9}{l}{\emph{Channel-prediction PLA (reference-aging compensation)}}\\
+LinPred~\cite{guo2026consecutive,cheng2026apeg} & .9172 & .746 & .852 & 16.1 & 50.8 / 2.0 & 63.9 / 6.0 & 45.0 & 0\\
+NeuralPred~\cite{guo2026consecutive,cheng2026apeg} & .9392$\pm$.0010 & .797 & .886 & 13.5 & 60.5 / 1.9 & 71.5 / 6.0 & 53.7 & 66,611\\
+\midrule
+\multicolumn{9}{l}{\emph{Learned, CSI only}}\\
+LiteNP-Net~\cite{guo2026litenp} & .9263$\pm$.0019 & .806 & .873 & 14.8 & 61.5 / 1.5 & 74.8 / 6.1 & 57.3 & 4,234\\
+CNN-Siamese~\cite{guo2025synthetic} & .9630$\pm$.0029 & .849 & .928 & 9.4 & 70.7 / 1.6 & 86.8 / 7.8 & 64.0 & 56,100\\
+FCN-Siamese~\cite{zhang2025sliding} & .9559$\pm$.0019 & .862 & .923 & 10.7 & 62.4 / 1.3 & 82.4 / 6.7 & 58.4 & 264,708\\
+Pair-MLP (CSI) & .9748$\pm$.0012 & .900 & .952 & 7.1 & 77.9 / 1.5 & 91.9 / 7.5 & 72.2 & 28,417\\
+GBDT (CSI)~\cite{ke2017lightgbm} & .9664$\pm$.0000 & .858 & .934 & 8.6 & 75.2 / 2.4 & 89.6 / 9.3 & 62.5 & 0\\
+DeltaFiLM-CSI (ours) & .9748$\pm$.0018 & .901 & .952 & 7.1 & 80.8 / 1.9 & 91.8 / 7.7 & 72.1 & 54,468\\
+\midrule
+\multicolumn{9}{l}{\emph{Learned, CSI + context, conventional training}}\\
+GBDT+ctx~\cite{ke2017lightgbm} & .9791$\pm$.0001 & .923 & .961 & 6.3 & 86.0 / 2.6 & 94.4 / 8.7 & 74.2 & 0\\
+Pair-MLP+ctx & .9819$\pm$.0017 & .937 & .967 & 5.9 & 87.8 / 2.6 & 95.4 / 9.3 & 79.3 & 29,057\\
+\midrule
+\multicolumn{9}{l}{\emph{Proposed capability-aware training (ACA: random forging; adv.\ ACA: Algorithm~S2)}}\\
+GBDT+ctx, ACA (ours) & .9788$\pm$.0003 & .920 & .959 & 6.2 & 85.2 / 2.4 & 94.7 / 8.7 & 73.8 & 0\\
+Pair-MLP+ctx, ACA (ours) & \textbf{.9848}$\pm$.0005 & \textbf{.944} & \textbf{.972} & 5.2 & 88.9 / 2.4 & \textbf{96.3} / 9.0 & 81.9 & 29,057\\
+Pair-MLP+ctx, adv.\ ACA (ours) & .9846$\pm$.0010 & .937 & .970 & \textbf{5.0} & 89.1 / 2.3 & 96.2 / 8.4 & 81.7 & 140,801\\
+\textbf{DeltaFiLM (ours)} & .9830$\pm$.0009 & .931 & .966 & 5.5 & \textbf{89.4} / 2.3 & 95.3 / 8.3 & \textbf{82.8} & 66,165\\
+\midrule
+\multicolumn{9}{l}{\emph{Attacker-independent baseline and certified fusion (adv.\ ACA + auxiliary CSI loss)}}\\
+DeltaFiLM-I (attacker-indep., ours) & .9806$\pm$.0009 & .918 & .962 & 6.0 & 86.6 / 2.1 & 94.2 / 7.8 & 80.7 & 65,653\\
+\textbf{DeltaFiLM-C (ours)} & .9827$\pm$.0015 & .928 & .965 & 5.6 & 88.2 / 2.0 & 95.1 / 8.4 & 82.7 & 66,038\\
+\textbf{Pair-MLP-C (ours)} & .9825$\pm$.0010 & .922 & .965 & 5.5 & 88.9 / 2.5 & 95.3 / 8.3 & 80.6 & 140,418\\
+\bottomrule
+\end{tabular}

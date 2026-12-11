@@ -1,0 +1,17 @@
+\begin{tabular}{@{}l c c c c c c c@{}}
+\toprule
+ & \multicolumn{4}{c}{Mean AUC} & \multicolumn{3}{c}{$P_D$ at 1\% FAR (\%)}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-8}
+Detector & clean & C2$^\star$ & signal & oracle & clean & C2$^\star$ & signal\\
+\midrule
+\textbf{DeltaFiLM-C} & .9855 & .9826 & \textbf{.9800} & \textbf{.9617} & 84.8 & 81.6 & \textbf{79.7}\\
+Pair-MLP-C & .9844 & .9816 & .9799 & .9604 & 81.7 & 78.6 & 77.8\\
+DeltaFiLM & .9859 & .9802 & .9782 & .9614 & \textbf{85.1} & 80.0 & 78.4\\
+DeltaFiLM-I & .9834 & \textbf{.9834} & .9779 & -- & 81.8 & \textbf{81.8} & 76.6\\
+Pair-MLP+ctx, adv.\ ACA & .9865 & .9789 & .9777 & .9611 & 82.9 & 75.5 & 74.4\\
+DeltaFiLM, conventional & \textbf{.9870} & .9666 & .9641 & -- & 85.0 & 68.9 & 67.5\\
+Pair-MLP+ctx, conventional & .9834 & .9496 & .9479 & .9313 & 80.2 & 55.3 & 53.9\\
+DeltaFiLM-CSI & .9805 & .9805 & .9751 & .9488 & 77.7 & 77.7 & 73.4\\
+CNN-Siamese~\cite{guo2025synthetic} & .9705 & .9705 & .9662 & .9374 & 71.3 & 71.3 & 66.8\\
+\bottomrule
+\end{tabular}

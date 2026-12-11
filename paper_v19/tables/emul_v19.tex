@@ -1,0 +1,14 @@
+\begin{tabular}{@{}l ccccccc@{}}
+\toprule
+ & & \multicolumn{4}{c}{Age $\delta$ of the attacker's knowledge of Bob's channel} & \multicolumn{2}{c}{$\delta=20$\,ms, imperfect}\\
+\cmidrule(lr){3-6}\cmidrule(l){7-8}
+Detector & no C5 & newest & 20\,ms & 50\,ms & 100\,ms & 10\% error & own channel stale\\
+\midrule
+Pearson~\cite{liu2018finegrained} & 44.9 & 0.4 & 2.5 & 15.4 & 32.6 & 2.8 & 23.3\\
+LiteNP-Net~\cite{guo2026litenp} & 61.1 & 0.4 & 3.0 & 20.0 & 41.5 & 5.8 & 34.2\\
+FCN-Siamese~\cite{zhang2025sliding} & 60.6 & 0.4 & 2.7 & 19.2 & 41.9 & \textbf{24.5} & 39.8\\
+CNN-Siamese~\cite{guo2025synthetic} & 71.3 & 0.3 & 3.5 & 24.8 & 51.1 & 10.2 & 43.4\\
+DeltaFiLM-I & \textbf{81.8} & 0.3 & \textbf{5.8} & \textbf{33.1} & \textbf{60.6} & 18.2 & \textbf{47.5}\\
+DeltaFiLM-C (C2$^\star$ worst case) & 81.3 & 0.2 & 5.4 & 32.3 & 60.1 & 16.1 & 46.4\\
+\bottomrule
+\end{tabular}

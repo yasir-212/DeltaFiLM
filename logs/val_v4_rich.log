@@ -1,0 +1,4 @@
+{'variant': 'cert_rich', 'seed': 0, 'val_clean': 0.9238622258916136, 'val_forged': 0.9031902714774284, 'val_adaptive': 0.8789946652109504, 'sel_val': 0.8885258055555556, 'epochs': 9, 'params': 68998, 'sec': 137.86017370224}
+{'variant': 'cert_rich', 'seed': 1, 'val_clean': 0.9152858826485347, 'val_forged': 0.8990327047958336, 'val_adaptive': 0.8697242239180066, 'sel_val': 0.8885901944444444, 'epochs': 9, 'params': 68998, 'sec': 138.69115161895752}
+{'variant': 'cert_rich_p2', 'seed': 0, 'val_clean': 0.9216819048682522, 'val_forged': 0.8890479670767583, 'val_adaptive': 0.8580517482917851, 'sel_val': 0.8792905138888889, 'epochs': 11, 'params': 68998, 'sec': 174.42425155639648}
+{'variant': 'cert_rich_p2', 'seed': 1, 'val_clean': 0.9237987615441033, 'val_forged': 0.8969320071186008, 'val_adaptive': 0.870628016840271, 'sel_val': 0.8907900902777777, 'epochs': 13, 'params': 68998, 'sec': 204.8312201499939}

@@ -1,0 +1,2653 @@
+onnx.quantize0.1.0:…¾
+}
+ctx
+/Constant_3_output_0
+/Constant_4_output_0
+/Constant_2_output_0
+/Constant_5_output_0/Slice_output_0/Slice"Slice
+K
+ctx
+/Constant_1_output_0/Gather_output_0/Gather"Gather*
+axis 
+M
+ctx
+/Constant_output_0/Gather_1_output_0	/Gather_1"Gather*
+axis 
+O
+ctx
+/Constant_6_output_0/Gather_2_output_0	/Gather_2"Gather*
+axis 
+O
+ctx
+/Constant_7_output_0/Gather_3_output_0	/Gather_3"Gather*
+axis 
+z
+onnx::Conv_276
+./enc/enc.0/pw/Conv_output_0_bias_reshape_shape//enc/enc.0/pw/Conv_output_0_bias_reshape_output"Reshape
+z
+onnx::Conv_279
+./enc/enc.1/pw/Conv_output_0_bias_reshape_shape//enc/enc.1/pw/Conv_output_0_bias_reshape_output"Reshape
+~
+onnx::Conv_282
+0/enc/enc.0/pw_1/Conv_output_0_bias_reshape_shape1/enc/enc.0/pw_1/Conv_output_0_bias_reshape_output"Reshape
+~
+onnx::Conv_285
+0/enc/enc.1/pw_1/Conv_output_0_bias_reshape_shape1/enc/enc.1/pw_1/Conv_output_0_bias_reshape_output"Reshape
+z
+onnx::Conv_288
+./rel/rel.0/pw/Conv_output_0_bias_reshape_shape//rel/rel.0/pw/Conv_output_0_bias_reshape_output"Reshape
+z
+onnx::Conv_291
+./rel/rel.1/pw/Conv_output_0_bias_reshape_shape//rel/rel.1/pw/Conv_output_0_bias_reshape_output"Reshape
+…
+rel
+/Constant_12_output_0
+/Constant_13_output_0
+/Constant_11_output_0
+/Constant_14_output_0/Slice_1_output_0/Slice_1"Slice
+…
+rel
+/Constant_16_output_0
+/Constant_17_output_0
+/Constant_15_output_0
+/Constant_18_output_0/Slice_2_output_0/Slice_2"Slice
+…
+rel
+/Constant_20_output_0
+/Constant_21_output_0
+/Constant_19_output_0
+/Constant_22_output_0/Slice_3_output_0/Slice_3"Slice
+…
+rel
+/Constant_24_output_0
+/Constant_25_output_0
+/Constant_23_output_0
+/Constant_26_output_0/Slice_4_output_0/Slice_4"Slice
+–
+/Slice_output_0/Slice_output_0_quantized/Slice_output_0_scale/Slice_output_0_zero_point/Slice_output_0_QuantizeLinear"DynamicQuantizeLinear
+@
+/Gather_output_0
+/Gather_1_output_0/Sub_output_0/Sub"Sub
+Z
+/Gather_2_output_0
+/Constant_9_output_0/Unsqueeze_1_output_0/Unsqueeze_1"	Unsqueeze
+[
+/Gather_3_output_0
+/Constant_10_output_0/Unsqueeze_2_output_0/Unsqueeze_2"	Unsqueeze
+ 
+/Slice_1_output_0/Slice_1_output_0_quantized/Slice_1_output_0_scale/Slice_1_output_0_zero_point /Slice_1_output_0_QuantizeLinear"DynamicQuantizeLinear
+ 
+/Slice_2_output_0/Slice_2_output_0_quantized/Slice_2_output_0_scale/Slice_2_output_0_zero_point /Slice_2_output_0_QuantizeLinear"DynamicQuantizeLinear
+ 
+/Slice_3_output_0/Slice_3_output_0_quantized/Slice_3_output_0_scale/Slice_3_output_0_zero_point /Slice_3_output_0_QuantizeLinear"DynamicQuantizeLinear
+J
+/Slice_4_output_0/Flatten_2_output_0
+/Flatten_2"Flatten*
+axis 
+›
+/Slice_output_0_scale
+m.csi.film.net.0.weight_T_scale./film/net/net.0/Gemm_MatMul_quant_scales_mul:0,/film/net/net.0/Gemm_MatMul_quant_scales_mul"Mul
+כ
+/Slice_output_0_quantized
+#m.csi.film.net.0.weight_T_quantized
+/Slice_output_0_zero_point
+$m.csi.film.net.0.weight_T_zero_point5/film/net/net.0/Gemm_output_0_MatMul_output_quantized!/film/net/net.0/Gemm_MatMul_quant"MatMulInteger
+Q
+/Sub_output_0
+/Constant_8_output_0/Unsqueeze_output_0
+/Unsqueeze"	Unsqueeze
+‡
+/Slice_1_output_0_scale
+m.csi.enc.0.dw.weight_scale%/enc/enc.0/dw/Conv_quant_scales_mul:0#/enc/enc.0/dw/Conv_quant_scales_mul"Mul
+§
+/Slice_1_output_0_quantized
+m.csi.enc.0.dw.weight_quantized
+/Slice_1_output_0_zero_point
+ m.csi.enc.0.dw.weight_zero_point,/enc/enc.0/dw/Conv_output_0_output_quantized/enc/enc.0/dw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@@ *
+strides@ 
+‹
+/Slice_2_output_0_scale
+m.csi.enc.0.dw.weight_scale'/enc/enc.0/dw_1/Conv_quant_scales_mul:0%/enc/enc.0/dw_1/Conv_quant_scales_mul"Mul
+«
+/Slice_2_output_0_quantized
+m.csi.enc.0.dw.weight_quantized
+/Slice_2_output_0_zero_point
+ m.csi.enc.0.dw.weight_zero_point./enc/enc.0/dw_1/Conv_output_0_output_quantized/enc/enc.0/dw_1/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@@ *
+strides@ 
+‡
+/Slice_3_output_0_scale
+m.csi.rel.0.dw.weight_scale%/rel/rel.0/dw/Conv_quant_scales_mul:0#/rel/rel.0/dw/Conv_quant_scales_mul"Mul
+§
+/Slice_3_output_0_quantized
+m.csi.rel.0.dw.weight_quantized
+/Slice_3_output_0_zero_point
+ m.csi.rel.0.dw.weight_zero_point,/rel/rel.0/dw/Conv_output_0_output_quantized/rel/rel.0/dw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@@ *
+strides@ 
+×
+/Flatten_2_output_0/Flatten_2_output_0_quantized/Flatten_2_output_0_scale/Flatten_2_output_0_zero_point"/Flatten_2_output_0_QuantizeLinear"DynamicQuantizeLinear
+ַ
+5/film/net/net.0/Gemm_output_0_MatMul_output_quantizedA/film/net/net.0/Gemm_output_0_MatMul_output_quantized_cast_output:/film/net/net.0/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+s
+/Unsqueeze_output_0
+/Unsqueeze_1_output_0
+/Unsqueeze_2_output_0/Concat_output_0/Concat"Concat*
+axis 
+¬
+,/enc/enc.0/dw/Conv_output_0_output_quantized8/enc/enc.0/dw/Conv_output_0_output_quantized_cast_output1/enc/enc.0/dw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+²
+./enc/enc.0/dw_1/Conv_output_0_output_quantized:/enc/enc.0/dw_1/Conv_output_0_output_quantized_cast_output3/enc/enc.0/dw_1/Conv_output_0_output_quantized_cast"Cast*	
+to 
+¬
+,/rel/rel.0/dw/Conv_output_0_output_quantized8/rel/rel.0/dw/Conv_output_0_output_quantized_cast_output1/rel/rel.0/dw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+
+/Flatten_2_output_0_scale
+m.csi.dense.0.weight_T_scale-/dense/dense.0/Gemm_MatMul_quant_scales_mul:0+/dense/dense.0/Gemm_MatMul_quant_scales_mul"Mul
+כ
+/Flatten_2_output_0_quantized
+ m.csi.dense.0.weight_T_quantized
+/Flatten_2_output_0_zero_point
+!m.csi.dense.0.weight_T_zero_point4/dense/dense.0/Gemm_output_0_MatMul_output_quantized /dense/dense.0/Gemm_MatMul_quant"MatMulInteger
+ׂ
+A/film/net/net.0/Gemm_output_0_MatMul_output_quantized_cast_output
+./film/net/net.0/Gemm_MatMul_quant_scales_mul:0$/film/net/net.0/Gemm_output_0_MatMul2/film/net/net.0/Gemm_MatMul_quant_output_scale_mul"Mul
+W
+/Concat_output_0
+/Slice_output_0/Concat_4_output_0	/Concat_4"Concat*
+axis 
+®
+8/enc/enc.0/dw/Conv_output_0_output_quantized_cast_output
+%/enc/enc.0/dw/Conv_quant_scales_mul:0/enc/enc.0/dw/Conv_output_0)/enc/enc.0/dw/Conv_quant_output_scale_mul"Mul
+¶
+:/enc/enc.0/dw_1/Conv_output_0_output_quantized_cast_output
+'/enc/enc.0/dw_1/Conv_quant_scales_mul:0/enc/enc.0/dw_1/Conv_output_0+/enc/enc.0/dw_1/Conv_quant_output_scale_mul"Mul
+®
+8/rel/rel.0/dw/Conv_output_0_output_quantized_cast_output
+%/rel/rel.0/dw/Conv_quant_scales_mul:0/rel/rel.0/dw/Conv_output_0)/rel/rel.0/dw/Conv_quant_output_scale_mul"Mul
+ִ
+4/dense/dense.0/Gemm_output_0_MatMul_output_quantized@/dense/dense.0/Gemm_output_0_MatMul_output_quantized_cast_output9/dense/dense.0/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+{
+$/film/net/net.0/Gemm_output_0_MatMul
+m.csi.film.net.0.bias/film/net/net.0/Gemm_output_0/film/net/net.0/Gemm_Add"Add
+¥
+/Concat_4_output_0/Concat_4_output_0_quantized/Concat_4_output_0_scale/Concat_4_output_0_zero_point!/Concat_4_output_0_QuantizeLinear"DynamicQuantizeLinear
+ׂ
+/enc/enc.0/dw/Conv_output_0%/enc/enc.0/dw/Conv_output_0_quantized!/enc/enc.0/dw/Conv_output_0_scale&/enc/enc.0/dw/Conv_output_0_zero_point*/enc/enc.0/dw/Conv_output_0_QuantizeLinear"DynamicQuantizeLinear
+Ü
+/enc/enc.0/dw_1/Conv_output_0'/enc/enc.0/dw_1/Conv_output_0_quantized#/enc/enc.0/dw_1/Conv_output_0_scale(/enc/enc.0/dw_1/Conv_output_0_zero_point,/enc/enc.0/dw_1/Conv_output_0_QuantizeLinear"DynamicQuantizeLinear
+ׂ
+/rel/rel.0/dw/Conv_output_0%/rel/rel.0/dw/Conv_output_0_quantized!/rel/rel.0/dw/Conv_output_0_scale&/rel/rel.0/dw/Conv_output_0_zero_point*/rel/rel.0/dw/Conv_output_0_QuantizeLinear"DynamicQuantizeLinear
+־
+@/dense/dense.0/Gemm_output_0_MatMul_output_quantized_cast_output
+-/dense/dense.0/Gemm_MatMul_quant_scales_mul:0#/dense/dense.0/Gemm_output_0_MatMul1/dense/dense.0/Gemm_MatMul_quant_output_scale_mul"Mul
+Z
+/film/net/net.0/Gemm_output_0/film/net/net.1/Relu_output_0/film/net/net.1/Relu"Relu
+†
+/Concat_4_output_0_scale
+m.ev.0.weight_T_scale'/ev/ev.0/Gemm_MatMul_quant_scales_mul:0%/ev/ev.0/Gemm_MatMul_quant_scales_mul"Mul
+ֿ
+/Concat_4_output_0_quantized
+m.ev.0.weight_T_quantized
+/Concat_4_output_0_zero_point
+m.ev.0.weight_T_zero_point./ev/ev.0/Gemm_output_0_MatMul_output_quantized/ev/ev.0/Gemm_MatMul_quant"MatMulInteger
+
+!/enc/enc.0/dw/Conv_output_0_scale
+onnx::Conv_275_scale%/enc/enc.0/pw/Conv_quant_scales_mul:0#/enc/enc.0/pw/Conv_quant_scales_mul"Mul
+­
+%/enc/enc.0/dw/Conv_output_0_quantized
+onnx::Conv_275_quantized
+&/enc/enc.0/dw/Conv_output_0_zero_point
+onnx::Conv_275_zero_point,/enc/enc.0/pw/Conv_output_0_output_quantized/enc/enc.0/pw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+
+#/enc/enc.0/dw_1/Conv_output_0_scale
+onnx::Conv_281_scale'/enc/enc.0/pw_1/Conv_quant_scales_mul:0%/enc/enc.0/pw_1/Conv_quant_scales_mul"Mul
+µ
+'/enc/enc.0/dw_1/Conv_output_0_quantized
+onnx::Conv_281_quantized
+(/enc/enc.0/dw_1/Conv_output_0_zero_point
+onnx::Conv_281_zero_point./enc/enc.0/pw_1/Conv_output_0_output_quantized/enc/enc.0/pw_1/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+
+!/rel/rel.0/dw/Conv_output_0_scale
+onnx::Conv_287_scale%/rel/rel.0/pw/Conv_quant_scales_mul:0#/rel/rel.0/pw/Conv_quant_scales_mul"Mul
+­
+%/rel/rel.0/dw/Conv_output_0_quantized
+onnx::Conv_287_quantized
+&/rel/rel.0/dw/Conv_output_0_zero_point
+onnx::Conv_287_zero_point,/rel/rel.0/pw/Conv_output_0_output_quantized/rel/rel.0/pw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+u
+#/dense/dense.0/Gemm_output_0_MatMul
+m.csi.dense.0.bias/dense/dense.0/Gemm_output_0/dense/dense.0/Gemm_Add"Add
+Ü
+/film/net/net.1/Relu_output_0'/film/net/net.1/Relu_output_0_quantized#/film/net/net.1/Relu_output_0_scale(/film/net/net.1/Relu_output_0_zero_point,/film/net/net.1/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+²
+./ev/ev.0/Gemm_output_0_MatMul_output_quantized:/ev/ev.0/Gemm_output_0_MatMul_output_quantized_cast_output3/ev/ev.0/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+¬
+,/enc/enc.0/pw/Conv_output_0_output_quantized8/enc/enc.0/pw/Conv_output_0_output_quantized_cast_output1/enc/enc.0/pw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+²
+./enc/enc.0/pw_1/Conv_output_0_output_quantized:/enc/enc.0/pw_1/Conv_output_0_output_quantized_cast_output3/enc/enc.0/pw_1/Conv_output_0_output_quantized_cast"Cast*	
+to 
+¬
+,/rel/rel.0/pw/Conv_output_0_output_quantized8/rel/rel.0/pw/Conv_output_0_output_quantized_cast_output1/rel/rel.0/pw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+
+/dense/dense.0/Gemm_output_0
+m.csi.dense.1.weight
+m.csi.dense.1.bias
+m.csi.dense.1.running_mean
+m.csi.dense.1.running_var*/dense/dense.1/BatchNormalization_output_0!/dense/dense.1/BatchNormalization"BatchNormalization*
+epsilon¬ֵ'7 *
+momentumfff? *
+training_mode  
+©
+#/film/net/net.1/Relu_output_0_scale
+m.csi.film.net.2.weight_T_scale./film/net/net.2/Gemm_MatMul_quant_scales_mul:0,/film/net/net.2/Gemm_MatMul_quant_scales_mul"Mul
+‡
+'/film/net/net.1/Relu_output_0_quantized
+#m.csi.film.net.2.weight_T_quantized
+(/film/net/net.1/Relu_output_0_zero_point
+$m.csi.film.net.2.weight_T_zero_point5/film/net/net.2/Gemm_output_0_MatMul_output_quantized!/film/net/net.2/Gemm_MatMul_quant"MatMulInteger
+¶
+:/ev/ev.0/Gemm_output_0_MatMul_output_quantized_cast_output
+'/ev/ev.0/Gemm_MatMul_quant_scales_mul:0/ev/ev.0/Gemm_output_0_MatMul+/ev/ev.0/Gemm_MatMul_quant_output_scale_mul"Mul
+ֱ
+8/enc/enc.0/pw/Conv_output_0_output_quantized_cast_output
+%/enc/enc.0/pw/Conv_quant_scales_mul:0./enc/enc.0/pw/Conv_output_0quant_scaled_output)/enc/enc.0/pw/Conv_quant_output_scale_mul"Mul
+ֹ
+:/enc/enc.0/pw_1/Conv_output_0_output_quantized_cast_output
+'/enc/enc.0/pw_1/Conv_quant_scales_mul:00/enc/enc.0/pw_1/Conv_output_0quant_scaled_output+/enc/enc.0/pw_1/Conv_quant_output_scale_mul"Mul
+ֱ
+8/rel/rel.0/pw/Conv_output_0_output_quantized_cast_output
+%/rel/rel.0/pw/Conv_quant_scales_mul:0./rel/rel.0/pw/Conv_output_0quant_scaled_output)/rel/rel.0/pw/Conv_quant_output_scale_mul"Mul
+e
+*/dense/dense.1/BatchNormalization_output_0/dense/dense.2/Relu_output_0/dense/dense.2/Relu"Relu
+ַ
+5/film/net/net.2/Gemm_output_0_MatMul_output_quantizedA/film/net/net.2/Gemm_output_0_MatMul_output_quantized_cast_output:/film/net/net.2/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+\
+/ev/ev.0/Gemm_output_0_MatMul
+m.ev.0.bias/ev/ev.0/Gemm_output_0/ev/ev.0/Gemm_Add"Add
+©
+./enc/enc.0/pw/Conv_output_0quant_scaled_output
+//enc/enc.0/pw/Conv_output_0_bias_reshape_output/enc/enc.0/pw/Conv_output_0$/enc/enc.0/pw/Conv_output_0_bias_add"Add
+±
+0/enc/enc.0/pw_1/Conv_output_0quant_scaled_output
+1/enc/enc.0/pw_1/Conv_output_0_bias_reshape_output/enc/enc.0/pw_1/Conv_output_0&/enc/enc.0/pw_1/Conv_output_0_bias_add"Add
+©
+./rel/rel.0/pw/Conv_output_0quant_scaled_output
+//rel/rel.0/pw/Conv_output_0_bias_reshape_output/rel/rel.0/pw/Conv_output_0$/rel/rel.0/pw/Conv_output_0_bias_add"Add
+׳
+/dense/dense.2/Relu_output_0&/dense/dense.2/Relu_output_0_quantized"/dense/dense.2/Relu_output_0_scale'/dense/dense.2/Relu_output_0_zero_point+/dense/dense.2/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+ׂ
+A/film/net/net.2/Gemm_output_0_MatMul_output_quantized_cast_output
+./film/net/net.2/Gemm_MatMul_quant_scales_mul:0$/film/net/net.2/Gemm_output_0_MatMul2/film/net/net.2/Gemm_MatMul_quant_output_scale_mul"Mul
+E
+/ev/ev.0/Gemm_output_0/ev/ev.1/Relu_output_0/ev/ev.1/Relu"Relu
+N
+/enc/enc.0/pw/Conv_output_0/enc/enc.0/Relu_output_0/enc/enc.0/Relu"Relu
+T
+/enc/enc.0/pw_1/Conv_output_0/enc/enc.0_1/Relu_output_0/enc/enc.0_1/Relu"Relu
+N
+/rel/rel.0/pw/Conv_output_0/rel/rel.0/Relu_output_0/rel/rel.0/Relu"Relu
+£
+"/dense/dense.2/Relu_output_0_scale
+m.csi.dense.4.weight_T_scale-/dense/dense.4/Gemm_MatMul_quant_scales_mul:0+/dense/dense.4/Gemm_MatMul_quant_scales_mul"Mul
+‎
+&/dense/dense.2/Relu_output_0_quantized
+ m.csi.dense.4.weight_T_quantized
+'/dense/dense.2/Relu_output_0_zero_point
+!m.csi.dense.4.weight_T_zero_point4/dense/dense.4/Gemm_output_0_MatMul_output_quantized /dense/dense.4/Gemm_MatMul_quant"MatMulInteger
+{
+$/film/net/net.2/Gemm_output_0_MatMul
+m.csi.film.net.2.bias/film/net/net.2/Gemm_output_0/film/net/net.2/Gemm_Add"Add
+¹
+/ev/ev.1/Relu_output_0 /ev/ev.1/Relu_output_0_quantized/ev/ev.1/Relu_output_0_scale!/ev/ev.1/Relu_output_0_zero_point%/ev/ev.1/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+
+/enc/enc.0/Relu_output_0!/enc/enc.0/se/ReduceMean_output_0/enc/enc.0/se/ReduceMean"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+
+/enc/enc.0_1/Relu_output_0#/enc/enc.0/se_1/ReduceMean_output_0/enc/enc.0/se_1/ReduceMean"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+
+/rel/rel.0/Relu_output_0!/rel/rel.0/se/ReduceMean_output_0/rel/rel.0/se/ReduceMean"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+ִ
+4/dense/dense.4/Gemm_output_0_MatMul_output_quantized@/dense/dense.4/Gemm_output_0_MatMul_output_quantized_cast_output9/dense/dense.4/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+I
+/film/net/net.2/Gemm_output_0/film/Shape_output_0/film/Shape"Shape
+
+/ev/ev.1/Relu_output_0_scale
+m.ev.2.weight_T_scale'/ev/ev.2/Gemm_MatMul_quant_scales_mul:0%/ev/ev.2/Gemm_MatMul_quant_scales_mul"Mul
+׳
+ /ev/ev.1/Relu_output_0_quantized
+m.ev.2.weight_T_quantized
+!/ev/ev.1/Relu_output_0_zero_point
+m.ev.2.weight_T_zero_point./ev/ev.2/Gemm_output_0_MatMul_output_quantized/ev/ev.2/Gemm_MatMul_quant"MatMulInteger
+נ
+!/enc/enc.0/se/ReduceMean_output_0+/enc/enc.0/se/ReduceMean_output_0_quantized'/enc/enc.0/se/ReduceMean_output_0_scale,/enc/enc.0/se/ReduceMean_output_0_zero_point0/enc/enc.0/se/ReduceMean_output_0_QuantizeLinear"DynamicQuantizeLinear
+ת
+#/enc/enc.0/se_1/ReduceMean_output_0-/enc/enc.0/se_1/ReduceMean_output_0_quantized)/enc/enc.0/se_1/ReduceMean_output_0_scale./enc/enc.0/se_1/ReduceMean_output_0_zero_point2/enc/enc.0/se_1/ReduceMean_output_0_QuantizeLinear"DynamicQuantizeLinear
+נ
+!/rel/rel.0/se/ReduceMean_output_0+/rel/rel.0/se/ReduceMean_output_0_quantized'/rel/rel.0/se/ReduceMean_output_0_scale,/rel/rel.0/se/ReduceMean_output_0_zero_point0/rel/rel.0/se/ReduceMean_output_0_QuantizeLinear"DynamicQuantizeLinear
+־
+@/dense/dense.4/Gemm_output_0_MatMul_output_quantized_cast_output
+-/dense/dense.4/Gemm_MatMul_quant_scales_mul:0#/dense/dense.4/Gemm_output_0_MatMul1/dense/dense.4/Gemm_MatMul_quant_output_scale_mul"Mul
+i
+/film/Shape_output_0
+/film/Constant_output_0/film/Gather_output_0/film/Gather"Gather*
+axis  
+²
+./ev/ev.2/Gemm_output_0_MatMul_output_quantized:/ev/ev.2/Gemm_output_0_MatMul_output_quantized_cast_output3/ev/ev.2/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+°
+'/enc/enc.0/se/ReduceMean_output_0_scale
+ m.csi.enc.0.se.f1.weight_T_scale//enc/enc.0/se/f1/Gemm_MatMul_quant_scales_mul:0-/enc/enc.0/se/f1/Gemm_MatMul_quant_scales_mul"Mul
+“
++/enc/enc.0/se/ReduceMean_output_0_quantized
+$m.csi.enc.0.se.f1.weight_T_quantized
+,/enc/enc.0/se/ReduceMean_output_0_zero_point
+%m.csi.enc.0.se.f1.weight_T_zero_point6/enc/enc.0/se/f1/Gemm_output_0_MatMul_output_quantized"/enc/enc.0/se/f1/Gemm_MatMul_quant"MatMulInteger
+¶
+)/enc/enc.0/se_1/ReduceMean_output_0_scale
+ m.csi.enc.0.se.f1.weight_T_scale1/enc/enc.0/se/f1_1/Gemm_MatMul_quant_scales_mul:0//enc/enc.0/se/f1_1/Gemm_MatMul_quant_scales_mul"Mul
+›
+-/enc/enc.0/se_1/ReduceMean_output_0_quantized
+$m.csi.enc.0.se.f1.weight_T_quantized
+./enc/enc.0/se_1/ReduceMean_output_0_zero_point
+%m.csi.enc.0.se.f1.weight_T_zero_point8/enc/enc.0/se/f1_1/Gemm_output_0_MatMul_output_quantized$/enc/enc.0/se/f1_1/Gemm_MatMul_quant"MatMulInteger
+°
+'/rel/rel.0/se/ReduceMean_output_0_scale
+ m.csi.rel.0.se.f1.weight_T_scale//rel/rel.0/se/f1/Gemm_MatMul_quant_scales_mul:0-/rel/rel.0/se/f1/Gemm_MatMul_quant_scales_mul"Mul
+“
++/rel/rel.0/se/ReduceMean_output_0_quantized
+$m.csi.rel.0.se.f1.weight_T_quantized
+,/rel/rel.0/se/ReduceMean_output_0_zero_point
+%m.csi.rel.0.se.f1.weight_T_zero_point6/rel/rel.0/se/f1/Gemm_output_0_MatMul_output_quantized"/rel/rel.0/se/f1/Gemm_MatMul_quant"MatMulInteger
+u
+#/dense/dense.4/Gemm_output_0_MatMul
+m.csi.dense.4.bias/dense/dense.4/Gemm_output_0/dense/dense.4/Gemm_Add"Add
+V
+/film/Gather_output_0
+/film/Constant_2_output_0/film/Add_output_0	/film/Add"Add
+¶
+:/ev/ev.2/Gemm_output_0_MatMul_output_quantized_cast_output
+'/ev/ev.2/Gemm_MatMul_quant_scales_mul:0/ev/ev.2/Gemm_output_0_MatMul+/ev/ev.2/Gemm_MatMul_quant_output_scale_mul"Mul
+Ê
+6/enc/enc.0/se/f1/Gemm_output_0_MatMul_output_quantizedB/enc/enc.0/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output;/enc/enc.0/se/f1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+׀
+8/enc/enc.0/se/f1_1/Gemm_output_0_MatMul_output_quantizedD/enc/enc.0/se/f1_1/Gemm_output_0_MatMul_output_quantized_cast_output=/enc/enc.0/se/f1_1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+Ê
+6/rel/rel.0/se/f1/Gemm_output_0_MatMul_output_quantizedB/rel/rel.0/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output;/rel/rel.0/se/f1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+W
+/dense/dense.4/Gemm_output_0/dense/dense.5/Relu_output_0/dense/dense.5/Relu"Relu
+S
+/film/Add_output_0
+/film/Constant_3_output_0/film/Div_output_0	/film/Div"Div
+\
+/ev/ev.2/Gemm_output_0_MatMul
+m.ev.2.bias/ev/ev.2/Gemm_output_0/ev/ev.2/Gemm_Add"Add
+ײ
+B/enc/enc.0/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output
+//enc/enc.0/se/f1/Gemm_MatMul_quant_scales_mul:0%/enc/enc.0/se/f1/Gemm_output_0_MatMul3/enc/enc.0/se/f1/Gemm_MatMul_quant_output_scale_mul"Mul
+Þ
+D/enc/enc.0/se/f1_1/Gemm_output_0_MatMul_output_quantized_cast_output
+1/enc/enc.0/se/f1_1/Gemm_MatMul_quant_scales_mul:0'/enc/enc.0/se/f1_1/Gemm_output_0_MatMul5/enc/enc.0/se/f1_1/Gemm_MatMul_quant_output_scale_mul"Mul
+ײ
+B/rel/rel.0/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output
+//rel/rel.0/se/f1/Gemm_MatMul_quant_scales_mul:0%/rel/rel.0/se/f1/Gemm_output_0_MatMul3/rel/rel.0/se/f1/Gemm_MatMul_quant_output_scale_mul"Mul
+S
+/film/Div_output_0
+/film/Constant_4_output_0/film/Mul_output_0	/film/Mul"Mul
+W
+/film/Div_output_0
+/film/Constant_5_output_0/film/Mul_1_output_0/film/Mul_1"Mul
+E
+/ev/ev.2/Gemm_output_0/ev/ev.3/Relu_output_0/ev/ev.3/Relu"Relu
+
+%/enc/enc.0/se/f1/Gemm_output_0_MatMul
+m.csi.enc.0.se.f1.bias/enc/enc.0/se/f1/Gemm_output_0/enc/enc.0/se/f1/Gemm_Add"Add
+…
+'/enc/enc.0/se/f1_1/Gemm_output_0_MatMul
+m.csi.enc.0.se.f1.bias /enc/enc.0/se/f1_1/Gemm_output_0/enc/enc.0/se/f1_1/Gemm_Add"Add
+
+%/rel/rel.0/se/f1/Gemm_output_0_MatMul
+m.csi.rel.0.se.f1.bias/rel/rel.0/se/f1/Gemm_output_0/rel/rel.0/se/f1/Gemm_Add"Add
+‘
+/film/net/net.2/Gemm_output_0
+/film/Constant_1_output_0
+/film/Mul_output_0
+/film/Constant_output_0/film/Slice_output_0/film/Slice"Slice
+
+/film/net/net.2/Gemm_output_0
+/film/Mul_output_0
+/film/Mul_1_output_0
+/film/Constant_output_0/film/Slice_1_output_0/film/Slice_1"Slice
+¹
+/ev/ev.3/Relu_output_0 /ev/ev.3/Relu_output_0_quantized/ev/ev.3/Relu_output_0_scale!/ev/ev.3/Relu_output_0_zero_point%/ev/ev.3/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+W
+/enc/enc.0/se/f1/Gemm_output_0/enc/enc.0/se/Relu_output_0/enc/enc.0/se/Relu"Relu
+]
+ /enc/enc.0/se/f1_1/Gemm_output_0/enc/enc.0/se_1/Relu_output_0/enc/enc.0/se_1/Relu"Relu
+W
+/rel/rel.0/se/f1/Gemm_output_0/rel/rel.0/se/Relu_output_0/rel/rel.0/se/Relu"Relu
+
+/ev/ev.3/Relu_output_0_scale
+m.ev.4.weight_T_scale'/ev/ev.4/Gemm_MatMul_quant_scales_mul:0%/ev/ev.4/Gemm_MatMul_quant_scales_mul"Mul
+׳
+ /ev/ev.3/Relu_output_0_quantized
+m.ev.4.weight_T_quantized
+!/ev/ev.3/Relu_output_0_zero_point
+m.ev.4.weight_T_zero_point./ev/ev.4/Gemm_output_0_MatMul_output_quantized/ev/ev.4/Gemm_MatMul_quant"MatMulInteger
+ׂ
+/enc/enc.0/se/Relu_output_0%/enc/enc.0/se/Relu_output_0_quantized!/enc/enc.0/se/Relu_output_0_scale&/enc/enc.0/se/Relu_output_0_zero_point*/enc/enc.0/se/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+Ü
+/enc/enc.0/se_1/Relu_output_0'/enc/enc.0/se_1/Relu_output_0_quantized#/enc/enc.0/se_1/Relu_output_0_scale(/enc/enc.0/se_1/Relu_output_0_zero_point,/enc/enc.0/se_1/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+ׂ
+/rel/rel.0/se/Relu_output_0%/rel/rel.0/se/Relu_output_0_quantized!/rel/rel.0/se/Relu_output_0_scale&/rel/rel.0/se/Relu_output_0_zero_point*/rel/rel.0/se/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+²
+./ev/ev.4/Gemm_output_0_MatMul_output_quantized:/ev/ev.4/Gemm_output_0_MatMul_output_quantized_cast_output3/ev/ev.4/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+×
+!/enc/enc.0/se/Relu_output_0_scale
+ m.csi.enc.0.se.f2.weight_T_scale//enc/enc.0/se/f2/Gemm_MatMul_quant_scales_mul:0-/enc/enc.0/se/f2/Gemm_MatMul_quant_scales_mul"Mul
+‡
+%/enc/enc.0/se/Relu_output_0_quantized
+$m.csi.enc.0.se.f2.weight_T_quantized
+&/enc/enc.0/se/Relu_output_0_zero_point
+%m.csi.enc.0.se.f2.weight_T_zero_point6/enc/enc.0/se/f2/Gemm_output_0_MatMul_output_quantized"/enc/enc.0/se/f2/Gemm_MatMul_quant"MatMulInteger
+°
+#/enc/enc.0/se_1/Relu_output_0_scale
+ m.csi.enc.0.se.f2.weight_T_scale1/enc/enc.0/se/f2_1/Gemm_MatMul_quant_scales_mul:0//enc/enc.0/se/f2_1/Gemm_MatMul_quant_scales_mul"Mul
+
+'/enc/enc.0/se_1/Relu_output_0_quantized
+$m.csi.enc.0.se.f2.weight_T_quantized
+(/enc/enc.0/se_1/Relu_output_0_zero_point
+%m.csi.enc.0.se.f2.weight_T_zero_point8/enc/enc.0/se/f2_1/Gemm_output_0_MatMul_output_quantized$/enc/enc.0/se/f2_1/Gemm_MatMul_quant"MatMulInteger
+×
+!/rel/rel.0/se/Relu_output_0_scale
+ m.csi.rel.0.se.f2.weight_T_scale//rel/rel.0/se/f2/Gemm_MatMul_quant_scales_mul:0-/rel/rel.0/se/f2/Gemm_MatMul_quant_scales_mul"Mul
+‡
+%/rel/rel.0/se/Relu_output_0_quantized
+$m.csi.rel.0.se.f2.weight_T_quantized
+&/rel/rel.0/se/Relu_output_0_zero_point
+%m.csi.rel.0.se.f2.weight_T_zero_point6/rel/rel.0/se/f2/Gemm_output_0_MatMul_output_quantized"/rel/rel.0/se/f2/Gemm_MatMul_quant"MatMulInteger
+¶
+:/ev/ev.4/Gemm_output_0_MatMul_output_quantized_cast_output
+'/ev/ev.4/Gemm_MatMul_quant_scales_mul:0/ev/ev.4/Gemm_output_0_MatMul+/ev/ev.4/Gemm_MatMul_quant_output_scale_mul"Mul
+Ê
+6/enc/enc.0/se/f2/Gemm_output_0_MatMul_output_quantizedB/enc/enc.0/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output;/enc/enc.0/se/f2/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+׀
+8/enc/enc.0/se/f2_1/Gemm_output_0_MatMul_output_quantizedD/enc/enc.0/se/f2_1/Gemm_output_0_MatMul_output_quantized_cast_output=/enc/enc.0/se/f2_1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+Ê
+6/rel/rel.0/se/f2/Gemm_output_0_MatMul_output_quantizedB/rel/rel.0/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output;/rel/rel.0/se/f2/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+\
+/ev/ev.4/Gemm_output_0_MatMul
+m.ev.4.bias/ev/ev.4/Gemm_output_0/ev/ev.4/Gemm_Add"Add
+ײ
+B/enc/enc.0/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output
+//enc/enc.0/se/f2/Gemm_MatMul_quant_scales_mul:0%/enc/enc.0/se/f2/Gemm_output_0_MatMul3/enc/enc.0/se/f2/Gemm_MatMul_quant_output_scale_mul"Mul
+Þ
+D/enc/enc.0/se/f2_1/Gemm_output_0_MatMul_output_quantized_cast_output
+1/enc/enc.0/se/f2_1/Gemm_MatMul_quant_scales_mul:0'/enc/enc.0/se/f2_1/Gemm_output_0_MatMul5/enc/enc.0/se/f2_1/Gemm_MatMul_quant_output_scale_mul"Mul
+ײ
+B/rel/rel.0/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output
+//rel/rel.0/se/f2/Gemm_MatMul_quant_scales_mul:0%/rel/rel.0/se/f2/Gemm_output_0_MatMul3/rel/rel.0/se/f2/Gemm_MatMul_quant_output_scale_mul"Mul
+Y
+/ev/ev.4/Gemm_output_0
+/Constant_28_output_0/Squeeze_1_output_0
+/Squeeze_1"Squeeze
+
+%/enc/enc.0/se/f2/Gemm_output_0_MatMul
+m.csi.enc.0.se.f2.bias/enc/enc.0/se/f2/Gemm_output_0/enc/enc.0/se/f2/Gemm_Add"Add
+…
+'/enc/enc.0/se/f2_1/Gemm_output_0_MatMul
+m.csi.enc.0.se.f2.bias /enc/enc.0/se/f2_1/Gemm_output_0/enc/enc.0/se/f2_1/Gemm_Add"Add
+
+%/rel/rel.0/se/f2/Gemm_output_0_MatMul
+m.csi.rel.0.se.f2.bias/rel/rel.0/se/f2/Gemm_output_0/rel/rel.0/se/f2/Gemm_Add"Add
+>
+/Squeeze_1_output_0/Softplus_output_0	/Softplus"Softplus
+`
+/enc/enc.0/se/f2/Gemm_output_0/enc/enc.0/se/Sigmoid_output_0/enc/enc.0/se/Sigmoid"Sigmoid
+f
+ /enc/enc.0/se/f2_1/Gemm_output_0 /enc/enc.0/se_1/Sigmoid_output_0/enc/enc.0/se_1/Sigmoid"Sigmoid
+`
+/rel/rel.0/se/f2/Gemm_output_0/rel/rel.0/se/Sigmoid_output_0/rel/rel.0/se/Sigmoid"Sigmoid
+‡
+/enc/enc.0/se/Sigmoid_output_0
+/enc/enc.0/se/Constant_output_0 /enc/enc.0/se/Unsqueeze_output_0/enc/enc.0/se/Unsqueeze"	Unsqueeze
+
+ /enc/enc.0/se_1/Sigmoid_output_0
+!/enc/enc.0/se_1/Constant_output_0"/enc/enc.0/se_1/Unsqueeze_output_0/enc/enc.0/se_1/Unsqueeze"	Unsqueeze
+‡
+/rel/rel.0/se/Sigmoid_output_0
+/rel/rel.0/se/Constant_output_0 /rel/rel.0/se/Unsqueeze_output_0/rel/rel.0/se/Unsqueeze"	Unsqueeze
+p
+/enc/enc.0/Relu_output_0
+ /enc/enc.0/se/Unsqueeze_output_0/enc/enc.0/se/Mul_output_0/enc/enc.0/se/Mul"Mul
+x
+/enc/enc.0_1/Relu_output_0
+"/enc/enc.0/se_1/Unsqueeze_output_0/enc/enc.0/se_1/Mul_output_0/enc/enc.0/se_1/Mul"Mul
+p
+/rel/rel.0/Relu_output_0
+ /rel/rel.0/se/Unsqueeze_output_0/rel/rel.0/se/Mul_output_0/rel/rel.0/se/Mul"Mul
+ֽ
+/enc/enc.0/se/Mul_output_0$/enc/enc.0/se/Mul_output_0_quantized /enc/enc.0/se/Mul_output_0_scale%/enc/enc.0/se/Mul_output_0_zero_point)/enc/enc.0/se/Mul_output_0_QuantizeLinear"DynamicQuantizeLinear
+׳
+/enc/enc.0/se_1/Mul_output_0&/enc/enc.0/se_1/Mul_output_0_quantized"/enc/enc.0/se_1/Mul_output_0_scale'/enc/enc.0/se_1/Mul_output_0_zero_point+/enc/enc.0/se_1/Mul_output_0_QuantizeLinear"DynamicQuantizeLinear
+ֽ
+/rel/rel.0/se/Mul_output_0$/rel/rel.0/se/Mul_output_0_quantized /rel/rel.0/se/Mul_output_0_scale%/rel/rel.0/se/Mul_output_0_zero_point)/rel/rel.0/se/Mul_output_0_QuantizeLinear"DynamicQuantizeLinear
+
+ /enc/enc.0/se/Mul_output_0_scale
+m.csi.enc.1.dw.weight_scale%/enc/enc.1/dw/Conv_quant_scales_mul:0#/enc/enc.1/dw/Conv_quant_scales_mul"Mul
+¹
+$/enc/enc.0/se/Mul_output_0_quantized
+m.csi.enc.1.dw.weight_quantized
+%/enc/enc.0/se/Mul_output_0_zero_point
+ m.csi.enc.1.dw.weight_zero_point,/enc/enc.1/dw/Conv_output_0_output_quantized/enc/enc.1/dw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@@ *
+strides@ 
+–
+"/enc/enc.0/se_1/Mul_output_0_scale
+m.csi.enc.1.dw.weight_scale'/enc/enc.1/dw_1/Conv_quant_scales_mul:0%/enc/enc.1/dw_1/Conv_quant_scales_mul"Mul
+ֱ
+&/enc/enc.0/se_1/Mul_output_0_quantized
+m.csi.enc.1.dw.weight_quantized
+'/enc/enc.0/se_1/Mul_output_0_zero_point
+ m.csi.enc.1.dw.weight_zero_point./enc/enc.1/dw_1/Conv_output_0_output_quantized/enc/enc.1/dw_1/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@@ *
+strides@ 
+
+ /rel/rel.0/se/Mul_output_0_scale
+m.csi.rel.1.dw.weight_scale%/rel/rel.1/dw/Conv_quant_scales_mul:0#/rel/rel.1/dw/Conv_quant_scales_mul"Mul
+¹
+$/rel/rel.0/se/Mul_output_0_quantized
+m.csi.rel.1.dw.weight_quantized
+%/rel/rel.0/se/Mul_output_0_zero_point
+ m.csi.rel.1.dw.weight_zero_point,/rel/rel.1/dw/Conv_output_0_output_quantized/rel/rel.1/dw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@@ *
+strides@ 
+¬
+,/enc/enc.1/dw/Conv_output_0_output_quantized8/enc/enc.1/dw/Conv_output_0_output_quantized_cast_output1/enc/enc.1/dw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+²
+./enc/enc.1/dw_1/Conv_output_0_output_quantized:/enc/enc.1/dw_1/Conv_output_0_output_quantized_cast_output3/enc/enc.1/dw_1/Conv_output_0_output_quantized_cast"Cast*	
+to 
+¬
+,/rel/rel.1/dw/Conv_output_0_output_quantized8/rel/rel.1/dw/Conv_output_0_output_quantized_cast_output1/rel/rel.1/dw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+®
+8/enc/enc.1/dw/Conv_output_0_output_quantized_cast_output
+%/enc/enc.1/dw/Conv_quant_scales_mul:0/enc/enc.1/dw/Conv_output_0)/enc/enc.1/dw/Conv_quant_output_scale_mul"Mul
+¶
+:/enc/enc.1/dw_1/Conv_output_0_output_quantized_cast_output
+'/enc/enc.1/dw_1/Conv_quant_scales_mul:0/enc/enc.1/dw_1/Conv_output_0+/enc/enc.1/dw_1/Conv_quant_output_scale_mul"Mul
+®
+8/rel/rel.1/dw/Conv_output_0_output_quantized_cast_output
+%/rel/rel.1/dw/Conv_quant_scales_mul:0/rel/rel.1/dw/Conv_output_0)/rel/rel.1/dw/Conv_quant_output_scale_mul"Mul
+ׂ
+/enc/enc.1/dw/Conv_output_0%/enc/enc.1/dw/Conv_output_0_quantized!/enc/enc.1/dw/Conv_output_0_scale&/enc/enc.1/dw/Conv_output_0_zero_point*/enc/enc.1/dw/Conv_output_0_QuantizeLinear"DynamicQuantizeLinear
+Ü
+/enc/enc.1/dw_1/Conv_output_0'/enc/enc.1/dw_1/Conv_output_0_quantized#/enc/enc.1/dw_1/Conv_output_0_scale(/enc/enc.1/dw_1/Conv_output_0_zero_point,/enc/enc.1/dw_1/Conv_output_0_QuantizeLinear"DynamicQuantizeLinear
+ׂ
+/rel/rel.1/dw/Conv_output_0%/rel/rel.1/dw/Conv_output_0_quantized!/rel/rel.1/dw/Conv_output_0_scale&/rel/rel.1/dw/Conv_output_0_zero_point*/rel/rel.1/dw/Conv_output_0_QuantizeLinear"DynamicQuantizeLinear
+
+!/enc/enc.1/dw/Conv_output_0_scale
+onnx::Conv_278_scale%/enc/enc.1/pw/Conv_quant_scales_mul:0#/enc/enc.1/pw/Conv_quant_scales_mul"Mul
+­
+%/enc/enc.1/dw/Conv_output_0_quantized
+onnx::Conv_278_quantized
+&/enc/enc.1/dw/Conv_output_0_zero_point
+onnx::Conv_278_zero_point,/enc/enc.1/pw/Conv_output_0_output_quantized/enc/enc.1/pw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+
+#/enc/enc.1/dw_1/Conv_output_0_scale
+onnx::Conv_284_scale'/enc/enc.1/pw_1/Conv_quant_scales_mul:0%/enc/enc.1/pw_1/Conv_quant_scales_mul"Mul
+µ
+'/enc/enc.1/dw_1/Conv_output_0_quantized
+onnx::Conv_284_quantized
+(/enc/enc.1/dw_1/Conv_output_0_zero_point
+onnx::Conv_284_zero_point./enc/enc.1/pw_1/Conv_output_0_output_quantized/enc/enc.1/pw_1/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+
+!/rel/rel.1/dw/Conv_output_0_scale
+onnx::Conv_290_scale%/rel/rel.1/pw/Conv_quant_scales_mul:0#/rel/rel.1/pw/Conv_quant_scales_mul"Mul
+­
+%/rel/rel.1/dw/Conv_output_0_quantized
+onnx::Conv_290_quantized
+&/rel/rel.1/dw/Conv_output_0_zero_point
+onnx::Conv_290_zero_point,/rel/rel.1/pw/Conv_output_0_output_quantized/rel/rel.1/pw/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+¬
+,/enc/enc.1/pw/Conv_output_0_output_quantized8/enc/enc.1/pw/Conv_output_0_output_quantized_cast_output1/enc/enc.1/pw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+²
+./enc/enc.1/pw_1/Conv_output_0_output_quantized:/enc/enc.1/pw_1/Conv_output_0_output_quantized_cast_output3/enc/enc.1/pw_1/Conv_output_0_output_quantized_cast"Cast*	
+to 
+¬
+,/rel/rel.1/pw/Conv_output_0_output_quantized8/rel/rel.1/pw/Conv_output_0_output_quantized_cast_output1/rel/rel.1/pw/Conv_output_0_output_quantized_cast"Cast*	
+to 
+ֱ
+8/enc/enc.1/pw/Conv_output_0_output_quantized_cast_output
+%/enc/enc.1/pw/Conv_quant_scales_mul:0./enc/enc.1/pw/Conv_output_0quant_scaled_output)/enc/enc.1/pw/Conv_quant_output_scale_mul"Mul
+ֹ
+:/enc/enc.1/pw_1/Conv_output_0_output_quantized_cast_output
+'/enc/enc.1/pw_1/Conv_quant_scales_mul:00/enc/enc.1/pw_1/Conv_output_0quant_scaled_output+/enc/enc.1/pw_1/Conv_quant_output_scale_mul"Mul
+ֱ
+8/rel/rel.1/pw/Conv_output_0_output_quantized_cast_output
+%/rel/rel.1/pw/Conv_quant_scales_mul:0./rel/rel.1/pw/Conv_output_0quant_scaled_output)/rel/rel.1/pw/Conv_quant_output_scale_mul"Mul
+©
+./enc/enc.1/pw/Conv_output_0quant_scaled_output
+//enc/enc.1/pw/Conv_output_0_bias_reshape_output/enc/enc.1/pw/Conv_output_0$/enc/enc.1/pw/Conv_output_0_bias_add"Add
+±
+0/enc/enc.1/pw_1/Conv_output_0quant_scaled_output
+1/enc/enc.1/pw_1/Conv_output_0_bias_reshape_output/enc/enc.1/pw_1/Conv_output_0&/enc/enc.1/pw_1/Conv_output_0_bias_add"Add
+©
+./rel/rel.1/pw/Conv_output_0quant_scaled_output
+//rel/rel.1/pw/Conv_output_0_bias_reshape_output/rel/rel.1/pw/Conv_output_0$/rel/rel.1/pw/Conv_output_0_bias_add"Add
+N
+/enc/enc.1/pw/Conv_output_0/enc/enc.1/Relu_output_0/enc/enc.1/Relu"Relu
+T
+/enc/enc.1/pw_1/Conv_output_0/enc/enc.1_1/Relu_output_0/enc/enc.1_1/Relu"Relu
+N
+/rel/rel.1/pw/Conv_output_0/rel/rel.1/Relu_output_0/rel/rel.1/Relu"Relu
+
+/enc/enc.1/Relu_output_0!/enc/enc.1/se/ReduceMean_output_0/enc/enc.1/se/ReduceMean"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+
+/enc/enc.1_1/Relu_output_0#/enc/enc.1/se_1/ReduceMean_output_0/enc/enc.1/se_1/ReduceMean"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+
+/rel/rel.1/Relu_output_0!/rel/rel.1/se/ReduceMean_output_0/rel/rel.1/se/ReduceMean"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+נ
+!/enc/enc.1/se/ReduceMean_output_0+/enc/enc.1/se/ReduceMean_output_0_quantized'/enc/enc.1/se/ReduceMean_output_0_scale,/enc/enc.1/se/ReduceMean_output_0_zero_point0/enc/enc.1/se/ReduceMean_output_0_QuantizeLinear"DynamicQuantizeLinear
+ת
+#/enc/enc.1/se_1/ReduceMean_output_0-/enc/enc.1/se_1/ReduceMean_output_0_quantized)/enc/enc.1/se_1/ReduceMean_output_0_scale./enc/enc.1/se_1/ReduceMean_output_0_zero_point2/enc/enc.1/se_1/ReduceMean_output_0_QuantizeLinear"DynamicQuantizeLinear
+נ
+!/rel/rel.1/se/ReduceMean_output_0+/rel/rel.1/se/ReduceMean_output_0_quantized'/rel/rel.1/se/ReduceMean_output_0_scale,/rel/rel.1/se/ReduceMean_output_0_zero_point0/rel/rel.1/se/ReduceMean_output_0_QuantizeLinear"DynamicQuantizeLinear
+°
+'/enc/enc.1/se/ReduceMean_output_0_scale
+ m.csi.enc.1.se.f1.weight_T_scale//enc/enc.1/se/f1/Gemm_MatMul_quant_scales_mul:0-/enc/enc.1/se/f1/Gemm_MatMul_quant_scales_mul"Mul
+“
++/enc/enc.1/se/ReduceMean_output_0_quantized
+$m.csi.enc.1.se.f1.weight_T_quantized
+,/enc/enc.1/se/ReduceMean_output_0_zero_point
+%m.csi.enc.1.se.f1.weight_T_zero_point6/enc/enc.1/se/f1/Gemm_output_0_MatMul_output_quantized"/enc/enc.1/se/f1/Gemm_MatMul_quant"MatMulInteger
+¶
+)/enc/enc.1/se_1/ReduceMean_output_0_scale
+ m.csi.enc.1.se.f1.weight_T_scale1/enc/enc.1/se/f1_1/Gemm_MatMul_quant_scales_mul:0//enc/enc.1/se/f1_1/Gemm_MatMul_quant_scales_mul"Mul
+›
+-/enc/enc.1/se_1/ReduceMean_output_0_quantized
+$m.csi.enc.1.se.f1.weight_T_quantized
+./enc/enc.1/se_1/ReduceMean_output_0_zero_point
+%m.csi.enc.1.se.f1.weight_T_zero_point8/enc/enc.1/se/f1_1/Gemm_output_0_MatMul_output_quantized$/enc/enc.1/se/f1_1/Gemm_MatMul_quant"MatMulInteger
+°
+'/rel/rel.1/se/ReduceMean_output_0_scale
+ m.csi.rel.1.se.f1.weight_T_scale//rel/rel.1/se/f1/Gemm_MatMul_quant_scales_mul:0-/rel/rel.1/se/f1/Gemm_MatMul_quant_scales_mul"Mul
+“
++/rel/rel.1/se/ReduceMean_output_0_quantized
+$m.csi.rel.1.se.f1.weight_T_quantized
+,/rel/rel.1/se/ReduceMean_output_0_zero_point
+%m.csi.rel.1.se.f1.weight_T_zero_point6/rel/rel.1/se/f1/Gemm_output_0_MatMul_output_quantized"/rel/rel.1/se/f1/Gemm_MatMul_quant"MatMulInteger
+Ê
+6/enc/enc.1/se/f1/Gemm_output_0_MatMul_output_quantizedB/enc/enc.1/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output;/enc/enc.1/se/f1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+׀
+8/enc/enc.1/se/f1_1/Gemm_output_0_MatMul_output_quantizedD/enc/enc.1/se/f1_1/Gemm_output_0_MatMul_output_quantized_cast_output=/enc/enc.1/se/f1_1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+Ê
+6/rel/rel.1/se/f1/Gemm_output_0_MatMul_output_quantizedB/rel/rel.1/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output;/rel/rel.1/se/f1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+ײ
+B/enc/enc.1/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output
+//enc/enc.1/se/f1/Gemm_MatMul_quant_scales_mul:0%/enc/enc.1/se/f1/Gemm_output_0_MatMul3/enc/enc.1/se/f1/Gemm_MatMul_quant_output_scale_mul"Mul
+Þ
+D/enc/enc.1/se/f1_1/Gemm_output_0_MatMul_output_quantized_cast_output
+1/enc/enc.1/se/f1_1/Gemm_MatMul_quant_scales_mul:0'/enc/enc.1/se/f1_1/Gemm_output_0_MatMul5/enc/enc.1/se/f1_1/Gemm_MatMul_quant_output_scale_mul"Mul
+ײ
+B/rel/rel.1/se/f1/Gemm_output_0_MatMul_output_quantized_cast_output
+//rel/rel.1/se/f1/Gemm_MatMul_quant_scales_mul:0%/rel/rel.1/se/f1/Gemm_output_0_MatMul3/rel/rel.1/se/f1/Gemm_MatMul_quant_output_scale_mul"Mul
+
+%/enc/enc.1/se/f1/Gemm_output_0_MatMul
+m.csi.enc.1.se.f1.bias/enc/enc.1/se/f1/Gemm_output_0/enc/enc.1/se/f1/Gemm_Add"Add
+…
+'/enc/enc.1/se/f1_1/Gemm_output_0_MatMul
+m.csi.enc.1.se.f1.bias /enc/enc.1/se/f1_1/Gemm_output_0/enc/enc.1/se/f1_1/Gemm_Add"Add
+
+%/rel/rel.1/se/f1/Gemm_output_0_MatMul
+m.csi.rel.1.se.f1.bias/rel/rel.1/se/f1/Gemm_output_0/rel/rel.1/se/f1/Gemm_Add"Add
+W
+/enc/enc.1/se/f1/Gemm_output_0/enc/enc.1/se/Relu_output_0/enc/enc.1/se/Relu"Relu
+]
+ /enc/enc.1/se/f1_1/Gemm_output_0/enc/enc.1/se_1/Relu_output_0/enc/enc.1/se_1/Relu"Relu
+W
+/rel/rel.1/se/f1/Gemm_output_0/rel/rel.1/se/Relu_output_0/rel/rel.1/se/Relu"Relu
+ׂ
+/enc/enc.1/se/Relu_output_0%/enc/enc.1/se/Relu_output_0_quantized!/enc/enc.1/se/Relu_output_0_scale&/enc/enc.1/se/Relu_output_0_zero_point*/enc/enc.1/se/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+Ü
+/enc/enc.1/se_1/Relu_output_0'/enc/enc.1/se_1/Relu_output_0_quantized#/enc/enc.1/se_1/Relu_output_0_scale(/enc/enc.1/se_1/Relu_output_0_zero_point,/enc/enc.1/se_1/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+ׂ
+/rel/rel.1/se/Relu_output_0%/rel/rel.1/se/Relu_output_0_quantized!/rel/rel.1/se/Relu_output_0_scale&/rel/rel.1/se/Relu_output_0_zero_point*/rel/rel.1/se/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+×
+!/enc/enc.1/se/Relu_output_0_scale
+ m.csi.enc.1.se.f2.weight_T_scale//enc/enc.1/se/f2/Gemm_MatMul_quant_scales_mul:0-/enc/enc.1/se/f2/Gemm_MatMul_quant_scales_mul"Mul
+‡
+%/enc/enc.1/se/Relu_output_0_quantized
+$m.csi.enc.1.se.f2.weight_T_quantized
+&/enc/enc.1/se/Relu_output_0_zero_point
+%m.csi.enc.1.se.f2.weight_T_zero_point6/enc/enc.1/se/f2/Gemm_output_0_MatMul_output_quantized"/enc/enc.1/se/f2/Gemm_MatMul_quant"MatMulInteger
+°
+#/enc/enc.1/se_1/Relu_output_0_scale
+ m.csi.enc.1.se.f2.weight_T_scale1/enc/enc.1/se/f2_1/Gemm_MatMul_quant_scales_mul:0//enc/enc.1/se/f2_1/Gemm_MatMul_quant_scales_mul"Mul
+
+'/enc/enc.1/se_1/Relu_output_0_quantized
+$m.csi.enc.1.se.f2.weight_T_quantized
+(/enc/enc.1/se_1/Relu_output_0_zero_point
+%m.csi.enc.1.se.f2.weight_T_zero_point8/enc/enc.1/se/f2_1/Gemm_output_0_MatMul_output_quantized$/enc/enc.1/se/f2_1/Gemm_MatMul_quant"MatMulInteger
+×
+!/rel/rel.1/se/Relu_output_0_scale
+ m.csi.rel.1.se.f2.weight_T_scale//rel/rel.1/se/f2/Gemm_MatMul_quant_scales_mul:0-/rel/rel.1/se/f2/Gemm_MatMul_quant_scales_mul"Mul
+‡
+%/rel/rel.1/se/Relu_output_0_quantized
+$m.csi.rel.1.se.f2.weight_T_quantized
+&/rel/rel.1/se/Relu_output_0_zero_point
+%m.csi.rel.1.se.f2.weight_T_zero_point6/rel/rel.1/se/f2/Gemm_output_0_MatMul_output_quantized"/rel/rel.1/se/f2/Gemm_MatMul_quant"MatMulInteger
+Ê
+6/enc/enc.1/se/f2/Gemm_output_0_MatMul_output_quantizedB/enc/enc.1/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output;/enc/enc.1/se/f2/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+׀
+8/enc/enc.1/se/f2_1/Gemm_output_0_MatMul_output_quantizedD/enc/enc.1/se/f2_1/Gemm_output_0_MatMul_output_quantized_cast_output=/enc/enc.1/se/f2_1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+Ê
+6/rel/rel.1/se/f2/Gemm_output_0_MatMul_output_quantizedB/rel/rel.1/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output;/rel/rel.1/se/f2/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+ײ
+B/enc/enc.1/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output
+//enc/enc.1/se/f2/Gemm_MatMul_quant_scales_mul:0%/enc/enc.1/se/f2/Gemm_output_0_MatMul3/enc/enc.1/se/f2/Gemm_MatMul_quant_output_scale_mul"Mul
+Þ
+D/enc/enc.1/se/f2_1/Gemm_output_0_MatMul_output_quantized_cast_output
+1/enc/enc.1/se/f2_1/Gemm_MatMul_quant_scales_mul:0'/enc/enc.1/se/f2_1/Gemm_output_0_MatMul5/enc/enc.1/se/f2_1/Gemm_MatMul_quant_output_scale_mul"Mul
+ײ
+B/rel/rel.1/se/f2/Gemm_output_0_MatMul_output_quantized_cast_output
+//rel/rel.1/se/f2/Gemm_MatMul_quant_scales_mul:0%/rel/rel.1/se/f2/Gemm_output_0_MatMul3/rel/rel.1/se/f2/Gemm_MatMul_quant_output_scale_mul"Mul
+
+%/enc/enc.1/se/f2/Gemm_output_0_MatMul
+m.csi.enc.1.se.f2.bias/enc/enc.1/se/f2/Gemm_output_0/enc/enc.1/se/f2/Gemm_Add"Add
+…
+'/enc/enc.1/se/f2_1/Gemm_output_0_MatMul
+m.csi.enc.1.se.f2.bias /enc/enc.1/se/f2_1/Gemm_output_0/enc/enc.1/se/f2_1/Gemm_Add"Add
+
+%/rel/rel.1/se/f2/Gemm_output_0_MatMul
+m.csi.rel.1.se.f2.bias/rel/rel.1/se/f2/Gemm_output_0/rel/rel.1/se/f2/Gemm_Add"Add
+`
+/enc/enc.1/se/f2/Gemm_output_0/enc/enc.1/se/Sigmoid_output_0/enc/enc.1/se/Sigmoid"Sigmoid
+f
+ /enc/enc.1/se/f2_1/Gemm_output_0 /enc/enc.1/se_1/Sigmoid_output_0/enc/enc.1/se_1/Sigmoid"Sigmoid
+`
+/rel/rel.1/se/f2/Gemm_output_0/rel/rel.1/se/Sigmoid_output_0/rel/rel.1/se/Sigmoid"Sigmoid
+‡
+/enc/enc.1/se/Sigmoid_output_0
+/enc/enc.1/se/Constant_output_0 /enc/enc.1/se/Unsqueeze_output_0/enc/enc.1/se/Unsqueeze"	Unsqueeze
+
+ /enc/enc.1/se_1/Sigmoid_output_0
+!/enc/enc.1/se_1/Constant_output_0"/enc/enc.1/se_1/Unsqueeze_output_0/enc/enc.1/se_1/Unsqueeze"	Unsqueeze
+‡
+/rel/rel.1/se/Sigmoid_output_0
+/rel/rel.1/se/Constant_output_0 /rel/rel.1/se/Unsqueeze_output_0/rel/rel.1/se/Unsqueeze"	Unsqueeze
+p
+/enc/enc.1/Relu_output_0
+ /enc/enc.1/se/Unsqueeze_output_0/enc/enc.1/se/Mul_output_0/enc/enc.1/se/Mul"Mul
+x
+/enc/enc.1_1/Relu_output_0
+"/enc/enc.1/se_1/Unsqueeze_output_0/enc/enc.1/se_1/Mul_output_0/enc/enc.1/se_1/Mul"Mul
+p
+/rel/rel.1/Relu_output_0
+ /rel/rel.1/se/Unsqueeze_output_0/rel/rel.1/se/Mul_output_0/rel/rel.1/se/Mul"Mul
+ֽ
+/enc/enc.1/se/Mul_output_0$/enc/enc.1/se/Mul_output_0_quantized /enc/enc.1/se/Mul_output_0_scale%/enc/enc.1/se/Mul_output_0_zero_point)/enc/enc.1/se/Mul_output_0_QuantizeLinear"DynamicQuantizeLinear
+׳
+/enc/enc.1/se_1/Mul_output_0&/enc/enc.1/se_1/Mul_output_0_quantized"/enc/enc.1/se_1/Mul_output_0_scale'/enc/enc.1/se_1/Mul_output_0_zero_point+/enc/enc.1/se_1/Mul_output_0_QuantizeLinear"DynamicQuantizeLinear
+v
+/rel/rel.1/se/Mul_output_0/ReduceMean_2_output_0/ReduceMean_2"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+y
+ /enc/enc.1/se/Mul_output_0_scale
+m.csi.red.weight_scale/red/Conv_quant_scales_mul:0/red/Conv_quant_scales_mul"Mul
+
+$/enc/enc.1/se/Mul_output_0_quantized
+m.csi.red.weight_quantized
+%/enc/enc.1/se/Mul_output_0_zero_point
+m.csi.red.weight_zero_point#/red/Conv_output_0_output_quantized/red/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+
+"/enc/enc.1/se_1/Mul_output_0_scale
+m.csi.red.weight_scale/red_1/Conv_quant_scales_mul:0/red_1/Conv_quant_scales_mul"Mul
+¥
+&/enc/enc.1/se_1/Mul_output_0_quantized
+m.csi.red.weight_quantized
+'/enc/enc.1/se_1/Mul_output_0_zero_point
+m.csi.red.weight_zero_point%/red_1/Conv_output_0_output_quantized/red_1/Conv_quant"ConvInteger*
+	dilations@ *
+group *
+kernel_shape@ *
+pads@ @  *
+strides@ 
+‘
+#/red/Conv_output_0_output_quantized//red/Conv_output_0_output_quantized_cast_output(/red/Conv_output_0_output_quantized_cast"Cast*	
+to 
+—
+%/red_1/Conv_output_0_output_quantized1/red_1/Conv_output_0_output_quantized_cast_output*/red_1/Conv_output_0_output_quantized_cast"Cast*	
+to 
+
+//red/Conv_output_0_output_quantized_cast_output
+/red/Conv_quant_scales_mul:0/red/Conv_output_0 /red/Conv_quant_output_scale_mul"Mul
+’
+1/red_1/Conv_output_0_output_quantized_cast_output
+/red_1/Conv_quant_scales_mul:0/red_1/Conv_output_0"/red_1/Conv_quant_output_scale_mul"Mul
+1
+/red/Conv_output_0/Relu_output_0/Relu"Relu
+7
+/red_1/Conv_output_0/Relu_2_output_0/Relu_2"Relu
+C
+/Relu_output_0/Flatten_output_0/Flatten"Flatten*
+axis 
+f
+/Relu_output_0/ReduceMean_output_0/ReduceMean"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+I
+/Relu_2_output_0/Flatten_1_output_0
+/Flatten_1"Flatten*
+axis 
+l
+/Relu_2_output_0/ReduceMean_1_output_0/ReduceMean_1"
+ReduceMean*
+axes@ÿÿÿÿÿÿÿÿÿ *
+keepdims  
+ 
+/Flatten_output_0/Flatten_output_0_quantized/Flatten_output_0_scale/Flatten_output_0_zero_point /Flatten_output_0_QuantizeLinear"DynamicQuantizeLinear
+×
+/Flatten_1_output_0/Flatten_1_output_0_quantized/Flatten_1_output_0_scale/Flatten_1_output_0_zero_point"/Flatten_1_output_0_QuantizeLinear"DynamicQuantizeLinear
+ƒ
+/Flatten_output_0_scale
+m.csi.proj.weight_T_scale$/proj/Gemm_MatMul_quant_scales_mul:0"/proj/Gemm_MatMul_quant_scales_mul"Mul
+ֿ
+/Flatten_output_0_quantized
+m.csi.proj.weight_T_quantized
+/Flatten_output_0_zero_point
+m.csi.proj.weight_T_zero_point+/proj/Gemm_output_0_MatMul_output_quantized/proj/Gemm_MatMul_quant"MatMulInteger
+‰
+/Flatten_1_output_0_scale
+m.csi.proj.weight_T_scale&/proj_1/Gemm_MatMul_quant_scales_mul:0$/proj_1/Gemm_MatMul_quant_scales_mul"Mul
+׳
+/Flatten_1_output_0_quantized
+m.csi.proj.weight_T_quantized
+/Flatten_1_output_0_zero_point
+m.csi.proj.weight_T_zero_point-/proj_1/Gemm_output_0_MatMul_output_quantized/proj_1/Gemm_MatMul_quant"MatMulInteger
+©
++/proj/Gemm_output_0_MatMul_output_quantized7/proj/Gemm_output_0_MatMul_output_quantized_cast_output0/proj/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+¯
+-/proj_1/Gemm_output_0_MatMul_output_quantized9/proj_1/Gemm_output_0_MatMul_output_quantized_cast_output2/proj_1/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+×
+7/proj/Gemm_output_0_MatMul_output_quantized_cast_output
+$/proj/Gemm_MatMul_quant_scales_mul:0/proj/Gemm_output_0_MatMul(/proj/Gemm_MatMul_quant_output_scale_mul"Mul
+²
+9/proj_1/Gemm_output_0_MatMul_output_quantized_cast_output
+&/proj_1/Gemm_MatMul_quant_scales_mul:0/proj_1/Gemm_output_0_MatMul*/proj_1/Gemm_MatMul_quant_output_scale_mul"Mul
+W
+/proj/Gemm_output_0_MatMul
+m.csi.proj.bias/proj/Gemm_output_0/proj/Gemm_Add"Add
+]
+/proj_1/Gemm_output_0_MatMul
+m.csi.proj.bias/proj_1/Gemm_output_0/proj_1/Gemm_Add"Add
+6
+/proj/Gemm_output_0/Relu_1_output_0/Relu_1"Relu
+8
+/proj_1/Gemm_output_0/Relu_3_output_0/Relu_3"Relu
+\
+/Relu_1_output_0
+/ReduceMean_output_0/Concat_1_output_0	/Concat_1"Concat*
+axis 
+^
+/Relu_3_output_0
+/ReduceMean_1_output_0/Concat_2_output_0	/Concat_2"Concat*
+axis 
+F
+/Concat_1_output_0
+/Concat_2_output_0/Sub_1_output_0/Sub_1"Sub
+B
+/Concat_1_output_0
+/Concat_2_output_0/Mul_output_0/Mul"Mul
++
+/Sub_1_output_0/Abs_output_0/Abs"Abs
+ˆ
+/Abs_output_0
+/Mul_output_0
+/ReduceMean_2_output_0
+/dense/dense.5/Relu_output_0/Concat_3_output_0	/Concat_3"Concat*
+axis 
+ס
+/Concat_3_output_0
+m.csi.fbn.weight
+m.csi.fbn.bias
+m.csi.fbn.running_mean
+m.csi.fbn.running_var /fbn/BatchNormalization_output_0/fbn/BatchNormalization"BatchNormalization*
+epsilon¬ֵ'7 *
+momentumfff? *
+training_mode  
+`
+/film/Slice_output_0
+ /fbn/BatchNormalization_output_0/film/Mul_2_output_0/film/Mul_2"Mul
+V
+/film/Mul_2_output_0
+/film/Slice_1_output_0/film/Add_1_output_0/film/Add_1"Add
+P
+m.csi.film.alpha
+/film/Add_1_output_0/film/Mul_3_output_0/film/Mul_3"Mul
+`
+ /fbn/BatchNormalization_output_0
+/film/Mul_3_output_0/film/Add_2_output_0/film/Add_2"Add
+¯
+/film/Add_2_output_0/film/Add_2_output_0_quantized/film/Add_2_output_0_scale/film/Add_2_output_0_zero_point#/film/Add_2_output_0_QuantizeLinear"DynamicQuantizeLinear
+–
+/film/Add_2_output_0_scale
+m.csi.head.0.weight_T_scale+/head/head.0/Gemm_MatMul_quant_scales_mul:0)/head/head.0/Gemm_MatMul_quant_scales_mul"Mul
+ח
+/film/Add_2_output_0_quantized
+m.csi.head.0.weight_T_quantized
+/film/Add_2_output_0_zero_point
+ m.csi.head.0.weight_T_zero_point2/head/head.0/Gemm_output_0_MatMul_output_quantized/head/head.0/Gemm_MatMul_quant"MatMulInteger
+¾
+2/head/head.0/Gemm_output_0_MatMul_output_quantized>/head/head.0/Gemm_output_0_MatMul_output_quantized_cast_output7/head/head.0/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+ֶ
+>/head/head.0/Gemm_output_0_MatMul_output_quantized_cast_output
++/head/head.0/Gemm_MatMul_quant_scales_mul:0!/head/head.0/Gemm_output_0_MatMul//head/head.0/Gemm_MatMul_quant_output_scale_mul"Mul
+n
+!/head/head.0/Gemm_output_0_MatMul
+m.csi.head.0.bias/head/head.0/Gemm_output_0/head/head.0/Gemm_Add"Add
+Q
+/head/head.0/Gemm_output_0/head/head.1/Relu_output_0/head/head.1/Relu"Relu
+ֽ
+/head/head.1/Relu_output_0$/head/head.1/Relu_output_0_quantized /head/head.1/Relu_output_0_scale%/head/head.1/Relu_output_0_zero_point)/head/head.1/Relu_output_0_QuantizeLinear"DynamicQuantizeLinear
+
+ /head/head.1/Relu_output_0_scale
+m.csi.head.3.weight_T_scale+/head/head.3/Gemm_MatMul_quant_scales_mul:0)/head/head.3/Gemm_MatMul_quant_scales_mul"Mul
+ף
+$/head/head.1/Relu_output_0_quantized
+m.csi.head.3.weight_T_quantized
+%/head/head.1/Relu_output_0_zero_point
+ m.csi.head.3.weight_T_zero_point2/head/head.3/Gemm_output_0_MatMul_output_quantized/head/head.3/Gemm_MatMul_quant"MatMulInteger
+¾
+2/head/head.3/Gemm_output_0_MatMul_output_quantized>/head/head.3/Gemm_output_0_MatMul_output_quantized_cast_output7/head/head.3/Gemm_output_0_MatMul_output_quantized_cast"Cast*	
+to 
+ֶ
+>/head/head.3/Gemm_output_0_MatMul_output_quantized_cast_output
++/head/head.3/Gemm_MatMul_quant_scales_mul:0!/head/head.3/Gemm_output_0_MatMul//head/head.3/Gemm_MatMul_quant_output_scale_mul"Mul
+n
+!/head/head.3/Gemm_output_0_MatMul
+m.csi.head.3.bias/head/head.3/Gemm_output_0/head/head.3/Gemm_Add"Add
+J
+/head/head.3/Gemm_output_0
+/Constant_27_output_0sc/Squeeze"Squeeze
+&
+sc
+/Softplus_output_0s/Add"Add
+main_graph*.Bm.csi.enc.0.se.f1.biasJ
+¦ֽ=׃Êת½®…™½¿¼‎¼*^Bm.csi.enc.0.se.f2.biasJ@ÿ(ֲ¾eֻw¾–>½ˆהך>מq>aְµ¾)¡>ֻ¶M=¿Dִ£<ÝÚׁ>o¯¾\"=<•¾@ֹ¾kz¾*>Bm.csi.enc.1.se.f1.biasJ ~´@>t׃<cvn=#x$¾N˜~½L־7½<÷£"=* Bm.csi.enc.1.se.f2.biasJ€ֿY6¾¹Xd>ד®c¾םּ¼;ß¿¾<~ױ>מ¥>•¾n´ק<pז•>¼=yu>$ֻC¾×˜_=«O¾¾aנ½"Gי=£O¾װV"½C%>¹R¾8;¾C/>׀£>ש>v¾*ֱn>A¾טB½¢E
+¾י¾€=¾w>¹*˜ Bm.csi.proj.biasJ€S§ֹ¼C.½?_ב¼k;=}ֹ5;"ף»»uק<ud<6נ¼÷¦¥¼Ý{l<”¼¼פאÿ¼÷3$;¼6gא»&†•¼‡r<פכ˜<>$$<י—K½>ב;)נü¼`י־¼גyל;ץה¼׳¢/<ֵFq<עֶ"½!ק¹,½ˆ½*&Bm.csi.rel.0.se.f1.biasJj¸=T>*>Bm.csi.rel.0.se.f2.biasJ ׃Þ
+>1¦=¿:¾h€)½ךf½;•¿₪ ¾קE¦¾*.Bm.csi.rel.1.se.f1.biasJu‡¾²ץ½ÿ^‏½~ת½*^Bm.csi.rel.1.se.f2.biasJ@.d$½v¾>®€H>ָi¿oL¾‚%¿@®ּ¾7†o¿ˆ'<Ú[ֱ¾T׀r½›Oנ½p8G¿#½?ˆגD½‘ֲן<*€Bm.csi.dense.0.biasJ€₪#¥½cמ״<.ֹ<©N'=Y‏ֲ;=ÿ˜=g…=8U&¼U ¼‎¼Q‎='‰=‡Üˆ=¡=וlq½'e;תP¼WֱO½U=f=^†;Þ »p_¼¼Aƒ=Xםu»Jֽ½k’½xDo½ל ב¼=FV¼ֵ*;½%»z¼¢װ½ט
+½21ƒ½׳6•½ֲ®½ֿb=שÛ‹½ֵנ‡½־ :=¼›=I°¼<¿’½Kֻ+;`ז;ֵֶּ<µ1Q=W‘½ֱ(%½•†B¼dB½-f½`a<ׂ‚‚=ֵ¢8°B=¦?½€9½ס’=f*½¶ <=¹ ½j׀<§‰’½",½+½sˆ•½X½Cw©<h`,<®A<›ƒ=Fת§;¹<e½”K½ּ¼ ְ‰=8¼±ֿN½±‘h½7k=Vm¼|ְֳ<&½-üל¼$J½3ru==יQ™½˜"‚½-7=÷_€=‹ף\=
+1½)M=זײ»;¢dב½ֹx=¯6=ֲׂ…¼&ֱ’½ֿ»zlY½קZ½fֹ;£)E=7׳r=Úˆ½ְQ¢½ֵÙ<ƒ„½™4<m,=צ›½ßr›¼	H?=Kr•½Yש¼ִ™5=>ב[<³h¼)ת=½C₪<ךו!=€×½K÷Ú¼*€Bm.csi.dense.1.weightJ€„$n?X¼…?ָH‡?רƒ‚?€€?Lףl?¥)~?û,z?ַd?!‎†?Iv?@מt?›„?\­v?üײˆ?״ֳ€?/Ry?‘?²ƒ?ßכs?Dx?5?ס´v?יVv?9ֹƒ?ƒט…?³o?|R†?ˆ‰u?F w?oתt?וִ?Q¨w?ßת?ץ~?AZu?¡4‡?mGo?xE?a„?Ûְq?ױ$…?‰ם?ֵ׀v?”gv?`4?ֶ¢u?י§…?uu?z+u?)x?ןÿ†?Ùכq?‹}?´q?^?ƒ?ת2‚?ÛRq?A
+„?ִ&?“l?[‡?M₪|?־<~?{u…?»ךx?‹y?¸¥v?M=|?0ts?x‚?Tdj?‰{?פ‏g?6€?¶Ês?M«‡?y“z?+J?kY‚?ג*‚?r?´0{?L@u?Yײ?ֳ?‚?—²t?mÝ‚?ְTo?¬n?‚?פֵ|?ׂw?א?נ‰p?׀…o?Q²k?/צ?€Dƒ?x¾ƒ?›ת€?üop?Vu?zb?Ef€?>ִƒ?©€?*©}?שt?₪Q?רP|?ם¥u?עױ‚?gq?³ {?\ס|?tˆ?ןo?>\x?Gt?ֽ‚~?´z?Q:s?³ˆ?Vf„?û}{?÷o?ֵ†?*€Bm.csi.dense.1.biasJ€ ×״½10S¾-ײ¾s״½6¾A י½­,½ט)2¾¹ֱֽ½)N,¾×&?¾Û‏¾°¾©½’	¾טv7¾מ’¾קPק½&“=¾5ßS½OOW½‘\ ¾װכ+¾ÿi¾
+ׂ½•¹¾ץ	±¼׀ב/¾µֳ<¾¢®½ד%F½Niל½םG¾‏תג½t‏ש½Úiֲ½o+¾O*¾»¼ֱ½זױח½אµ¼½·ץ½”a¾tM¿½ƒu¾ ֳ&¾d½€Z¾Pֱ½³¢ש½vR¥½{¾9ַ½l&½zf”½?צ½Z%₪½{‰¾ֱגG¾‚‰¾Aד ½-ֹ¾ÿ%=-ֽ¾י¾=Hק¼tC†¼ֹ³א½*ׁ’½סֽ(¾`z0¾9ג¾hץ½”~½:ßO¾ז[½0ָ!¾“¨»’\ ½.@4¾׀%¾¿V…½‏¾c½&xû½’ֲֶ½p@Q¼t»½V6¾ג $¾ִ“¾ױת½fה½}¾hב¬½ר$¾ק¾Yo½ `‹¾-¾ּֿ¥½Ý®H¾±v¾û.פ½M@S¾1Þ×½#½¾6X0¾<י׀½‏ֻ½•‘½ג¾ִֻ)¾<:¾ׂÿ½®l¾e¾¬¬¾ג¾tH½ִ<¾¾’s0¾3 ¾¼©J½ֵ÷l¾&Fט½פ(½@ׁV¼*₪€Bm.csi.dense.1.running_meanJ€«ֵ¾פל"=˜‘>Gֳ>q®ה¾ש÷?ƒל#¾p.?„[²½a«=‎נ)½V>פo0¾ÊÞײ½WÙ?‚ֲָ¾ר>×
+_¾L~Ù>ִ¨w>˜'x=™Sג½₪¿`„÷?ל8D¾J›>‎TC?­ ½ִ”ק>,ַ¸½ױM>X´²>f
+ˆ½פ“¿
+טֳ¾_==צִ=\א¾ֵֵw½Sֻ´>y}9>­´ב>¼?ס ¿8¾’¿/t•¼”ז>RBh¾ח¯>•2¼קו½+$	¾¥¿‰=סV!¾ֲ ;¿½½×ג=׃0¾ְ-¿^ױ?Aַ>©½/ü‚>‘¿ס„>X½םי×¾ף¡>׃¹?•%O¾ו5’=£יס>×S›¾[½:-¾\’«¼@c>×÷¾ױ¿¯=:m¿¢k¾8ֲ=¿˜ֿ¾Ùיׁ=אם`½f׃¿\2`=״Y?¾ֲ¯>µ--?{ש=ְ	f>סִ¾ף½m>˜­?%h‏>82¾B²×½d€r¾iUz=n¬ם¼K>
+?‡=X¾0¸D¿ֱ$O¾ָQ;ÚÝ*¿‰_<ֶk?o׳¦¼^c=k7¾[]>עut¾ ©>iX7>¦ץ>ֽך¾31O?ק—>ײÞ¼_ץ›>ך) ¿—=¾t?>ר?]X¼>דִ¢=*£€Bm.csi.dense.1.running_varJ€¦Ý¦>ֱÚ0=¯£¼=;=ַ¯f=®¶ֶ>µף¸=Ù›~=ש;ּ=Û\=<\>•'>i־•=Rן.=זׁג=$ +>©B>yI‰=שv­=צֿO>P<ש=&c¬=ֹ³₪=¥נ“>J!ֲ=x׳H=EÚֳ=j•‰=n>?B’=װtZ>\±ּ=ץ¦ָ=עַ=eֱָ=ר’=ְ†˜=,ֹּ=ַ¾|=ײ,>< ¾=³ם=‏v›=mU>‘l‡>הם×=[gB=Úr=¶
+ּ=ס³>ü¼H>hqִ=ü)ׂ=‘<ֻ=¯o=־w|=…ßÊ=D„.>Q	›=o¦=÷½>˜‰ט=J‏F>Mm]>÷¦ƒ>]ם®=x2ַ=k\>¿=־.–=­aO=+פ‏=ָ‰¿=ֲ“2>o6=•h=ן‘Ù=§q>ּ#6=¿°==ÿ„z>·B=¢O>xװ=>No=ֵ!Ù=@)>†ײ[=§‏>Ú4>
+B‡>׀¯=£‘=Ýo\>IYˆ>¨/>]=³וc=¿רu>ßD5=c2>ֽ±l> M>ץ†=5o>–j=Ùֿ>ס­=g5כ=.‎=En‘>׃₪> jÝ=ט¬=F9‚>QH>hpׁ=P{>t=]1>"ד¢=QP>׳H=¯®=ZÜת=ם›=j ל=*›@Bm.csi.dense.4.biasJ€|7“½ßם¼8pƒ<§³½¡Yh½y¹ץ½G%›=ßֱˆ=0)µ½~ה,>ֲ…Ü¼²(¼:°>‰=€=^½÷²=פ©ֿ<—¬>;7yû½ע3A>aü€;™(=סÙ¼tÊ¼½¶m_½†iu¼€¬´½F	9½»Z8>^א=ק¸¾½¥^'=Ls¥½[״³½‹A=a₪…½©תF<Jqֱ9|½Dב6½•"c=¸Ú<„¼0¼†=rJ—=wֲ·½®ֱ%½®x­»¶ב¼kׁ»½;׃=(n#<G‎>©½ז²¨½½ֳ©ק=<)½°ֻµ<›X½&Wg¼ימ)»װּ9½*÷¨Bm.csi.fbn.weightJ צ”†?¨Y{?!„?cִ‚? ׃~?Þ…~?rר?¥א†?לÚ‚?M‰?F€?‎‏„?ן4€?WF€??A?·<~?%S€?Êִ„?X€?7:‡?,K?ֻ„?ˆב…?ַU‡?³x?‏“~?ƒ?Q„?i]ƒ?£\~?©˜?uxs?הr€?;o?xH‚?¬ב„?ה±s?Dƒ‹?T‰z?“ׁw?ק‏ƒ?hy?¨¸{?ƒ€?—Ym?¡S~?>ֲ€?¹¾ƒ?¶׳„?8ֹ}?”q€? ~n?אטh?("„?ּר{?Eעs?:Ü|?ִa}?Ni?‎{?ֽ~?¢z?™0ƒ?Uv?HÛo?*Ev?2«y?.i?cPr?ױכ†?k
+?”z?ףLy?V~?¯b€?נ?”„?Ý†‹?»‏„?)1?ƒ?;¬‰?nz?¦u?]ƒ?yK€?תw‚?O¡‰?ֲU?ז-‹?©פ?;€??q?‏N?הק?Yׁ?E’?OD…?ױ=†?@•?‹?.•?	L†?b_‰?Oß†?ָֻ?›ֱ†?ַßˆ?ד׳‡?€»„?C?•°‰?«ˆ?<mˆ?_+‰?׀ל‰?¨}ˆ?‰?³ß…?ָו†?§ˆ?ֻ{„?“2„?ˆ?ײֽˆ?Ü=‰?»«…?‎״”?]‚?חˆ?ֽֿ‚?אֶ|?5†?ßT?g]‰?Z:?‡אz?ƒv?¦ÿ?×p‡?ז‰?ׂ£€?C‡?„?§p˜?iּ}?C¡?©?‰?7?‰?ֲא€?€?ּ…?•8?´J˜?₪ˆ?÷€€?³v?wX?²´‚?`ƒ?z–?sץ‚?/נˆ?ˆ[†?>‰?ז†?*¸¨Bm.csi.fbn.biasJ b@=<,>¾1r=ֿ·û<)½‏ָ½eֳ/=C½‚°=.µX½wֲ±=פp~½7<פµ¼g'§=9pח¼Êץƒ=־> –½ˆ½ר~>ָÿa=ָס=ז<|vֲ=rl=H.)¼?÷ֿ=ZÚ„=›p->{>—׃1>¹ב½פ¥Y=ֵ_ׁ;—BD<U,%=†QR=­ˆ¶¼ך7=®?=b6´=Ü9Q¹ז‰o=Ù׃ַ½ÜnM¾ז_½O)$¾‎fֵ½¼¾R>ע‎“½”»—½ׂהַ=G£ֱ½½ֲ>|ז[½Êך ¾v^¡½£1ל½­_¾))½!כ²=,=ִ½rJ§½ֶת½’”¾<ˆ½K"&½הֹÝ¼בpֳ½צזc½^¾ =©O>>×£5>ַJ>÷€½[S½ּב·½ְֻ½U£ד½¿¸3¼ְ-½o=N₪ ½±µ½½ֶנK½&#+½¿F=q>­ײv½Q?מ¼÷פ‡=<ז=ך!½ƒ²R½tVß=d4½oרB=ÿü=xe¢½“:ײ=Ü4ף<¹ר]=°1…=L|§=¢‚½ֿי«==‚³=a¥=ָKu=Ü‏ײ¼klס½ץ״m½³©=0A=!/=ל=רz¼VUX=µjר¼ֹּ§=~~ֲ½)-h=]J=ײ׳ט=־׀"=×X=3ּ=ץאX=8#½…r=÷§½ûײֵ½´»ֽj=­ס÷bC4=–מK½q,˜=ֿ	;}÷½ץ"¾ûש>WU=²ַ;ײFN=¿:=fe©< 8ֱ=P”÷½(2½cw <»Jִ=׳=!=¶ֵY¼R
+’=“¨=¯a<ץר<f¾=ü¥¼eˆ†=װB­<ס\™=ׂ®=*ְ¨Bm.csi.fbn.running_meanJ ­™ק<   `ֿ=¹RV=~=   (Hו=!%ֳ<0½<?#=   ֹן„<      L
+=üSר:   •©¹9½•«;ְsס;B‹=`dP<ה3=qrמ=   xמ<”;“=   °s         (
+”<א“µ<ֻ:°<¿¬<עjt<³sל<³:ֿ<D–§<Ê¯L<t³X<)vM<ִ©”<׀Ft:   <׳>;Ê«;   ׳ש/<„Ùק9ֳץ¸9בl»:   zwU9      ֿü:?=ü3      ִ¶¹7HC¸8ִL;₪‚‚9ׂyָ:;G<   O€:Uַ‘;                Nט;=״;M­ש:„ <µs×:`ֻ<‘ < ט@;#8n:›€;¹י:°; û=^$>:+>,[Þ=Oֵ)>װ­N=7†>Y>U+>G©/>FװO>ƒg4>Xּ>Y‰c>´[>I³M>^^s>ס)צ=T0ׁ=באw>rס=Ü´ײ=c2$=¼U>/ÿ =4שט>)>g†>£?Ýeו<tו¥=׃[?1ג>ׂN=¾Ü>Zü:==©µ->fKּ>ש®Z?ֹÝ¸>×ן=ם-y>u2§;·כ¼>×טג=‏¡Ý=ƒֱ¡=שnU?;´¶>/
+.[=tװ=Wֿ>ש¸1>Urֽ<Q3=qhP=·₪>'=ּ?7%>€">ר‎>"z= €
+?±״‚=|„1>¥Êַ?:³=„ֽ?&פ=ְ`U=/†¼>וֵ׃>$<>´8 > \–>«
+>p.>ְָ=*¿¨Bm.csi.fbn.running_varJ s	¾;   ’׀<GY&<מU<   —»ֽ<[ס¦;2v•;₪r<   l…;      wTû;’­ו9   ‰û8¡¸:ִ«ט:k‚<<4;…u	<״˜=   »s	<‹¹<   >          ך¹‹9טÞ9€‚ְ9‡¡9A^"9~1:gע9פװ‘9פG״8–9ף&ב8ץ9זר€8   _U;pJ79צ¯:   ¦׀ִ:©ו7ְv 7LD"9   ¥k7      08˜#µ/      @«g5`3Ü6zI·9ס7³‚‡9”©i;   s9¬’1:               p<67יֻ6n•7ץ5ֶWn8Zֶ†7»€{6/פ4}«6YDL5™E6;h0;³D<];7§:Ùֶ²<U%9כ@™;vüÊ;(®¸<כ^±;ִם8<v´;&ֽר;
+X@=1¬ִ<P¦<¬>2>	טב=ÿ¸®=kvO>˜=«Û=>»’<נמ=—(=u2o>½©>ױ9ֳ=ֵױ¼>6|‹<ֳ =׳H´>UÚ…>Ý q<£j=}™<Uַ/=°	>ֱ†>¯}>3ך]>fB3=
+'>$Z	;²C>gfK=4{†=\¢נ<††ה>+ßµ>כ3ÛOֵׂ<›v=‘?>x7״=ט¼p<‰׃Ú<o¶<ֵ(x>מÙ>׳G÷=“§>;ֵY>%ֵֵ<½נ>3q;=i…ט=!û>•hi=`> £]=ü¶=·s>O>כװ>c‚ֹ=Mr>$ְ•>תDצ=h6‡=*Bm.csi.film.alphaJץ…¾* Bm.csi.film.net.0.biasJ€ׁ¨¿V½T¬¹=‹d¿Ü¬¬¾ֱ4:=V<¿Jg?T¼_½4ֹ?}¿¹ן–=עֳ—¾^ֻß=«¿ָ>4תm¾{מN?"ָֹ>«\‎¾W™û=ֿ
+'¾R	
+?לר>+n?'<?÷„‰¾	*?עM?½ ?׳י?Y¾¾ֹS=*ב
+׀Bm.csi.film.net.2.biasJְ
+oֱ:½ױ:¾×¥{¼$ג¼^_6=#°½eז»ר½l;=½ g0½¡X,½†›e<ׁ;£-½lwv<¹א£¼ִ¥4½שo<ת:‚½7@l=®½½₪.[½=
+¼W
+h>ז¬¼לÚָ½R8ש¼™כ¾€ƒ ¾9‏}½ <÷ֶ=3ִ;©.¥<©ע™=Ýeק½L½D< Ê=|ֶ	¼}¹נ<\1=N=ü‘©=ק¾Qב¶¼ס4=]{½כû¾£²¶<IÊÛ=—Û=)£½י³½‎…:=*]¾?¼½ַ\>hד=4I<ÿ³<¡כ1½,,י<0QQ=מת]=qװם<‏_³=Üwא= “½g%²¼סשc½0ץÞ<—'¾ֻ…ו½6¾±״–<pa®½הוp½ÚJ==0ƒ»X¬½©5*=®g&>ü¡¼O|»¦ֿ÷ׁo¦½^¬¾Rֳ‘½ןב•½}ר’=|×™½4,¾|ב–<.[¾ך<¨½©¢»‚½Q–"¾ׂ ®½ˆ,|½:לֻ¼
+q<½;R½¹½~2’½Ê/J½[gƒ½’©*½׳Q÷;l₪½~`¶½ז[=iz½Vµ¾½›0(==»ט¼¸שר¼(V‘½nץ÷=ײ־W½‹”ב=«½c½m÷½Ù½¡c½
+Nƒ=¥0ד¼=נ=½ױHk=ֽBׁ<,D·=u¾wּ½»B£=¼מ=Lֶ=נ´;׀+¡½ ״»·~)<»£½—¼<ֳ'ם<ה¹ =ןַ¼=םS½©½qֶ½°מ¼ ;!|½w½!װ½<>2½1׀ß»{יƒ=u¼¥½טl—÷?÷½uצ¯½Cחק;¨ץך¼Fˆ½€‡‡½Dü_½›½µ5#¾ק×½ֳ°U½s=Wwד=fש‘½&נ–=ד„ ¾zp~=ooץ½׀«=ב-½ֵ<ÚZ¡½-¿W=¾F¥½תט¾w=V¨™=ט«ג½:צ¹½q־›½ֻ÷n¼ם¦צ½;¬—½טש÷©¾$טֲ½=Ü<¾P'¾1!¾×|‘=ט‘|½Zqb¼ס¡½ÊZ½Mo¯½ׂ4=&ק*½j{½Wײ½Oגֲ»Uַ½ױס>üx>v3¿=¡Ú+>_ה>Y™¾hַז=£Z׀=qS¾Qע=_`!¾Hֱ=ץס.>:₪ף=>9">N•=iWÜ½ew>ב>ק>”©>÷?ױ=׀w=_Ê=₪—ֽ=ד·=ׂ8>k׃0½e4/¾׃˜װ½”ְ¾´·ג=ˆbּ=זh>¯²¹=ִַש=‏BÞ<Ù½i=+e¾DסÚ=עַÜ=ˆJ¯=xz=it„½¥7¾£=>,ב<{/½´kא½נ(2=n₪=תג½ֳ=ÿך½0אÝ½bG´=nq»½חֿ½3’½´ד©½9²´½mֶ=>ױ½ַ/4½Xס½כÝט½ְ‰¥½ûF=t3ץ=y”ְ=Xט½רsM½ר ½חM¾ׂשC<ןQ½‹‏9=צֻ½k¾ק=‡›²½Þ½(ֻ¾aַf½BÛ½¦w½dם½:׀=‰¯§½₪א=/1û=’®¼׀*v½%c|;½'©®=|ט½ü[¼ֱָ=¼¬>ה}¾¥¯½…¿­¼י/]½™½”'1½¿ױ½‹!ט=׃Ü­=ַ®ַ¼µ״½“	¾k…½ָ?b<€.¿½ָ¾½zא¼״ם¼©‰Q½/½¦¥½M¶¼ךVÛ½·¾½p *yBm.csi.head.0.biasJ`״-‹=!ׁ÷»ײtß=קדױ<uץר»(=X-†<§!">`X½נ›	½ײ•µ<!8=װ3ß=÷ֶn=«¸ִ=¦ֹ>?ֳ>k§%½”F‘=)=±>zDת<x_H=€װe=*Bm.csi.head.3.biasJףÙ
+=*SBm.ev.0.biasJ@אt‡½••«½b1>¡¯»€Ê”¾ג	>9-o>dZױ>׳ˆ|¾+ֵp¾@3=™ֱ>/ֵ׀>מ־)>s©=F¢¾*SBm.ev.2.biasJ@ß,½o=C»½÷…>ם!3¾;J¾^4G¾"״¾~ׂd½Lםh>?1>¶g,>€C>Q’>)<2o=*Bm.ev.4.biasJP>*VBonnx::Conv_276J@>¾Ù?Kה¿ÿדֿ?üּ¿7ׁ¿ fֶ?aֳ¿ 3»¿ק־¿®"Ù¿˜הפ?Y׀ׁ?$¡ג¿6Üׁ?x3׃?»״?*— Bonnx::Conv_279J€4›¶>B¿Fס9¿A ’¾%¢!>‹¸?לÜ?$U¾ÜÚֱ>דָ?ףµ|>ִHh?ז”ÿ>$>C’מ¼aָ¿µט¿ß×@¾ֱs?>M=א»רl>*f¿ׂ1¦¿´ֿ¿ֲr=r)b?ו=Ú¼מx?†Ê >µכA¿DT¾*6Bonnx::Conv_288J ;Nd?2
+?›ײ>ֱו¿לע₪?F ?®¿W1¾*VBonnx::Conv_291J@J<¾װ½N¿"6+?ֿ,?בQ¿/•>״?€“ˆ>ֹ=|¿ט?0J(¿´0?wz ?|ׂG¿4_´½½©ִ=*— Bonnx::Conv_285J€4›¶>B¿Fס9¿A ’¾%¢!>‹¸?לÜ?$U¾ÜÚֱ>דָ?ףµ|>ִHh?ז”ÿ>$>C’מ¼aָ¿µט¿ß×@¾ֱs?>M=א»רl>*f¿ׂ1¦¿´ֿ¿ֲr=r)b?ו=Ú¼מx?†Ê >µכA¿DT¾*VBonnx::Conv_282J@>¾Ù?Kה¿ÿדֿ?üּ¿7ׁ¿ fֶ?aֳ¿ 3»¿ק־¿®"Ù¿˜הפ?Y׀ׁ?$¡ג¿6Üׁ?x3׃?»״?* B/Constant_output_0J       *"B/Constant_1_output_0J       *$B/Constant_2_output_0J       *$B/Constant_3_output_0J        *$B/Constant_4_output_0J       *$B/Constant_5_output_0J       *"B/Constant_6_output_0J       *"B/Constant_7_output_0J       *$B/Constant_8_output_0J       *$B/Constant_9_output_0J       *%B/Constant_10_output_0J       *%B/Constant_11_output_0J       *%B/Constant_12_output_0J        *%B/Constant_13_output_0J       *%B/Constant_14_output_0J       */B/enc/enc.0/se/Constant_output_0Jÿÿÿÿÿÿÿÿ*/B/enc/enc.1/se/Constant_output_0Jÿÿÿÿÿÿÿÿ*%B/Constant_15_output_0J       *%B/Constant_16_output_0J       *%B/Constant_17_output_0J       *%B/Constant_18_output_0J       *1B!/enc/enc.0/se_1/Constant_output_0Jÿÿÿÿÿÿÿÿ*1B!/enc/enc.1/se_1/Constant_output_0Jÿÿÿÿÿÿÿÿ*%B/Constant_19_output_0J       *%B/Constant_20_output_0J       *%B/Constant_21_output_0J       *%B/Constant_22_output_0J       */B/rel/rel.0/se/Constant_output_0Jÿÿÿÿÿÿÿÿ*/B/rel/rel.1/se/Constant_output_0Jÿÿÿÿÿÿÿÿ*%B/Constant_23_output_0J       *%B/Constant_24_output_0J        *%B/Constant_25_output_0J       *%B/Constant_26_output_0J       *'B/film/Constant_output_0Jÿÿÿÿÿÿÿÿ*)B/film/Constant_1_output_0J        *)B/film/Constant_2_output_0J       *)B/film/Constant_3_output_0J       *)B/film/Constant_4_output_0J       *)B/film/Constant_5_output_0J       *%B/Constant_27_output_0J       *%B/Constant_28_output_0J       *%"›´ֹ:Bm.csi.enc.0.dw.weight_scale*'* B m.csi.enc.0.dw.weight_zero_point*2Bm.csi.enc.0.dw.weight_quantizedJ זRס&¢*"¯>Bonnx::Conv_275_scale* * Bonnx::Conv_275_zero_point*4Bonnx::Conv_275_quantizedJ‰“lr‘ngmq„’v’—*B:ÿÿÿÿÿÿÿÿÿB./enc/enc.0/pw/Conv_output_0_bias_reshape_shape**")";B m.csi.enc.0.se.f1.weight_T_scale*,* B%m.csi.enc.0.se.f1.weight_T_zero_point*nB$m.csi.enc.0.se.f1.weight_T_quantizedJ@5ÿ‏Uרֱל»Ù=ü
+שֹ^³J6׀«¥
+ח¿הb½כZS0Aסעl$™׃#¢ג)ָu5׀׳ §פ**"צN„;B m.csi.enc.0.se.f2.weight_T_scale*,* B%m.csi.enc.0.se.f2.weight_T_zero_point*nB$m.csi.enc.0.se.f2.weight_T_quantizedJ@ֹ9¸&Sכ@EV)9 P‏y£¡5‘¯זHUÞ›פs•םß‏4‏e•×¦פU¿L×Pt²ש“װ­0yP״*%"Ùµb;Bm.csi.enc.1.dw.weight_scale*'* B m.csi.enc.1.dw.weight_zero_point*{Bm.csi.enc.1.dw.weight_quantizedJPfב‎•jI₪ײ6$–´÷!q,0‰\7א¾°>_³÷ֹ™נSGדכב“ßֱ¬&׳|קZשַׁd@³&8ץֱלÛאַ׃ֽF‹j/Z;ֻ¸*"₪ÊA=Bonnx::Conv_278_scale* * Bonnx::Conv_278_zero_point*¥ Bonnx::Conv_278_quantizedJ€"ךכ(‎שץזטב#*$א´־  ״נגח$ת,״Ýר	ע1Û"דÞ!ךף17Úנ0)דדֹ+ױקמזְ״ז6ס‏(›‎LֱGסN½#N0ÊµÚ>ׁ¸J7ֶ0ׂb־וןצ;האכווûֵ)ןMÿֹ»מ ְבּ״]÷r¨צF ײ8[«Aß×Bֶ¢׳הֳטB־דS½Jß@ׁ‏>®n;ףü<·ָ°ׂכSֹ1+״û4טֻם:*ץ׃־ּץ׀תÿֱ5ײינ״׃73)ױ	נPÙֱ׀ֹ־ּֽׂאH7Ûױֽ׳‎3ז'סבÝ% ‎ן!סֱÙ&ְ¼.½5אH״2זֳָ=¾ֵּ.#T7ם	G8»‎ÿמ ן3א¹ü‏Ýֲ<}¿C°ָ
+&ßד/³םָֻּ:ׂ29-‏רWüGoױם»Ê´¾:‏bֽ²&ב@¦«[ m?.״#°לצֻ,‏¾ח¹Vפב2!־כ0?יא±Û6\ֱÿ9#2"ׁ ®?=ֱ Ýקז"פסח*לJ
+ׁ?ֶְׂ¼ְ)$ׁu‡<ט¼ך'0׃בץִש¶י@Ûב8׀§Úֽבן¶ׂי/$ß/±ךנ־צ-*B:ÿÿÿÿÿÿÿÿÿB./enc/enc.1/pw/Conv_output_0_bias_reshape_shape**"3;B m.csi.enc.1.se.f1.weight_T_scale*,* B%m.csi.enc.1.se.f1.weight_T_zero_point*¯ B$m.csi.enc.1.se.f1.weight_T_quantizedJ€lאװ4³ֱ;‎קÙEÝךדִÊDֽפֳ6aזנ2»	ײֱֲ@ûתכםםרßק+פ¼W?R¯ׂ_·גְd@ֿ5Hױ¶ז׳ױְ´LֱֱüT¬ÝIְְֵûX+°»ף ‏*,זצךְֽFשֱַ%דױbüְהִּ,<ûבּל־­Ú7ו4ÙיJÛCְ!2K-N¹Q$"ßS²זפַׁ לחדֽÜו<ן2<זÿ‎ֶְֲ÷ךB(סÙל‏‏[÷±+־Ê7%¿Þ¹4ן½8-6*¸Þ Û®פ87!ֱ-<WשׁÙ·ÚÊÜם<ר9µו/9@מ/װ:יֵÿ**"b¿;B m.csi.enc.1.se.f2.weight_T_scale*,* B%m.csi.enc.1.se.f2.weight_T_zero_point*¯ B$m.csi.enc.1.se.f2.weight_T_quantizedJ€%;^ח!ֽ»i¼‎ׂ»°ךץ'K"«תZ‎Ùפ4כe¶בֳ²ג־.)»¸ל"Ú¾
+9Ú8Kµ
+ »»ÿֱֲ½ׂצ±מל׃[ָ6v=y:ֲז%פִלװ˜«gאֶזר>7פֵײ"סײן¾<QֵַהץבהMִּG'‏ִG#>LHפ;÷ַבֻ‏״?D%1).4PÝ*üÛָטצײ2³ם##Q»יץף´אפÚ0?ח(װ<¾ה÷*:OגÙ+ָּןעDFÿדףא‏ K*Ù״QÚj,ÿ;)´"ך	ׂA:יLְ6K¼9דלCׂץJֻÚו* "ד¨*;Bm.csi.red.weight_scale*"* Bm.csi.red.weight_zero_point*§ Bm.csi.red.weight_quantizedJ€ח#ֿ/<ֶ׳3Ùנ+
+¥+²׳'װßז&¶ּÚÿ[ץֿ;#ִ׳ס>Xüץ‎)עOזÚ׳פCֳך׃CCBצ›ו׀ִר-B“ü¦ּ?ֶ'	¥גִÊûP(Û@ֹ203?ָף4•טֿ¸Þֻ,=‰7ל
+צ(ןה׃6G
+	8ָ!¾י<´Êט•לרÝ½ש¹Û$פ¹<Lטץְ!ׁ7ֽ@=אה7ֻ‎ך÷0ֱ¹`ְׂÙגצע›פהט;ה‎=ֿעקC־>־׀ֽû]"ׁPּÿ¶ֵÞ/²®IL¶׃׳׀K9"ֳ¨«ֿו!-Ýג¿ִֽ5ּ(ְ6J¶Qפ׀#£¦.¿5ֵ¨Êרֳ ב	+9׃ל'רא5ופ"%$Aפµָ­ׁ 4כך>¾“1Q ¼ֽ¶ד4ֱח	§ָ¶®H:Ýכףמ.ז»­Ú‏ׂחÜÛנ#ה
+!כ,))ֹ7û#ֽױ½*#"׀Üצ:Bm.csi.proj.weight_T_scale*%* Bm.csi.proj.weight_T_zero_point*×™ה Bm.csi.proj.weight_T_quantizedJ€™ש
+ÿÿ
+כûץזץקקÞ	ÿקûר
+ÿדץ‎זשףסלמתנÿןû‏‏ûם תרר ס
+ßףלװזעמû‎ÝדÛ‎עפענג
+
+ףךכתרכןמוף‎¼‏‏נעתגפ	לײץ
+תׂם
+ÚûûÜל 
+סכ חםתÛק$ןדק׳ צהצÿû
+ק "ר!‏ע ‎ןל²סּנ)0ע תÿ םÿÿטן½ץםפףםגץלזף הק
+ץןûלÿדושתמר ו
+םןתטף‎ ךנÛ‏Þץףהא%זנתץך‎ר$ צ‎פןן‏חûÙב׀ץ	ûÛצםמחב	ßüשצÞüלדײץועû 8‏ ßת
+ףתץתפ	פו	קüב#
+‏‏ßןÿש	כנםÚם	ûד‎Û‏ו# !פעױÞחÿû יבקךיכדשזדּ‎ץוןפכצסÙ״
+תקנחÿןמ(חס״ֻעמזץÿהםערנÛל0‎תÿחג‏ירÞלגרעֲח	שגמ"סוץÿצ
+û‎מנûשÿףֶןיהבקףדר
+‏ו	םםפֻüװלעאעחÿזףü, לÜרז"צלכ ץטרס(ךת  צ,״ןפקüסצ*הצת
+שד
+קּס‎םûÿםßÞבשךצףךק‎ש
+פחצקע מזץ‎	םץÞל	Ûפ אק+דנצקפְח שכַ$מ‎%ןכתüפüטפזü‎תדüר ü-ךצנ‎סן#צûסלק‎ ףü0לןטHףשקףטתו3ü(
+סעעלû$!כO.חמ‏ חףנüתלננמ‏üûüמעחצזסתע	תס!‏נת‏ת הה½ ‎כׁ0וזקפז	ומ	/תזןנ מ/לףץ טûם@ÿ‎קכױצקס$א	כֿפ״‎כÿüÛכ2כצכיßאß)ֿצץף ÿֿףח ֲ1ÞÛ
+ÿüןÜט‎-טÚםקעיÜמםÿכומ$שדרדףסלקידששק ך&,ÿך6הס‎%ß ףץרÛךÿ!ן צדÿ	µע״‎סאש‎ûßזף‏Ýא
+ûט4ָÙםüצÊטַ‏רכסףעûתם'קÝךל%כןװ זעûָבקÿ‎ûעתרבבןפ&הןüשצס,ױ
+ךתחü
+&תמיפוןצךûן‎ץממÝםÝטדמ‏על
+ת‏ ף
+״‏‎‏¬בÙ+צםטת.חûיסּ·ץכץש‏ס!כפ‏צר=וüûש%וו׳ס װיעׁםחץûמצך	םû
+צי,‎י
+Ýüגא‏חת . עÿכÙצט®
+ד"
+‏ףובפש	ינש
+‏ן
+ף	üû‎ץיזתערÿרתןת
+חתאץ ףחזת	
+צגצ‏ךןÜֿף üûמפצט
+תÜ‏ףןûיפתמבת
+üתפצצ״נ‏יגס
+וירלקÚתך‎	תנצסןע
+שפףףלס$‏ץעבû	ÿ מü	û
+ך׳ßצה'לÿשנßןףעצה‎ן צסזüףלשü‎‎גםצüפüפרצ‎תüסע	ׂכשüטעכפûױחכנ ר לץÙ	נ «‎$קû¬ֽפA"ÿÚבךקככגÙ"<חך‏מ‎דטא
+‎עÛ׃צזלךייתךםעÿ	‏ßצÝ׳כך‎׀גף	¬׃לצûדץÚ ות-בכ$
+‎׃üֳÞÙ
+‏אעד‏וֿחמכלרû;&ÿ1ץך±ו׳חב‎ל!ÝץנשÛ±	פֱ;לנךךַ‏נüל ַכטברק‎נ»ÛָוסהüײÊככÛׂûזÚק,»‏ח¼#םז םׂûד»ר׀כם×עלקûןםÚסÙÙ םûחקעקן,י!Þ-שגםדי3¸₪Þבראי:Úû­1ש
+ֻֽװֳֿ‎Þ״¸יüמךבת6ֻÜÿרץ6עכüצמֱֿדÞÞלתןעספעץת
+קעשם"נ״סÝּ»נÚ³ש  דסץüדציס	מםß	#ֳן‎ם¢בץיףף³אü6׀ת‎##טש ֻן׃ֿ¬זÞִַךûסמ  הזץּלףםûקשֿץֳÚש»ײך.פןÊÿפÜקבחע#ûצ1ßײחפלע8ףנם£יQו סÜךגיו‎ָחûט4
+מ ¾טßֹףüש¿ט‎ו״÷יüקץß
+ייקע#)d	0üףך־ךלװP	Úבüמטÿûװץטתָûיתן־ ß‎üüיחמת‎וצ)משÊßאף טדüך‎*ו£ >!דמתÿמ‎ב	גµק
+וזםאSבי	ףשס4ד טצסַשû½‏ש†צ½ ûםû‎הüׁ״ר8פ'ך$ צ‎ֳ
+בכךתוזעֽתעüÝט*ּנû? ײזüת	
+תבתלע!!ל	ֹקÿמ	·Cת+מ"ÿז	Ùßדעח÷עÛעÿתׂע‎צ. םף רן¶ךר£ת‏פעהםך״ÿב3ופפüסףÞך¶שֹÛÊ‎אל"םBÊטףGײױלÜךײֿ&ֿׂ(טתר×4כ"ם/וססגקי  0י״קֿכ/פנדפ1רה
+
+37Ü׀י	ר גו*ׂסרא‎Ú!תםÿ‎א=ִְׁ´בצץקüתידנ‎״תׂתעתHü*מ+ת"ֱ	רÿזüÞ	üרװת%נ־(זי#זרלÝללׁכפÚככ	üתףסדִצÜֿ‎תÝתתיצÿ*ס‎·ױט״ןכלתדûכר¶	Üֿרבץז#ûְהןָךױÝÚכüםה(Ý"ץתן‎׀ע‏‎´ןÞ ק;
+אקֵüש¡״ ¦ֲֹÚץקפףוהךם¶קדֳÚךפֳûÛץ	ירי‏üןיםüּףc3עÿ5ֶ?גֽּׂס.ײֹע9שקרעחÝ>רף 6ִ םק׀;ûײֿןה),פספ‎+ב2ָ'
+£ױֹ#חצ­םû׀א»א¼זמפץלהׁ
+3‏ֿן8L‏חת
+Úמ׳ׁוA‏ץכדזשףץסר³¥,ץר‎Úג
+י
+ושüילס$ףמ‎( ®!ט‏נךזצ‎פצ‏»üכÿ ֲ רמרזתüף‎1נÞ‏ֲאÜרכטכאü+דטדהטץ)נ³כגױ‎ץת	ßװסִÿהזט
+תמעדÿתְפינ‏
+&(ÜםשEךןֵכÿנÜ׃	לÙ+סז ‏צ²ת'כ·שױÙנצת¸»ß³ֿßחײיףנצןנםק‎טײ ג‏זÝ׃טרּף‎û״רטÜ‏üחכצ‏יצפפשטמ  פÜ	תûץף
+ח 
+ßחןס1צ*הÜעחץ‏ וננ‎
+צ)ßדת8ִÝוÚךץרק‎ÿתרשנֻ(וכגקלײףֻ‏ל‎םפ טפצתח
+ץ‏אÚצנמד¸סמכתא תננ	תףצ‏ב$כבלל״לסׂלץüצזמך׃סֿטÿüû‏פÞצײתÝüקפךרûקןüן
+(& צבח£חנקמף*$נקשחטנלײץû#רÜ
+¼ךרװ״לץץ
+נכעûûתÞסÛ	ס ־‏û־נשû״צ‎û.ר‎‏ןישנ	8ûע
+ טטÛ»‎זßףÞתךם‎ךטÿ>לûששןקÿ‏פ‎צנר‎ש‏לü"Ýפ 	כזשאגךחדûשר.רû'ÿ‎שüמן%מÞֶ"¾פץפ(רמםךר יםפץױו‎כHקÜׂמגֲ‏%רדץקפ‏
+צסעכ*יÿש׀חץעזדךüE‎ר"(ûע	פ"הח²םû ׀וד יהHךקûM0תששֿלס ׁט!א׳י!û כו6ק‎שױמûװ מüז
+ף׳גׁ‎תהברץ‎ססח‎קס‎ת‎‎ֳ)חûש‎רִץלט טÚ
+ןצ
+ אנשקûץטׁר )צד׳כא#‏ûם‏ü	*
+כעסרןרץכßצÿׁבשÚ(טןתרךם	ח*יץץצ4ךû	חו'נ׀תטרJנצ‏קצÿע2Ûױ)ח1תתדױ !מ&ו ûÿק#קדְ:צךפף‎ÿ	Ûר
+ברמןשפ ראß‏ףיםהֿ0״ ת ü‏‏תל9פקע‎ײתÿ»ûם&ûק׃‎ש‎¶לשםטן)‏׳יÿ‏ף‎-ףד-Ú·ֵןט׀גךעכ ס=‎חהע	וצ‎ק‎זßÿות¿רü	צסף‎חת‎ותמנטיÚפ׃צׂט=פü׳/ÿ‎	שע
+עםבםÙÿ#ע
+ך%טר׳ךפ%צצ״ךÿליקרûנאקז‎>ק‏כםתקממ	2שרז'־" ז טמןושכמפֻבםü%ß7ּג&טמüûתÛ()Úֿ4ןףרושו ץק
+ûüםךכûנ!&ÿעעכ‏נ!	לן׀,וזר#יוףשטצ	ץהׂו‏ק כüÚץֹשת?םסןצ	ט	üרס יסםוגמû
+	זתנן‎‏ד9üחÞִ8
+מג שüל'$7צם
+ץ‎‏0ü$ן׀ף'סלמÿֽ׀װגװ	Rûנתה
+‏1סÝבמףסזשÞÝי(׃Aף5$
+תי7*	יÞפטסÚ‏׃ײת׀ז‏ך-7 ט‎רס	‎ּהÿמ ûתü»ר·װגת&וûמתמעֳצרןûחÿחüפדםֳנ$פמüץםû
+¢ֻןÿûׂהשױֲû‎5
+דחשףןץז
+מÜüםסרךן ש׳המככ ךצ"מ ײûןךםעÙ	¼ח‎־ױה‎ף״רֿתולץיכגץׁצ דױÞûךרעלכ"	צםללךצפק*ךמÛ כשüינ ÿותםאשףüפהצ‏כטטלûצצוע״‏צךר,קןÜ(ב
+שו	ריתץûץונתק‎ב אֿ׃ץצףטףץטׂרü•טכקÞ‏ד ּשמü׳	יכלÿםץאץבחֻ0ׂתÜזהע״־ײ‎סÿצימץÊ‏ֵחְחLפ0זךֹֵ5רן²ֿי‎ךÿ‏ל״Ý
+װר?5ש
+מורמ(	ףÞיÿûÞפ	םׁן,םÜ‏לשüת
+‏ב‎םסףכדסיש״שן$ץל¯ü״ךû רגטד‎לכךÿד
+‎״שÿרץÿױׂקץּü%Úר!ח
+םֿץסט‎ט	כ‎יו‎ע/סûףןשץעשן׳עזÜמSÿJ#7
+שץךÿםפסעמבױלßחתתיךÙ	ט(װ‎ ץבûק‏ציÿ׃ן‎!;'ת-שיװ T	תררך
+עית2Bתיס¢וכÛצ'*üפרקץüת3 ‎	׳ו‏פױ־ךשזם,ÿכûש	ךסÝ& °עמנ‎#נÞ0ף׳ ßטמכץûׂüפ
+ ÿ	יÞת‏üםג%‏	גנ‏ûבüִÝתונ,H÷העףבח(1םוגûÿך מ	.ם	עםכחûל	חע ףןßü%תüרע)‏צרטÜ ׂ ק
+ü‎¼נûפזק
+ש¹$C	  1כ- ÿ÷;û׳7	אפ.תלקן*ü$ ג ‎־פ)"סּ"ב‎)ביך
+Ýקמ)ככ״*יאםßÛףץכÛמגץûקךÿ	‏ז5מךנוא8 הישע	ÿH%‏ûתלעקנÚץית9ן ץידÞÿ‎6ֶו»ûץC¸צבÝ!4קפ‎ן׳ח‏פמ$ֻץ	 ןכװצ !לד,רצףײ‏תûז
+$ןלצקײüץ		ּזרנכצֵט&ב%'	צ	טÿטך÷ÿט״‎#Ýרע,ׁזזOסיעBםזספץרג#"יקûשÜשו(רסÞזךה‏ז
+‎סÛףפ.ןטß ן	‎קאוײו‎Þת‏‏הׁכ#‎כ¾×לצÜתß
+װ‏׳ס‏ לÞטזזיג‏ךןתטר%¯ח
+בגפ‏רןפגד	כ	ײמü<û
+ÿׂנ‏עÛקרטûûAמ‎קםאÿגדקפם.בךָמ׳צכ	צע2.4Ü5‎ÿֵÚר%תüח׀הלוזמצ*ü)‏¿4ûננ2רץםü:ב ס‏ןצאצעו
+טץכשן‏ֻז¾ְכÿטורמפרחüüטָ‏ונ‏ÿבױם8רד‏ÿ3‏ךÿסןץתטצ	6Ûש״‏ׁװח%קנט כ#כ#<הר9µףףÝÞ!"ÝנQÿ7ÿצןע םצ	ע‎ח´מûױ׃Úת6"ץףז‎ו‎ÝVסח³ןÿיÛםנ(שß״
+ÿךך
+שÿüז ע2
+דאירֽלד	כגֻם%לפזליûוףש&טן׀5כה*הÝד‏גער‎תץססÿûכיÿ‏צטך#צ ך$ר'׀סשתצנפקק*( חזףֶצûמ׀ÛסרÙץûכמל‏טס  ןסינע ז ׃Úßי
+שד	סעמצ‏‏ר״
+יAדûךט‎ףÿלרנטןûס#üןת$üüûמ‎נת נן
+סחû‏‏תצל‎סץצüףûüר‏סענל‏ךךüתבקûר üל 
+"לף‏‏צ	(ס±‏0ש	חֶ%תÿû´בצ)לקרת‎ט4‎²מ´®ֹתנüש6ß
+ת/נ<¶יעסכםץעתÛ‎(תקûמ	.¬ׂ‏עחזמלנב$הÛמסצ(סü¨״םתאק
+ת ןמÛמת	ûסן
+פֽנבושזךק‏םף״ד$üÚךֲÜ	ךחלÿףםסת לÿשÝר‎Ýונ‎שפםעעאןץף‎ד׃ÿתטכתüûת״ץתרÞימף!-יÿףםר‏‎םמץ(üÝ‏לצוקםן‎טםשיוךךפ2מ
+כûבצ‏ךםןנצצ üםֲװ‏ף!‎4פעע
+צ6ק(פ
+	צ עעקÜÜ ן-קמפףּרת	Cפעלûכֽץלֲ&װד‎@:קלתÙג‎ש%שן%תך#כאCם32‎	חץפ‎ףעחüתי 8ש1םןנ	1 ,דׂךסת‏ן´
+%‎2=Wכם‏4-ׂג´ֶÿßפײ9¨#סףD‏ÿע'שךפß‘
+תתצּלßק	‏רך־טûזםֳעµû‏3ÛםÜלק‏לדÿ דüטצ"תד‏קפֽוBוײBפך/ךפתטפקףשחישם(Ü
+גי'¼׳
+ףמקסךט‎גןקא‏"סףף2ßû=רנע(ך
+ךûל‎*נף ףש‎ü"ויÜעכןבי ר‏;ûדנתץע‎üלÝÝרל ךתרן "סûכק®גקזעüךימ (תכורקפ רצ!ריüÜםÿדשנÿי ק
+פחקלל‎פךÞקֵאפףקףפ0טעֲ!0כיןמכ#Ù׃	Û(ß»ÝÝממפכ(תזהÿם-
+חכףûת־סׁ Ùÿײול‎מךי=ßעוױע+עף‎ÝשנÜ8פזץ'ÿהנ פֽן‏הûכֶֹר*סעזüßÿחûץץÿÿעלת מפßTסה׃Û.ט)יחעקÿץם	ü	הֹû>םEןץOÚÜ ‎‎8חûÿÿצלטעיÜß ,ל»מסח*יששסûלא8ע! וןצח,רץ-תצןכ(%ü‏
+טד׃פװÿ׃‏Üס‏@#נעפûץלÊך מב8ûחב%ן)הCנצןנתי	ײ'פצK<ם שגף
+ÿטײק"
+1ןעפü! $‏'û"ג!¸	םבÿןEכ9-ףןן ‎ ן0נףמÝא‏	גßפל/M",שפף  ן6סנךזמםפ½Þןדץפע	ר,ץוüםגךישמטדûנֲג	הֽבבףררמורצשÛ	רלן¹‎)חגציַצךשצרס‎פצתײסÿÚמÿץûךמֱךלץםן*ףשûעצÝָחש ֿשזפמף‎־בצדÙ
+
+וכסגÜ³חקפ׃ףüלדצָהזû״פםשסףאֿûףםצ'ָריךüפ‏Þתיףקüחÿים םֱײ?לֳEםףûü0Û$(1ש+ףעןפטפןץנןוכףûüסןתעזהתÿףםפץ‏צÿךא‏םנ+
+ג‏ףףיüךסײßקהװûמקע ךװשעםמÝפ,ײסרח‏סטׂ‏רעזןלüבףברÙהאײר%צקׂÞ­טסüתף׃קןמחß»‏וֽף-Ýוצ´ר‎Ùßטÿםהסש#Ê¯עוומכÿÜÊ!סֶ/רפמßף״ןפלק!
+/Ú÷שMֿ ץנהס‏	טםפֹ¨עשםסדףׁט+ßצֳֿ לÙןףײ צ‎(כûÙֹ	Ýצ¦ף¹ûק›טװסֲÿהֽ‘‏ףßטפ#ק!ֹ·פהÙזÝץנצאÚהםנûגûלעכזÜR¨	‏לםױû(כפל‎כ#ב׳וÚûפ ג׳רזט4bח´‏ר־טß ³׀ רדס‎תךזû‏תדױץיüוףבפ׃¨ל	לש‏ע!תומ‎‎הלמױ¯ץש
+û	Úû	וÚüֿױ
+פ‎צ‎קת
+ּג6כצפלû	סִסע‏FצםHקÿûץמװE·ךֹÊַÿםפסית‏½J צÜאצ¶ד/«ש ß	צÿÿאךעים׃ט8ליֽֿÝ§מדתûועסגףבÙ‎Ù״‎עאךךÝ‎שץץûת
+ךפÙזן×Ûתלֵֶםפְג‎מ ץח¸פןי
+ץבׁץק®ז÷חחהןÚ8דץתחױקײוכ
+טפף	‎‎כ‏û$üשׁ+סE¬ילנײןÿזÙףמû
+!ÿ÷ אכ¾ׂÿûדך‎ֶט‏שקכץזגÛףÚ/‎דÿמÞכץ3פ־ױû	ÿמל+ÛßÞ‎כS%רÛ#דן½שקן ד׀רמקנן*מ#ג נר!פםץקÿהֿת‏שÚמß ֿ‏מת1ף
++עקÿ‏גתמ"ֱ/כהצטח‏רÊ
+שפüÝן־םü2Eק6מü#פףױE	םןנ,ץפךויüזתßüû5תף	זםתץר ûהםתכ‎יגה״׃כיÚ-ף־!וש‏ךנ-ענם‎ִÙזתי-!םמEן"ד!נפ‎יק-ריל‏חּערüÙ½ש‏ת	ה ק"שןֱ;תרםû;ֲûחרסתצ‏‎שםױֽ צ²מÿץךעה³רûפי¾קשַףûûחתףצףץÛ¿שונתןמר!Úא	‎ֹגקתÿמ!&א¸ׂקÞומûפצ‏לÙאף־ׁÿ וצעך‎
+¯װÝֻÞקפףÜ ג®ûׂÜK·סûעוûו!ראֱשה׀וקלגעתבםף אטû־מ‎ףשסם 
+כ‎
+Þ‎ü¸
+ׁהםנס
+ר‎ץ ״הû	¾קׂקעו@פ&
+½•ךüט&י#ץ² פץצץחü(׀ש״ׁסיü טü¨ׂת ÛÛדע	ץ‎נ ûֲֽ״סֲפנÛ÷זךכ‎ת	שמ פן״ûÿלßל
+לקנֽ$&ז‏‎זףפ׳לְûשַֶׁ%או
+×Úתלק‏ûדֻםײצאםשקשֻ‏‏Ü¨ט·ûÙüךÝבכשװ0מרֹפלזפ הûהעי, ףעÚ׃ צ׀עÿ׃·ף$1םûאטרפן‎תûדשכ
+ֹ שרג
+ץףü	ןקÝף‎
+ִ‎
+׃בגBךס.תם¥Ý(!טגסמחרüüלפףיÞןÝּעחטךף‎ûהÿנםֹמ־ױֶ*Þ-מ‎כה	 צß¯Þ)üחכ	רופהÜןן‏ûכםזהט׃פ יייס	םליהמע ד	רזשץב‏ץ#זת#ÿüגüצ9üצןÛטקÛקפ‏		טסֻ
+ÿÞמ
+וםקבÙחקפ תוû‎ יכצררפוÛףכÿפץ צת!ם‎ץאל
+רצתחאüרנסהךגחתלךü³טעמ ףכםםיׂנ"הזÿורנכ נ,‎ה	 ו‎ÿתמ	פû ו
+ûקלטכנü5 ד% ‎׳צנט״‏םÙמס7
+היכחעÞנ‎קקס
+ר
+‎י-גבת נדÿקנעץ׃		"4ר(®מ$סßüÝ-סיß$,ן3רצמלך	ןצרש יÙןעׂךפנ?û÷עÜIצש‏	µשצ׳8ץ3קÊ‎ל	¥Hû¿ָץ'וא-׳שע üֿû'ךהֱנ¼Ú$7ֱשפסצ‎ך	פֽ‎ךÿÿײלץÚמ _XץÜעתסװ‎-ק;הÜפשּק¶ע.ג"עח5סÿד<דץ ‏‏¶סצכך!ÚüÚÿץרשך)‎רCֹ‎לץיים׃®ַ*9זקÝשץ	ןו#û4ע#ֻױÿד@ןü»ץûונלםנ‎אמßקG‎,ÿû׀	נˆץֳרחפצךקפׂעןת#ÝנשצצûכטןÜבךטװיפקÞ‏‎ךûףזץ‏שכֻס¿החכ	ז‎	פ%תÛצÚֹרוÞ‏§עןרק ו׃גֹע7שגÿקא‏‎ ױׂוםק¼ֽ‎סמנףם!ßטךֳ‎$  ק	ץ7­ֳמבֵסÿחק‎זטםְü־ב‏הס¾¡שü׳׀‏יסלחו ך)‏מצקÞÿאד	ֽּןשעüױ"מ
+ְ‏‏מומûט'פ‹!»ÙחֽׂÜה‎נפ')״ÿחמחחל%ןצר״‎ֻ±עקקצפ ,׃‏Ùחטחת÷Û)יכר#ֵבÜץ גמAכ5ףרר"ד·  0עHאüßץלÿ üמÝטײ=‏SקתÜ4י
+כֹ&צYײלםצג3ßבאר$($CÛü‎ץ @!כד¯ץ,üßק6	פת סגמ כישחמ!üטץל$
+&8û]קתוקס%* רסוםסם־לכ'פ&ü,קילÿבףכןרעץֲעÿצ±ךוצתדץÙ ס‎צרÝ פת°üיןםץßגהצÞל‏ךכנßכ
+,םרגת
+כםװשןÜ¯¿ש(ûאÿסנבֵÚûû·צכןןן#ך¼צֵ2שן‎צאעתץûןלתץשָ
+ֽךוקעNךתךר¸Üגטüדװץקמֿ‎ ךהֻםÛפנעצרƒײםם-ץיÛ¸וÜךמ)üףןלה·וחפ׀ÙףהפÜזהÞסססÛûף	םקֿ¢ויÿ‏פקת‏
+ֽצלץמזכמטכ&Þהק+ַיׁפעת#ָ־מ.חזקתט‎י׃מ0ךעÚפ‎ל&ק‎‎ךצ‏מיץÞ'*Ýבלÿ5דסיS4נדבפלףÛGןאףֿ"שָךלßדüÿA4נת¹קס‎םחוףצ¶‡q	אHDתינס‎'ÿ$קNך פמ	װץבמזפםךז¾ג%וש¿ףךכיכÜÜ עךמÿץךי ױÜזנע
+וסטטףÙ׀כעץOח!רכ%כלץ2םדײר>גßÙ‎‎ץÜ$טףןת״	ףף 	‏ץער	׃ת!ז?נ¾‎ü‎ûףאב״לצז׃זצסך׳ß
+Úת
+	מװפס,ןÙÿ‎צקûע ßׂימ+ל
+רכֿױ
+שנ צףי%ֵוןציכו
+ ןקÞÿ‎ףבךו#ן! סזץךשÿיכח,םןק?נןûB‏!ע״Oדֵצ
+‏נ‎*4ף ״ü‏ֶקש 0צש0ף נÝףÜ"צסֲßüד‏ז¿Kחכ$9ועךה" ûÿסרצמכהץ‏ףץפ
+Sÿ  רתז#ץץקףû‏ב*ü‎ֵ‎Yןשט	-ֿרÿןüבתוםüקÚתע‏עÙÚתתעף*ֽנקײףכ%ן
+מללûÜצנ;ךך
+ן'ךח›:טדץûףחÜ־שף‎כ	ר/ֽץ$ֿ0ÿ ÛÛ‏Ú û׃ועש
+ֱכשנתÿש‏לץü&תדמ	מױׂײü½ףסû	ןû‏3ת&)ץדשו%פף	ח#û	כ‎(עׁ*û)ח‎תײרפ ׀׃ û״חֻ׃
+ 
+F‎1‎תֻי‏
+5ןׁזומןךÿמםםשצÞת$ צß¸עיטעאÙÞÿ ךחףכûסעפם*קץצבבטÿׁכ
+ָüץÞÿרש
+ûקצהכD‏ßם:ÜסÿתלÚנ שBןCךט‏Ú׳!	¼ûצÿֽדסüׂתשף3רקֿ
+שÜ"‏תץüזפ$ûÙÿ׳הץנüזוד2ק
+3­3ז7ûש”+גק,סו#ר8ףערפ‏ץüז₪ÿ¬צז*
+‎¨(דלÚלע‏א‎סן
+דעֱ‎‏ֻוףגקÙדשצל
+י‏בעך6מ5ÞÛבÊרָן‏	י¿üûת	צ
+רÝחִÚÚהÚסףצ,ûÊוֵÝ$עזעûק יסֵדרקד״שפמ״פ ÿ
+״ÛÙץאש‎ךז ן דנזץפ*	עעם‎ְ
+;©פסÿמÞü‎רתאלתÿ‏ךןף־ץיה7וצ		ײנ‎Úך ü
+נענ׳ףססÞ‏MCGנ5ו יינ(ÿקױ&אßצקß
+'־שÛ0*%ÿ‏שטÊרûׂסזחןÿ
+.׳$צפF‏תÜÙט)רצüגהלת‎שß.ש)םַח	עםÿע0$$פ‎ׂ
+סצתקױתע4sה)Ûח$	ךעץ'פית1ד
+ץ8חû'û%.=שפÞכפןט‎״ךחת
+װ9ין	גנÿנÊûüפעÚעכצן1	‏מ<ס$םׁÛ דרעףטד	 סמרÿמ ü‏נ‎׃ןן»װךףעצ ÿזףכ‏פתÙףק
+צשרלןנ׃׳רףֽ$ûקף-סûּ
+סוJא".gצÜזתרמ(טפ
+נךׁנהכץF"דװלסםנבüכ%E‏ üשױֱ‎א	יגסס‏‏״‏‎‎שז"ûנט ףß$>סץג,גÿםיתםאפג׀פץחA
+ך!טצßרצ	ÿֿ4L‏0צß!ה׳%ִוÿÜףתסÿננצצ‎üÚ‎מÙק+שט־+
+	‏ךמ״קPBפûץף חק4׀üנחטֿװע,#ךüבו
+אֵ סנן&רסן÷Úַ.הךיצגüקךםמע	:ׁסלחמÚף‎ש  םüךכ
+ûÿְש"׳צGתםף נ5Rץÿט‏תזÝ<ף‎ךפ­ץר׳מכÜנרתרק ûÿûָ
+Ýשהמךק׀‏‎ֽßלÚ־חספ צÿ
+ױ׃לר־ל½‎ֵםק‎גׁÛÚ‎ּסףחןü‎חףךחץֳד ‏קü ûßץאגפיזü	=üק8ףןֶפ׃צ´û ¬ןױÞ ÿÛץןד׳פלעדיֻףÚסגÿ=חחÛסך	
+םףנ
+נ	עכסÊמץ ת‏ Úְחׂ של‏ףסןה ץû¾ף־û‎תת$ֹ*Ú"ָּUןןכÜףפ‎‎ֶטכ1ףßעÿIפֻזû
+üמללק	Û3ײקל:ח‏י#ןתקקזםטנךֵ
+ קלןצ!פחצחקכףצשרתטשפז
+ûםפעפתן"פÝ ‎6װTחךס8ץמÞשעןקÚÜ	ִםû‏נא־׳ֵוÝÞעֳף)‏ןם?ז!üףרװץ8Þ
+ׂüיג־צ
+	וßÿתכFך2ן‏
+Þכüהט¼ ןו םןֲחׁ׳ח‎ÿ?ןנקש‎ûÜמÿÚ‎טקלחגלס‏	מ	ÛֽÙü0נÙ3ûֹÊ'סגצזמפ‏ ¸ץףכץעט	ÞױטגתרÜ	ׁח	סגךזסץז1םתג״ר&לüעונ°‎רHתחץֻß׃ר‎ûףAץת#,פ#·üםכ	C$ף
+מן(״
+צE¼	‏Ê־ÜֱדתקףנAü
+/ע=עLץ‏ß‏%10$# 1שרפעתרו	ר ן+üÿך‏ֿ	גצÚכ$ךאכ‎ף2‏דפ&‏צוחץם׃#J	üחFü!מ/Ü$מהד 2‎ע Û4OÛ$דKפזע	ץחסנÛ-ףן
+ר5אםÛ(Fסהנ=0ע‏ךךRü'<ש‎צף0ו‏üÚ
+#פI	
+ץכ	קֻעBס).ױר
+‎ךFהט7'ןב #ץ(ֵםÞתמד לצרו)2יףלמ
+ׂ®שצ§ֶכ(טמ8וב-Û)־7גמ(טתN‏ױֳÞם·פןזקה"ß(ÜגEןשתףüקֿי3י8ן>	ףEפט%	אםüלםךÝֲײץ Cû‡טעוםףק2ַßר‎קנמ‏ûÛפקַ‎װף¶Þז ‎ורזױזלטןרמגֶÿף-ששץ»
+אÛÜ	 ‎	ךנדעץשׁוק־!0טצש>‏Û הץׁנקסמ-היחדÜüתתֶעüüװ¦ןיױפ‎ûח2ת2ר$ס "ûװשצ÷ף	ְל	סץםךHהךזנ׀Qחמלכ‎/‏בֻקךשזזפס<‎מהװײמח
+ÿ/¶לװםßרףצמתÿ$&לÞÙכן&ßÿףבְûÞֿ שו+״װםüם ‏פעֲ*מטסןנת וי‎ûסגנ&תהע
+ûר	#Þש‎סÙמüחבס‎כנÿמ-ם1כû"נשנקחס-1הüף®‏'ף¯‎ל א/׃ü	ֳעץ	Ü Üט%1װ	ֵסן[־יÿוûBüל ֶצ‎
+קסכ&ח‎5י%ֻםפרםÛסּזצףךשןקקצליןף<
+עװGמזהקתח‏Ù^רױֶ(‎לף‏‏שש
+ףפ‎סם‎‏פ‎ץמץפזש	$ן‏‎וגכקü‏‎ÿכיÚרי	üרÛüש‏ף‎חדףךכףמüפ	לע‎ץץ/ÿÞף״ÿארןןט	ßָÞ״נ¼נסרם‎	ףÿס8חוײ״ה‎ףה‏קוÿס
+ז‏גוגÿ גיםדבףסחתגנםענט‏ÿûÛ קכשײךצצףצ‏
+פןטםüÞאאפÞז‎‎״ך
+פחאײֿכםא$קףקרÿנÝüעקוךועץסטדגקצסןחמüןחצקממזוטûאלü״נטüÿÿךßטׂוûׂסüם‏‎ץפׁÿ ¨גתםפםץײע 
+‏ןכצכפ‎
+1‎ז‎טדב
+םקכßזזנצû ןל
+ףחûנעסעפßעז ÿמלטץשש‎קץםי
+רûלÿפפףףÛ?+ךûלנפשדקÿפבÜז‏ÿ$ß ש	קמעו(	נ נüױüןסßדףנץזצנ%ער־
+ָרזÿץ‏Þזמש ג
+üַםרס׳ןנתץורסûםצע שח‎5ûפ Ùךקיר
+חÝץש%טמלחûÿûרע"ü־‎פ־0ףûט,ף‎קד‎קכÞ)!ד*ז+י‏׃עׁׂ‎ע(Ý Þנוûח ! מכפ״7זל)=üז	לÚג״זDהֻכ״דüפך6ח<ןקג-&ץכסתץעÚ‎Êהר&נ	ףפתÞת"7מ‎משבןק
+ ‎Ù#Ú׀סÙנשןüץכ ףףףÚךÿתר
+ך׳ÿהֻהûףץ'תשבץאמüûDץסױצצהשדצילדפפלףםûםרüד‏ÿא	יגןשפת עה‏	ץןצקןג‎ןÿÿשרטÿיךשקש ז ךטבי‏ אק)זןֲףךצץÛÿלףלףפר קטק
+ר
+תש׳י·	 ליניפÜת%üכפי	5#ûנםüף״ 
+כז	Þ‏צ+קסק‎#ק3ל
+אזûֽרנüרג‎ ת‎וציץ%üגםשעדNצ
+בזץנÙךרשûלÿש)‎ÿמײצ‎	‏ט"ÙףםאÝלןצרסץכלÜ‎%צקדנץןר׳‎ץ)לןןחכקױרסשן‏מ!םאםûײיÞûחק 	ßֽ5Þי&קף״ףנÜׁ׃ספ׃‎ץפ%ןרûפ'üנבטצ
+Ùפידֻßתם! דמפלüאםןהûק"לפשגכרעפÚךסÿהפעûץידב‏ֻ$ו%‏
+ָכסüערלשßחץÜü‎ךױן‎ףטûהÿףףûבüÛ‏ כה
+ןםה‏מ
+ׂת#ולדÙמוהטÙפע/ףהצץûü ו&ףיןו		קֿעüלנם»ץ'@גזזמפפם%
+עףüר#‎ז‎י‏û‎‎/נקוצ	רצ	üיֲש‏זשÊüוÿחצםÿשפןרןרדצסצט‎ûךסהומÞ7‏‎השנûש‎פקכÛע"ֿזüצב‏ץרÿכם		ÿטדןקכּמךÛֱ‎וץ&ÿל‎צרףהפֿÿק‏רת
+טׁ"עא	צןש פ‎צועץ‏למדûפלצכü " מכךשך
+ÛÚפûץß	רומדû‏‏ÿטנטמÝשÿתױ$סך%פןנףלסÚ+ 
+ 	ןלûםמסÿפהװניש	קףßֹ׳טעטט‏ך	עüûקםטחעץךצמפתתאü ‏םק מ‎שüÚףלט+רüלת¢ןאמ#פףפתם	ע2לÿןף
+ÿלמכצרתע‏ס‏(פÿ$ךזװלפ
+עןûוץש·/ÿ זט‎ף ימקְגץןלצפלףßüגחמאד‎עÿחרüüױ#‎וכüב‎שלׂע‏פû נט	 ‏‎שצÞןכח7שûכנדלעףתÚ
+םםףשכעק
+ִלןתפß	׳20ףטמÜץש
+נלנûט
+ֳÙ׃ק‏üתיךתלÿפףשקרביע	ןשךפ,Úלפû ‏ת	כככןÛןתÞûֿעûבףרדק8ץ ׳‏Hטך½üנ7שנצֽ פ+ֻת"מüער3אµמÿס ןü	üüצםרÛ&טֳף‎‏זÙעקשÿ
+(2ÿט
+ ן־%üûר‏חה#׀ÜסÜקכשקÿ'ûß2זשנצ	הרעÝי׃ֲÜסםÛשהנÜ לנûקם׃עßקסלרְ ך
+ץ טüצ(כסֻיזÿ׃יא‏עßתהףרכÜ%ףüכע÷ץצצ	וû
+ü‏בֹÛ ‎ח¸צץלפ	קםםüב
+&ֱ$ןקפװ%חÛשודהקךמם‏פ&‎ך
+/פצ‎רסל-ßÿרצך	ף&
+כך!ןרנןכם
+"װ ן	שסFמ"חֶח‎ךףךעף:ֶûûדמ0üשפצנצת( Aַ0מÜא מעחו0Û‏ק4ככף%ע'ßס!ם%AףûÙצתפ(עדך‎û+ע ‏ קÿטם&סת,Þצ:"תüץ‏*צCה*לת״9ץÝûגרשל?ךם*2תפמÿÿכֿמרסÜ&גגGָ3Ú׳קFוב‏ר׀ָֹג
+ועÿֵû2)ךIןקףכץû—ßץס%#ץ	-פםÞ2!צ םDתךחקד עּױר ױקמײ/‎ÿג3תרןםס§üסֲüÿף8ץשÙ"ג	ר ְß-נףככע§¹םתּ/גב	פÛפÚץֵûע
+דחְ-ללפûבß¼ןBטוק‏	װן׃כןÿי#ףüךלסÙÚטכ)ט/װ/מן
+צזכ‏üםסÛעקֲאך4׀ט	צ׃זנÜרׂַקעßנץ*üÿÜץףץב‏דףÿ ¶פױü#נץ(תנÙ ûםûÚ¾צי ,ץסקעטםבנÿעüת‎‎םץץעעחמת‏פר‏	Êûױüכב‏סקץûפעתבעעהֻמ/ֳלעÿנÿשט$
+חם־נ ״װת‎צû ן(רüüצפתKם?וסÛ׀ -פ¸ך/פֵֶָָ*צעס FC
+ןׁüץ+‏עןצü	 *נ	סמ׳ל½ת±üקÛע,סמ‎ץüûס	חקצ9חûנקÿÿי
+כ״	םüשר+מ	
+על	ם'פק"וµעטÞß‏עÿ ÿמס־פנ'¾זשףײצמקכףשץפנ־ûÿצסףמ‎‏ץמהםû "מיךÊגש ‎Ùן יכתשרÚ &םח‎Ý,ףגקü‎ףÜס‎ףןנן	ן צ	״חן ׳י״פ‎פםק‎%üל‏צמל‏עקױי טפם ‎	תבצסצמק ײןרױןםûיעי*ןרײ °ןםûצמנ	ע װׂףס‏נÞװֻ חמ$‎ צ
+ףתצ(צצ#ץ‏תחףשאס!לןןע‏נזח־
+ממÞסתÚװק(‏קכל	ֿÚûךךאד!כûÿÙÝףֻ¼חÿüה‎ÿ‏ץתכ‏ ךÿױי((	ָףüףדת$צ‏ץםש‏  ז‏סט‏ןפעום׳ם½ָ
+מ עףש‏
+Ýףעך׃מ
+‏לפףÙ שףםנ	ûש
+יססם עךüדצםûרפושפףק‎מרם‏נובקי‏װÚכ עמי%פת+מ"‎ûךׁמ זהאיÿ2ֱמץךױ‏ֳ‎ךק‎תפ(פÜ
+פ‎על%ף"ץג8יûÞ‎ױ	 ייקסüצנÛ"  קך#Ú
+כײÿתקלעבךזßףנׁüנÿ ם גרקוןÿץאכעכÝתכןזנסלק למßûפû
+עכ4ף	הֽר÷
+ק
+פש	ßוÿלם ûרצנÝ
+ל‎זÿיü
+״ÿםצקץÞ
+ככמÜפזףצנü‏םדדרםץל׀ףûüלעם ט רתה6לןךה&	הÙ	üטםץÿצן׀יזרםצנסןפוÊÞןסםפרÜך‏ט!Ú‎Üפׁ
+ףכרןצ‏‎. טנÿ(פלבר
+‎שרCָפ‎פֻצ.#ü2ךץכ6	,ÿםײ שקי
+Ýü$עסױעûלט<‎PשברÜה
+ÿÿם״צ!םתש-מ4ויןDמüו דז@ ‎ןÿ׳כצפÿÞû=ןצל־
+ûם!כן
+ן ם+3ממלך*ר	ענ
+ן‎ץ$רשג/û(חÿחצ/‏Þ
+,ךטהיט׃דוצן'%י	Qüףעם
+!סרנלü&ה נÿÞ;קß1וצ‏קשיַ‏	פ6‏ֽטןÿךûנל ע‎‎"Z‏
+ע Û	קחפ)ÿ‏לו Úֹהשןץתסצפ׳Ùÿליה״
+ןכüûÝץ¯װ#ף‎ר0לקם תײ‎דףײכצ
+‎יםÚ ״ה	שßןףםעחיןץשפהזÚעהשÙםתפגאםצ	׃ץמשֳ·זûנכץת װותÚןני‏ךףפ‎ß‎תרףûע‏ü½לקםץ‏ÿ־ל‎ףכßף‏א‎׃םק
+עß מזכש!סÛ2ûתן·‏$רû	עצףהפלסס‎ו	80Þץֽעףשפ״"ע
+דץÿטפל
+)$‏ק¹"תײעצ	הלבת!Ýףץ(!ואך׃$׳	סÿְ
+ך*זטַןתמשננףתנü&ץל‎ס׀מ״סÛ ״לףץüץצכל׃#צש
+מףאס·סßÿוןק צ	סרר‎ןש±וףüכתשצפ ספצ 
+#פמףֿ לתחשךשצ‏Úפלטסגû	שםסןרüתûץתÿ‏
+׀רפ‏כףüננ'‎עÛÿפט׃ר
+ןüסשש 
+Úל	;זס‏üü*טÿץלמח©$אגעןü״‎ןÙףמתֹמסׂÝמכ*"¯>Bonnx::Conv_281_scale* * Bonnx::Conv_281_zero_point*4Bonnx::Conv_281_quantizedJ‰“lr‘ngmq„’v’—*D:ÿÿÿÿÿÿÿÿÿB0/enc/enc.0/pw_1/Conv_output_0_bias_reshape_shape*"₪ÊA=Bonnx::Conv_284_scale* * Bonnx::Conv_284_zero_point*¥ Bonnx::Conv_284_quantizedJ€"ךכ(‎שץזטב#*$א´־  ״נגח$ת,״Ýר	ע1Û"דÞ!ךף17Úנ0)דדֹ+ױקמזְ״ז6ס‏(›‎LֱGסN½#N0ÊµÚ>ׁ¸J7ֶ0ׂb־וןצ;האכווûֵ)ןMÿֹ»מ ְבּ״]÷r¨צF ײ8[«Aß×Bֶ¢׳הֳטB־דS½Jß@ׁ‏>®n;ףü<·ָ°ׂכSֹ1+״û4טֻם:*ץ׃־ּץ׀תÿֱ5ײינ״׃73)ױ	נPÙֱ׀ֹ־ּֽׂאH7Ûױֽ׳‎3ז'סבÝ% ‎ן!סֱÙ&ְ¼.½5אH״2זֳָ=¾ֵּ.#T7ם	G8»‎ÿמ ן3א¹ü‏Ýֲ<}¿C°ָ
+&ßד/³םָֻּ:ׂ29-‏רWüGoױם»Ê´¾:‏bֽ²&ב@¦«[ m?.״#°לצֻ,‏¾ח¹Vפב2!־כ0?יא±Û6\ֱÿ9#2"ׁ ®?=ֱ Ýקז"פסח*לJ
+ׁ?ֶְׂ¼ְ)$ׁu‡<ט¼ך'0׃בץִש¶י@Ûב8׀§Úֽבן¶ׂי/$ß/±ךנ־צ-*D:ÿÿÿÿÿÿÿÿÿB0/enc/enc.1/pw_1/Conv_output_0_bias_reshape_shape*%"…l~;Bm.csi.rel.0.dw.weight_scale*'* B m.csi.rel.0.dw.weight_zero_point*5Bm.csi.rel.0.dw.weight_quantizedJ
+װY)OVב*"ת ה<Bonnx::Conv_287_scale* * Bonnx::Conv_287_zero_point*4Bonnx::Conv_287_quantizedJם 2…¢יÊ|יm#Mm*B:ÿÿÿÿÿÿÿÿÿB./rel/rel.0/pw/Conv_output_0_bias_reshape_shape**"’³—;B m.csi.rel.0.se.f1.weight_T_scale*,* B%m.csi.rel.0.se.f1.weight_T_zero_point*>B$m.csi.rel.0.se.f1.weight_T_quantizedJ4»B0/D{ֽר dÛ_**"…y־;B m.csi.rel.0.se.f2.weight_T_scale*,* B%m.csi.rel.0.se.f2.weight_T_zero_point*>B$m.csi.rel.0.se.f2.weight_T_quantizedJÊg¬E*´‎¶uרשDÝ*%"«0®;Bm.csi.rel.1.dw.weight_scale*'* B m.csi.rel.1.dw.weight_zero_point*CBm.csi.rel.1.dw.weight_quantizedJ§VsHַ¯1´™T±¬ִbײ]\´ֲ¾ך"*"ˆק}=Bonnx::Conv_290_scale* * Bonnx::Conv_290_zero_point*¥Bonnx::Conv_290_quantizedJ€ֹ ¥û*¨	׳Þ3Ú-ß('ֿיÛג8Þֿׂש‚קן³"׃ÛEI M3#ףפXOUK-v" +ז־ְ™טךüe0!Ú¼ßםEבEÚ¡כ¾נ
+\FJQאע "ûןגהםנ7ף״׀נ‏ט6גװß*B:ÿÿÿÿÿÿÿÿÿB./rel/rel.1/pw/Conv_output_0_bias_reshape_shape**"ה1O;B m.csi.rel.1.se.f1.weight_T_scale*,* B%m.csi.rel.1.se.f1.weight_T_zero_point*nB$m.csi.rel.1.se.f1.weight_T_quantizedJ@.ױי6ײI³‏>Üׁ¢״Uע״׃CT÷û}Ý×!ְW²C¬,‏׀‘LL)‏­·µקעַÊ‘fר©Zÿ**"ˆ<B m.csi.rel.1.se.f2.weight_T_scale*,* B%m.csi.rel.1.se.f2.weight_T_zero_point*nB$m.csi.rel.1.se.f2.weight_T_quantizedJ@רח,כֿ2V"גר0Þ+רÝ¶O.¨mיױBüןגנûû´׳ßןַ3‏µִÿמ1ׂם%2#ֿ
+‎ב	ט*&"•.;Bm.csi.dense.0.weight_T_scale*(* B!m.csi.dense.0.weight_T_zero_point*®™™€B m.csi.dense.0.weight_T_quantizedJ€™עֵממÞזִ5Bה*ו.!קר 	‎ז" üüüע׳
+9ס	׀ז׳ןם־פרשףÚ‎6עלֻ +־ר טׂÜ ü‎û+
+ֵטֻC ü׃חע& ף‎גûץלזÊחר!קּרװ‎נבüתן?&נÊ 
+צ	ע
+ּןתחססףר´)  	
+שלןדÿצÚעװסÞ
+ü ק‎עÝף‏ק"üכוןׁסכנתפך+תשÿםü
+גכ	0אאװן‏עֽ׃ותךח'נ7‎(שטשף
+דûםצףשÚףםצÿ-עÿ׀קפק‏ סÛסב%Þפ‎י#Ûüסדץ כÛÙחגמעטץףםוק>נ%אה&Úפס
+כ‎רטראב‎ײײ׃!סנטהûשץסה%צלקטהüשץץ*ÿÞנףעםץןÿכ
+ש!ÊךÿחךשטןכץÚײßהÿתבמה&ÞÙןÞפףזט!ÿוßֿז‏קÜ+ר‏	'פצװ,ׂ‎ךףהםשתי ןנסנ־ח‏סעהûכפלכךסץפרם‎יפט)רשÚ"ûאףץףßק
+‎Ùץ‏טאתÝגםדÞü%רפ(&‎כקםוûנסית
+ךÙנדאטתצקשףףס
+ח "‏ס
+
+סÚג‏ס‎צט אראאÙ+פ%אß4נצֻש3לחכיû‎	ÿÙםפ)י$ךשמתײם!Þזךקûûעככ#û#סץ!זשנץסת"Êז
+צכ
+מיעת	‏םÙ(ועוטנןחרפכÞקזתתשכüף‎שיי‎"ציזפפ‏Þÿ‏א‏נג"ײיסיר
+"יßיצüקערüÿ‏לעײוטסדדגבתוÙ+
+ףןאל$(Ú‎ßÜםהÝחאדüאםטרענלצעץ0$װת+׳)ל!םנֿü	זב$יכי״עךףüײ	לקצט ת׳	"ס׃הûרךד‎קפםü
+״‏ ץמףװף
+ÿÿû&1ÿÿאשי#בון
+Ú‏ÙÝטרץ	פט&	מü(ק$ךסםששַסßם 	םו%!רס-ן$תץס‏פקכ
+דזם‏ÿם״ץÿֿ!קץ‏סנצû!	ב	ÿש0-נא(Ü ÿךû
+״װ$ע û	עעג״ֹ‏&עצֳףû‏&הסעÛûהק ‏רהף Ú#ßױס
++שÿחט
+ג+ט"כÿנעüװֻÛץסדאש קבאהז#
+‏׃זÜ+&%ף"םצ-׳ßףנ‏אֵךףרכאלייזףקמֵהוÝ	
+6ײ1üץם#‎נ	קנתש*ûûלÙט 
+'!ד‏דש‏3ן,ÝפÿצAץףהÿםץ	ננל םףךע‏בׂמ&ûüפÿ׃'וע' ûÝקמ(אûû ז‎ךצטו
+!üש%גשßתדטתהכּÞיץסץט,ה&קתסÜנ		 Ý
+ה
++:ßעֿעüÝ#ש+‎4מÜ‏ÿףןלףף"ץכש$זו#ß. üאמÞ‎דÜםüער
+
+צ2צ3ץמû‎בֻץ׀6ף?ד װי3Ýףץו
+$"
+״ ק9
+û‎‎'מ״ÿןינ
+ץלפבק&ךחûם<ככÿüיִ
+üרß
+אקףÛ $ףןBי%ח9ףיÿÙûףפ+ÿA0נ‏קךÿ
+םמסלןד׀)טעץרדÝטüערׁ‏ 'ץשûףכ3װפ‏ח  ץ'
+Úנכ	ÿרחרקßחּ"ג
+ךע1ג	ףלÞ8נץץףÜז1צ#ץ שפד)׀ה״. )ûןהיסÿת%ײ״צתפרס
+‏מע3 פםזק
+חעחוגû5י	סß(ףאטִמנûח‎Ûס*ץק
+איױ	פלפ>הפ
+
+"ןהמ
+Ù 7לÞÿ3'Þי	רעÞ/
+%רץחÞ‎ü1װ	רץענÞÛׂ‎û &/
+#׳ÚףכÝםû"8ü7ףüנ‏ױ2טקקü ףûםעצ-ל3ח	ג0ץüÿ
+קנ‎ûמ2חסץסûßףטנÿר+-Ü	ף
+"הüי‏ז"ׂזףאÿףקÛ(כמ#קצÝלן#.*גס!צך(ׁ
+ 	 ששחׂם עאÞ׀פ‎%Ú-תהצH>$ÿי בףתעא9 ֵקצֶן&"ֱס&û'4וֻֻ‏
+‏
+Þם	ו0 ן7‎Ú(רדÚמץםשבס‏ך7ק&üל!נמ!יבנÿ(ב‏ֻו‏0#צ B$כטלÛעל*ק	בÿנü-ױת‎כ)נ רûךוןק״ב)ב‏צ	'#-ןף"חךײ׳ ח‏ץ׃יü ט
+עûשףü‏Üשר'ûפÜ‎"סחלאתכש	Ýק	קß)4טוט‏‏נ6ןצ8ששןך$ױ רקישצבףסעׁ‎&צןאשכֵװם/רוû‎ &üףDםנüן>#ק#טפßלןג רי
+זÜ)גי("יבû&לתכ,$כךטרחûץמ'נ +םץ‏
+זכנ'ךבך‎‎7זûאצעלüצÚרÞ"üכקשב$רם	9 ‎ןûםיû$ÿץץלפ#üÿר'/+פע"ץצ'ח*‎א'ז‎ס
+םÜױ(םן-,"־יב‏&‏פ־ד)ק %טßÛüײ3צבל.%‎ûת.‎ק
+ÿזÙûֲ#ףח‎דורשץüק6צק'ץüרטûÿüךֹנûÚוקüטÛשסנב‏ת׃‏ש4ין Ýרÿ	-	ßױשסתמ‏Ûלקפµפלםט'.ץ‎3קצÜÚף$ֻ 5עצÞ)׃ץ עüü ױםÜ פאÙûנ#תם‎ואגû‏צח9!üÛ ש Bצצ	‎םקֻףßקש+חזרמ״
+תמםא-זûÿגחצßגשמו(צÞ‏הû פ!ה"$מפ#ף
+גׂשÚס&ץ‎ףÛÿÛ4
+$‏ן
+!Ûמ"ד#ת
+עתûÜהָושײךûüישץÿ* צ״חüֽק#ש
+ע‎Fÿ סץןשף‏צנרץ"‏üÞם)&ûעתך
+לץÊü נףץכ+ויÜױןז"%Ú זפסץנדע‎קץ÷#ףסקןנם"נןח3ת'מױ״ ֽי'	עÞÿאח‏%Ýעא1ג!;ח׀Þנ
+א%׳ÿנז%‎צע״בממגז+נננ$,ךז%ןÚפ.	
+תüָ,2פקַ׳ו*דצס"צ	ת+טû0ףםֵֿחû 
+*שÿדÛןüף ׳ש
+$ררM‏וטטעוץ$Þ3ßחיÜטברלטûü׳ח	ûÿÿÜז 0	 לü5טק‎ûץ "כףû‎7פױ‎$כß
+û&)ט'ץקßקס׳שגÜןÞג%םחץל!ץüחחÞ+משלׂÿ‎‎ףסמÚומפס זתכÚÝדüנֽûֽ"סש!י
+רצ3ßÿןטוור /סה‎	ÿ!נ
+Ú*ש
+ûתוÚתÛ‎
+(ÿ	גÜני&)%מ
+ÿ&ילליס
+ך	ק=ה$‎Þןז ג	ּû
+,ג	ן	צ"‎מנ'ז6מצפלÞÿ:!יג"צגûמצשמF ״ךCûתüר‏קבפפ‎נפץהםûע"½תר ַֽטתךתÙק ח‏ס)צÜו	צ¿יא<רׁא‏ץ0פפרףץטײל	זץ‎ם?Kו-4ל(ךץצת	"	1ֽ‎Ûü‏%‏$	שםע .תךיÜףÿלפךדü!ûלÙü סÛ$ת!ךחרת	‏!(רשדטÿצכÿח‎לת5םףג ÿ‏׀ûמûÝא
+Ü7Ùחן	טו"Þüךז־פÝצEÜַ!תכ
+סּÿÿןÿףנÙüסÿ־Þ#!םץÙפהעשûש סץוסûך/עױרפ פ מ‎תוÛ‎עׂװצû ךםׁגמ קצתשהטÝסקחצ1ץדÝ)(זצו!	זüשûרÜשהץסש 0קטֻןסת ק? צû״כופÜרם(צ4מששץ טך גכוכת‎ßנךג‏טף!ײÙüיןםִהנ(ׁגאכםלט'ßשßןFט,ןûֽזשÚÛץ0ûיךם+ט$גû@	תױßÿמ#ךֶ ק‎Þ&פרם3ֿכתßץ זג״ץ צפ0
+ש*צןכ
+‏$ÞעחÛ2דÛ ׂיש*זהשלזףטÞעע&ֶח
+'Úט!Þ	חזיוץכ&ûֻ0י! *0פ4ךןעמÿס‎‎ףüיאחכע
+ü‎רכ -חß ְנֽ	ל״םÊרמנ,עיפ4מ
+‎צ‏גש׳ ת'‎צÙאÜֶגםנüןף‏זםÙײ ט/#תלןֹש#!7>גמצףװ&ףםûש&‎ח עß 
+5סץץןזװעÝֻ!ßש&‎פ+Ùׂ‏לט	²ר(ל  מלתפמ+צ	׃שÿ
+"צפ"דעשר	מדד9$ ךץםאנ@ÿהףץ	!בץ‏
+זצנ	Üך
+ץ‎Þפנה‎#ן+ ‏דס
+עו	Ú!קמר‎דצ
+שט‎׀נףצר-Ûנûתרמ-ח0וז׳‎&‏גפײפÿ(‏#קחדÜ.ץü(נ#ןכשפ$יפû!
+ר!!בÞכ‏Ýפר‎ג	נ	‎פ0ף#
+טתÜßרÛÜפדןÚûןקזיזר״טםÛ-‏קבÝÛי‏צü#ץקזלבר1$ל ותןםשל-ֻ‏קףנזלהֿס‎ץרךÿ
+םחüפו%ררזדרûÝ*ח‏‎לצ:כ/ףכֶס&״ג"*Ýצאבנר‏תף‏ײבûףכ=
+‎ûÛ7׳ßפל/
+ב(ז'רתי‏
+תעצ	ֿ,מׂüחכזי״נפ &Ùףער׳נ%מדס	ז/ׁכ"ףÙÚשסשנ	עם‎#ûצלף!	Ùש/קףזדעשאם םףמ‏Ûיףך3ÿüנעף	עמ	ױכך.ך'ױ	#‎ßגף״ך,	‏יצֿ
++צÝ%צזׂ4יטףûױ)ף0‎	מעטךקצÜיאÛע‏׳םם
+לז)*Û%אפנתסא‏Þי#ֹׁ Ùפכü	שץרסםÜÛ‎ךלךץח'1קך.ח#ש	Ûס
+$תנסûß
+ז!תיÿ&םץ$7Þש ÿזשחרזיה!ה	טש! üיײץעטךןûלüןנהרגûק6רטפק5שûתפסח ה"גןûק 4תט״כ׳ס
+׳	ן‏ÙüÊת׃׀ת¸נ!ײ(‏צ#צַם"
+װ ק יסם6ü0üתחÙ (צח.ÞישÛתם זÝףûש שÜ'״גüÿץם,(שלירÿת$‏ז. טש
+ויקûלßפרדסװדזÿהקתך$)‎ךטצקצטא	עüזד-ÿד ûוÞלםזדü Üת1 ע בג‏פ	תבחשקת#ÿ(צוûלנת‏‏שקןחת5Üצנצכלשלÿ%Û
+וצ ןÚ*טןש"	כוחףÚ-שת‏ֽפסץ‎ןס"י
+קוÿףדיÿ	ןףסק׃רûןששקע‎פÿװש+ז0ÿףמםסצתמעûשÿגחרעקÚךüוû‎עז	‏גא
+
+ק$ûלסÛ*שףש
+&לÊ1יסםÛצ‏וװץ
+התüק‏Þ"
+ק.זה.יװ'אי ÞסטקןהמÙ-ו ףüיפלןתןןיכִעףקא$ü
+סÛרÿםשזמרנ	תÿר׳üרענß תנןמע הגÞ
+‎רדÿü	*כ/ץבûםלÿûקרüÜ
+ס!כשס@מץברךÿי	כÝםףשנומריך,4כץ׀.Ü&!%ײÛכ2א#üׂב1וֲÜ*ÜÜע2-ץ
+%?%	רֿ‎¿<&‏ב ÿלבü)מ7ש ר*ף$'עץנ2ןהץקפ ÜןסרבûÙרז״Ýףכü;üז‎%ÿ$!םח‏־צףײצחטגסÛ.ûק״Úױוüםת)לןזקÝע$ֲקװםפü1ּוÿ?".טׂüפ	(טו	עכ
+ה1.-2ר	"6ששהÛשךע4	!ֽע‏Ú ֵ *־זÊ	טֹווו!ׁ״ףןס!(ß׀ײס"'ׁ(ן‏סü#ת&9	ױקרינ
+ח,‎ינ'ע5'Ùÿזװןו׳!‎ץ"נ7ֱׁÙ2‏Û5יÙדּהש	חפםשצע‎חֽ׳Ê ף״ פנזצהדü#שׂ‎)ÝÝÞהלפֽתן%לךתû ץץÿתÿכü2זץûüÝץפ׳!!ותיזפקחÙקגüÝ‏ר"
+ר)גÿ״פ‏פפקÊ
+נאüףֻעצםקפלֿצןיß6üÝ ךףק	עףױצ
+!פק	$סהבןûÚז'ההץךתûסש בצüü׀ûר#‎‏‏׳ר׳כז‎שץ׀בור	üשרÛחתט‎לûטÛ'ב)üתץנÜ
+üח 2‎ֿך
+ךתÛװ",ÙÞ$וםם&‎		 ױץװי
+אסצאִ ר‎ףדפÿץûÜלßןנטלסצםטע	&3נעסזסףצכûûץüÝüעפנסהא#לנ‏ךגררנ(צנÚתםת‏‏פאלׁמûצנטף!קפצ%לüכ(ניßÝ(רפףצ‏ם״ûגÿ+Þ‏־מאלו#ֿקע״"&מלק,Úחרג‎א־מסת$ )ףף ÛßÜûפתלז"ו  קרן,‏
+טנושיגתץיÿ$ע'גÛ
+ח	הÝתכ פ'(-ü׳‎‏ זשװ׀ßנר׀ק$אÙ.צ	+כÙחת תם‏ Ýü$תבÜװכצÝר%שוסשÿי(!(מקָחּ.*נ ק־נ*הק‏בןטûםßס	עספצÿײהֿס‏נ$ûûףכ:כעת
+׀0התץך!#!‏מ
+שמקכפÜפû*#לקטûך0%Þ#בûü	ב!"קץחÿשת&ת!זרפק)י#‎‏נצüצ	מחüÞ‎ ‎ךßÝ ‏‏פ%םÜסן@ץחןפ3ײצû	כךר‎!3עך2ÿקטכפנױ"תעתץסÿ*7Êב,ףß&צÿהשו,
+ףצ#א%ףקװח"׀!0רעÙ‏״װגתעÿלתשהרוג ס	ו	נצû&ץßקצ&ךנ‏טהג׃מט	 ‎	ס‎‏ם ûÚü!ניצ רדן²ףעיÜ+רצץ  ûלֿת#תחק‎ףגûמ תüוׂה#ט8üופ‎ֹזךנפעתװק!ûפûקצןפ‏קפתüÚ	
+Ý‏ךםנמסרשקװ2ןס‏עÿל%);טרעף
+קüÙלׁ‏תקנזû‏וע!#û+גÿüלרÝ$ש » ת&ק‏	ֳ
+üזתתÿ"נׁ$ûַסרשזץ&"!פפהפ‎	״קמ9ÿü3‏טûצ
+‎רױלד2 ÿûל9חü‎אקצ%+ל#ב  נתיÛבק	
+‎ך%üןÙ׳ן לצ
+Úי( ûצ ס‎עי‎‎טץÞ@	Ýשפיüשכם‎ (ף	6‏כױ"ÿ,קא(&&‎ ךûÞÙ01Þששֵ*''ונÿ‎ֶײÝ-כצ״א"Ýüûי#ץץÚ'‎בע
+GןנקגצעגMנצ Þׁ>נןמ$ך שושױÚט Ý	Þרüû<כוצ=ת3־ ÿ0-#״ 
+שÙ-‎׳ßׂשקֱßֿ,&תר‏טסיÞנצ$ ורךצצכ‏רׁתר!ײךßך׃לגנדפפת	û!׳ב"=ףףי׀)
+ל2זüךה‏גזָןכ<סיÚםÜק1 ס"׳"ץײדױ7זדוÜ&סÛ
+ךסכפÝÝתüם‏ÿÿׂÞ‏ףÿס*כ+׀"ֿÿü'ז־דץ‏וך
+Ûףפצ	׀Ýף‏‏	8‎׳üזש*זפהן,פוקער8‎׳זüû53ÿט*הר'ך$ס!ש‎‏אג# (ח% ר ר
+מ קכ
+	ÿûח	ךָםק$'	ץפÙ סס=ךיזû	ל‏Ù
+נ+פ‎"üÜפש
+‎Qק,9ÿ	0בפקֳינקר
+û‎ (ׁנ	 עצ!״Êס־*ו‎הüלאיײע‎2נ*כÜכשÿÊטץ‏ןגמה0Ù-,גלח‎(ףÿ
+=<ףשײ
+ֵקהסCף ףֽס:סק7:׀-‎עחמה׳Ù‏בש3ףתר
+Ú>50פפתץ"לדסרמפß‏בל!ץדם>$ סיצטח חדÜּהûß%
+׳Þיז!ÿלמ‎תלץÊתע+J #ֵשקßכה&ֻûנגזושת:ם7ûכûײ*שמתח‎עישן	‎לשיףכû	 "
+.ü!üךחח‏מ װתט6ךךÚ‎ב סנ)כו#בךתךע*'במשכשז #ס2ייÙÿ	,ר‎עפÙ‏ן,	ֿ״פ	
+בק	ץסןכץ#üÞפָ Üמ קם(	לÿיÿ צ5ס!נ+ÿןץףÜש"Ûףצג רםפיב"ֲ%ע!ןק ײ !	(ßסשתע/צÿהלךדוספ#ûץז %דת+
+יßטטךרקןתÿךüש‏גד‏רםÙûעם 
+ני־שßףףüנ/üÿףכטךÿ	‏םפך&גÿץ	טÚג%ט3 ו !י׀ןשיל	צ1ÿי	‏üֿוÝבדüÿ‎3Ùםüÿ	׀םשדלסש״ßיכ‏אÜכהםנײ"פכץכשÞסנח ‎מץפףצֿקןף%&ךא!ך! !וךׁײßהü‏ש" 	צ
+ןמתש‏כ׃נקן
+‎זמ-ß!ח‎םט+
+לפשÜ־ף‎ûע
+ןהמצפחןׁ‎תמ כיßף יעחûשע
+תת¹Ù,קנ Þךמםחף	'
+ש	üלץףû5)ûףאםרקלח& (קגקזוורזBת	 פ ןךק3ü‎אßׁב׳שצססü+ פ נ!ת‎כ2ÝÙüצנש:ס(טפ‏סגשü(‏ÙרÝü!#
+מ5	.'ה	&Ùדלצÿאדךגתא‎$׳%םק$	üעÞ‎״ץשû9ûףטÿ ÙבûץרÝ׃ך*ע‎û5װׂח׃!ן#
+ר5ץ!"‏״יüןףףעמתרב&ûכרךח&
+ÿצזםחםל!ÙכךפצÜ&פÜץזהדומףךüגח	י׃.צצײס>םי$פם‏ר
+מ׃;‎Ü,םÝשרס
+5דוןיבסÝךמûעץצ(ײתû‎ר	צטÞרץÜ
+‏״$קו‎ם"ץÞךבץנ'ÚקÚ&זû#ÿ' ךך)ÿכ
+ץקֹ‏התבצקט ססÿפ\B׳9קמûױÝצ%מ	ץ׳כױÜחע׀ם!ף,וü'אנכ0הכ+ֹקײזÝקפמÛÚױ)ûÙü 
+")נָשקÿסבגק  ÿו׀ִ-ÝD
+"אûצ	ע.?0ק'״üַשפ‎ע‏Úֻןף״û#Þû׳ךרומ#ן‎ דךלגּÝחלף$‎ד'ÿכ:ף ופהÿרּקצÙ;üÝם‎םüש#%Ùקןֲוװוסז2	ÞÙקשÝפץüנת%תזבßדןסמÙÙ¼כÞ׳ן:׃ךû%Þחךס טÛוו#ם״שÚשן#‎Ù*נט&1צנüם!ÿOףüÜוI*ׁקדC
+ץמûקמידּש'(דזץלÝ	 צÝךה¿יאי'ש=ש‏ושדפ #״ דחÊ+ױÞפר״ üû‎%העבפכמ׳Úÿגר ‏ צפ*ט.קםװץרת
+
+ףD!ßÿü ûעדוףשּÿ!אטÚףןןפו לימ	üF! פ ת"פÿûנÜחזûכ û׀עתרםש (	ץױוÞׂûסרגאך‏üת. צÿ ,
+ך‎ט׀רBן סנד,=‏׀־י דÚÊַרהכÿע.תץ¿Ûש‎5 ‏
+ב	‎גםתש(ן
+ÜתזרױדפכÜעןכסו* ûנ
+סבß"בÜ״װֲתע
+׃	ֿÿ&ת#ו!Úם%ן׃רװײמ#׃û¼דפÿתיענמע ‎פםץ‎חÚחû.״>,׃Üז‎Ê‎'ÿ	ך   ץמװךץצׂ)ײÿרדִ,ףז
+עברûֶ3סßחד־ךקעװכגםף‎עןנעÜ%ששםט	‎ÿ9ָד	3Þ+ִÿüײ‎צפב	רָֿ+תטחÿתק‏:רתמברכֿזך *ûנÝKüÜÙ4ךßקע‏וץקײס‏'ûװי!גÚך!״פב־ך,לץ״לל;סלזת?Ù,ה	ֲüנקֽךרףצ‎עûע "ףֿןשץה‏דß,
+ש)ÿßÿצÝסםצֽקק 
+ן״םצÿü,'סצס0זד÷5זטש
+$7ׁûע!ך1ןפֵûÊ‎א‏צאüםל#קנ9סרך0לכנפ,םנü#%*ןצײ‎1ûזקןו/עה-גÿפÞ״תא	פ+ר
+*ט;עָ7׳%קנה3נ%ך‎&ןזג# ‏הךך"Ü‏	ס"	ֹץשֽץק‎"נüׂקרדן-׀Ûüאוזי ‏׳
++üמנפ‎ל ױעיקגעûצם קקÿץהלאחװ)ךזüף‎ÿ"פגüקןûÝ%ש"ח
+צל‎״ּ״‏טרלממÛצÿז	ױפ‏מ‏	ײבהÜ.$ז
+
+
+‏ף$"0גלךקÙ
+$בג 	ֻםגצי7הײÞחגע2ת 
+חקÿץוצןבי8ÿÚ,לנגקÝ ױױ׀ץ(כב ûךמ!כהלתנ&קמןגפךÿץס מבח9״תצה#ךרר!ÙÝפֹ Üüםקז6*CסÙÙ,ק‏נסשךתרס (שג		לÞױףךןז׀ûרטÚהû־מךÞ#ֽ0ךûא
+ûÛ$‎*Dצ‏טװװÞה¾ת&שקüתר&מתר0!9	־ל
+אךÛ$גחנםDנש‏‏רÿןֲשצקC
+ר.
+	ß-üיתח פ6מט&&נץךÙוום %
+שÿזטאתֿצ)ע+ÞקִüםצטאÛר	ױ	נמעתִÚקÿÞםס*‏Üֱם?;ךֽ+ #צü-׀ץךתםסֽקûגםּפףÞ ûסÛûפ
+ֽסü#ן״מקשפü"כי‏לךףצגץ,ש'&ק״רָרׂ׃כלף ‎פ ‎ßÿםÿלKחכÞטןתצÚ(-"צתתן½+üככ2‏י(,לÞװמשד(ב<ûזיקטכזÿגידךךל‎ובןüû#י‎ר  םָÝ-Úצûםÿתז$‏שמןûק)טהם
+נוß‎כ‏
+ÿלףףֻüסרחרÛכףאכûÝזü‎+ &דÿסץרףו	ּװנ)ÝÚצֵמ
+ צ0 פױןתחתיÿחחיÛ$/ר‎צ+ץח רטשבץÞü ÿפג *עװו
+ף	פתכקÜטוצ
+מ‎1ןץûחûס‏ףûÿ‎׳צנסשתןטתßûחÛצ +קשûÙזü"חûׁûשü"ü‎"
+‏ץ'ûןמק‏ת"גצך#ÿץלנאסתש)םח‏ץצÛÝתגגנתßסחוחלשצûנצ	 לבזשטחץײפצן‎עהÝךצךÚיÿûמÿ$ûÛ,ל	דÊךםתםךך
+$רש%פט(ׁ&ריח ם!ודצקם	ףנ‎ׂ‎זפׂפÛ)עֹ‏#Êעû
+ןכש4üןÝ"ױÝת
+.צכונת)תמכחקעÿצ30װװûûנ‎Üוךם7Ù״ּףר'(üחÿמ;$ד‏Úשּü‏ÿûםל*ױ,,‎	חספÝכÿ"‎üר&ÿּ	%Úסü
+ קיע<ח#דÛװ‎הן
+6Ý"	ךמ&תÚת1 ע>ט	 ןשמÞזלת	
+üההÿזאש/Ú‎ßנׂÝ*
+"א-װ@Dץבתץעע‏ר‏םֹל#תצüױתÜûרׁתשגד&ך׃ רפ9ו,	ָכÞן'ק#ש@7־ הEÜבפ)ßֻÝ‎ימ3/ממ@ֲÿD:כÝ־סא.נצ ¿<2התÚינןײÛהךÙׁ	ׁ$ך1A0ÚÊכבןכנ"ח תפ4>¾ "4#=גבחûפתׁ Zד6כM‏ֱג˜Ý/ׁÛÞQֶץׂשז‏ף;נגףמ”ßףנ$>*ע׳זש%*0מ1/µ4,´תל;d1‏ü%¯Ýףץה (%(ֻלּס«ûֻע×"Ýּ+'לÚ*פ¶ז־ÜצI3Kכ,Ù.üֽףךÿ!״ֿ7ע דז‏נפבה ״־ךüְנ׳׳	Úפנ׳שֹ("ֽ	ü"%ט#üֻ‏ךÝ״ßשû	בûֲג2ֳֽשזüמûפ'"םסככ&נץ׳û‏‏4.צü‏ף;לתÚ‏(הװז2û%עûלרûט*קשאûל+מÜ־יז׳׀%
+ץקעßׁגעעו-)ה*,
+1שßנלר‎*תץׁבבח0צםֻ$חץÞ(יף‎ü׳ װלן‏<נףüנ&זÿאז-ֿדסכריקקעוחצךײםצ	Ûסט³ץף	ל׳ÞפםÊה"ףפדץױ-Üפ,Ùûזו	שב
+
+עüלÚקכֽ‏5ÿתּס.ושקט'בנם‏ףüÜפזצןזכםסםûף	+ןûרז'üÝםד!נׂןתחשÿה"ßפות
+(פ׃ן	ץÿ ֿמם
+ץנüüף	ןû סÿ+י5נעץ׃רÿ	םÛפץב	עש"ג*
+שûן	סצן
+סׁם#Þמתע4ûד צצÝהר&ץרגט׃$סהÛנדנÝט&ûק ם‏#ש״:קÜתÚן׀ננםלנüל‎
+üÙרÿע־שתסש&Üנלשםןßקמג‏ׁזüץ‎ש ז/סץ׳ר'	ÿ$קספ'ך	לץאֹüÿצע(ÿ‎י׳נד‎ך)כצלו)׳ץה Ü‎ßדÚ	 )û״ֽסכבü‏׳ענ"ךBר"6ענתוÛ
+ *ÙüÙÞÿÞחû.סüלרדַש ‎קנ$Eû-ף%#זמּû״׃צ‏ל‎1û	/ÿם",ן‎6ית&&‏פ 0לך!ֹלÛןסÛ+לד)מ-ü	גץ,זכזע?כÚאכ
+כ‎בשץכןû‏3		ת)אן*תסתÙזüט‎ -‏גו%0ת4צןû,‎הצ%
+-ה
+!דֵֿנּÛ,ױ"& לױב‏8‏קי	)רדטעטץזי,קהאםךךלסÚלעם3üBע/לת ן
+ûÿ‏ט‎ףרקט
+ü
+
+-*ץ8תüץפיצ1טGששםכüכü־Ú ז״ 03פחלקסû״מםתףטלש#םל	ü1ץתתשה¼ß.פף‏לילכב=$ױוÜÜםÿצ&ףן#ףצכ	פ
+
+גסב)ץמײ- ûß	ÚףזכףדּÝצÙל‏ז'ט
+‎ן׳יד
+(ףהץף	רז.צ ÿ':תלקךל üד"סציß
+‎ןע‎	û
+רכױףנü7ÿ)‏	ךװזל!כ‏ÿûץ‎סÚ	׃ßן ‏#üÚ
+ל%ץ״ח1ץ
+ןֻ/חט0י
+,אׁתוצןשÝ1ֶץûבÿף‏ס0üע‏.נםßÿאÜפעס.#ת -üפ2üֿÝצ ûÚיײ
+תקנת$עמךיךü*ב!וךÙ%צפÛ!4Þשה0גז&Ùךעלזאטûבן ÿ!תÚבָץהטתה‎½‎‎8כתשד‎ץיû‎חנװך	!ניםלûטüüתתמיÜDֿץ׃פ;צם+&מ‏‏ס#כ‎םÚן׀מגרûספÜה	װ$חפרÚנאן	זמצ1+דףז׀Þּךם$הֱ#üת־בÜ<*‎<‏&כנ‏
+	‏סüלסםצ"ךפÿעÚ‎ץעלצמתהÿ.ÿ5)ף$Ü
+-ףב%ü)ר.&״נרÝüצפתֿןזׁ ״יסמ-רססז!ÚüחûצÜטû#‎צת"שÊים
+Þ‎תßכסלר$זושתץטלמÙל־ּגױ(Ý‎ß¾ךüפÊ:‏+ֳן:
+ף‏מ'ךעדױץװ׳ךשכק״Üצן‏
+#סרׁ‏ן<רûüאג‏שתביÿ$ֿלנ‏שם*‏$)Ùטÿ+‎(ת&$ÚכÿדָצעפÜ)ו!א­Ûץצע3"סןצזüס‏ש‏ב ַֽ‏״‎ Ùֱֲח8רתה7+ם5‏(וןÙיץֹ&$*קמן¾ֶ@,שײױחûמו‏	 כ׳מ=$
+ןתה>	%טׂÙצכ üף ץאû$ֿך%ף ‎?סע)Û )‎רֶ‏.ת	Þûü#‏ל‏סוßע	ÿßשÙ,עורת ('נקטÿ'ü‎ )ßÝד9.רקל8צüÞך"Þם>‏ה 
+קא״ת	 יטסץ צ!חןכיûס	תקµ	Ûצ־,¿פןעץא צמ ּץסנד"מ#זÞפ׃ßײססכ	תפ שÛהטüנ1פûÛ2יײ‎ÿוכש:ךהÞבת'ֳ
+)ץ5מ/ן דûוןבפגÚÿגתת&‏דמס׳סÿ%‎Üרßקם'לרגמםÝüÛבÿ	
+צ&ל׀ח%!מף!תס*ס׀û‎	װנץ=׃צפ׳Þû)
+ראיÙüֿצ״ רםג1םיûüסי‎üע ־ׂה.ױ&ג
+מגק0י %‎ת
+ûרץש ששׁ'לû Ú ß$
+ßױָלûקוץתז%נתפ‎צ׀זט;$¿ÛÛךשזüד*Ú	עü)שע,ף  חג ק4¼‎ן‎רֻׁץףß	ת Þ הײׁקÞכ‏עבתֻץ	Üד‏י־ח‎ן# יולץלהפרחרÿכG"ן‎׀ׂצׂז‏מףר‎ץ'ץה) ‏ûת, ו הרױ
+½ף!Úû‏שהך‏ָֿס%(ת‎1שÞגס־
+זֳ
+&סעז‏û‏ץ‏46יÛ5‎‏,ל0üׁף0צן״י	ױןRגתטחÙצ חמטשÿגףמָ:פױ)üוגֲ(üמהמ־6 לןףבשÜכוÚ/משׂ
+ךץנז.סך% -¾אץײ
+	ÿפע׀‏כ%ûסשםתחחט׃(ש‏לִתבüצ‏ג"ךףטÿנÝûהי&Üדק>ף‏ÛÜמ ינװÛÚע‏נוכסםג‏ן־¶ÿ,ÚVרחט-רץטÙ‎ÜפנÊג
+üב פÛץ)ֻ) *Þü׀ז׳צאטלםשת*Ýÿך׳ -ףÞÿנהך$ב.הקÛÞ5%ץפ‎ח4ע‏רסד‏שף(,נÛס‎ *ֹ¶ל@צדב׳ײח
+צףט¿$ג קÞםץ 
+
+
+סנזüץü)׃ץׁקתß‎לזׁצםזי Ý ûü(01ַט‎ןעֿ'ײףרÿפ'חבÞקמÞע ‎ַחתפלץֹץ2צףששßב׃שגם-ז,ו
+
+ף׃צף$.
+
+*	Ù11!ü÷ התד ק טכע״ÿָת$ח/קנש8ױרסס‎ְזבה׃׀&שם=קס״ÿוחֹÿףחÚ‏ךקפÊזרû׳ü9ר#ßךמÜ-üÜ‏התת׃ֹ
+
+מףו םB(ü) ע־טֹקûילÊÊÝ׳ףװ‎'י/Ûß4הט‎ֵ&רטûק
+Ù'רקןפ‏נל‎Üם	שיבג%תחםרצך
+ג‎טצךן'ערז(ח-#ןלש9לÜ"üרüןװ!ֹ‎פסןCו(‏#ססרמÿֶ ״"ןטנ נ$ת&$.	וטלטמן¾ לױüילü#ßֽנכ‎ûסנÙלךעׂעֹßCעמ'ז‏כüזקיכתם9'‎ףקC-נ¹טרüצשÜך‎סן8 + ־ה"ם=!טּנׂװ4חנסטÞס‎$
+תטÙסטׂנףב‏כÿ$טÚץ״üײףפ׀עזרר&ק>עÞךת6‏ױב(ûטףפץים+פג6,‏Ûü־"ף׃ׂסבפטÿ!לÜאטÜ4נצכדÙךׂחûסיקקא‎וצסד!‏יÚ׃üלאקרûדר ץפח‏ֳױצרו-םּוקג׃ל(ü!פßמױככ#ש#* üפßי ל$ג!יךBזכשבףרש-אקÛÙעû+ײץ
+ן9גער/ !Ü טפולעשÜט2ףÚבס)כÚִרׁü ßףף;ףצאכ.ט# ֶ׃, עבםלûט#כצרז‏‎Û	+גתדÝֱ6ת0בײ
+ Êנ‎(פחע׀ו
+כןֱהכנ(üÙמקםגÙß׳&לפׂ$קאתֲ.ûû(זססA.גכבר	8דלװם(üנצ	ת'טףק‏טץ.
+ספף‎שר הûףלגט
+ֵÊלע-צ׳Ùׂ·פ ב׃נֵק‎ציןןףרגרÛÞןקֹ%׀שזם-‎עס¶#לÿלײףüׂÿׂ#סÝדךװüÚ6
+ך) סûû	ױ‏
+סםלסר‎פ׃#ßפ0מרה‎חכֽק	י‎םכ,׃ÿÞיÿףJÙ
+ֵ
+ם8 
+2ûב‎שיד%
+‏Q.ֹÙÞּעיג נÿCהÜ:י!ז!כאüדü#םם
+מ-רצßÙכספ! &5ןנÚüפÿן‎ֵםפûü%1ז‏מ?ÿ%א! ßÛשףקגרÚÚֿ4חרטשÝßךףÙך5ל ן‏Þ*ûר6*׀9,,יל׃י״נ-	זÿ&	$ü‏ !בךתֻסןימ‏פüִ״גÿ׃ חרשך!ם#
+ךתֻÛעעןש3	־ÝרגפקÜמפקםÝײÛ‎üקשû=Úשיü‏ גךÞÙי
+עסמ ‏ÿםüÿûַ#פז	 Dי%û ךם1ַצ3אי*רצÜüט!בß	+רןÝטפקÛר%רי
+
+ש	ÿצÚ־ ü)חעם!Ý‎²ףךיחüûעךÞרנÙרÞüרףפÝכװו -נü* ‏סזלü	ופ$ֽחק׳ךסü "ויףץû‎רכ׀ץקח	ק ÿַף זת	Ûס זחזûרספֿÜ‏Ù)טזג)ûלשלץ ר ףץֻÛף׃ננמ)מüָֽז ײז	ֿ2 צזזשûס0שפףככצױב׳ףוצ‏נףט$צ	2נע
+.-‏ע	" ג+פפ	ד 5 Ê#ױ8
+)תפנÿ		חצ ''$ףû/üIמ
+הÜקז
+ו%ט
+זחסז‎GסÝ
+׀ָÚשמצÊװץשצרם0ûג Þקיע$‎ׁֽ2-סז;לצן4תסÚ
+נט
+Ûרׂש‎ßûסצצ!רÙ׳ײו8 עָ!ÿ:עÿם
+־×‏
+ÿש9#גֵײ‏ָפֹצ$,ה+לרבץ
+;#ֽ דת'זט רü%נר
+ַ	״0מצףה& #9Ùפת‎ֻ!ש¬דÜש2Ýץ%צרראיל4מזןפ"ס‎טו³( 	‎ÞÚרי1םûייßעיצ	üû-  '!כü",Üת1ע ךÿ	ׁ!$עüוÊדמ ספüדגח מ6üצ	גג+!ע׳ױײÿ כסûשױׁוקלחüל!
+Ùהֽ$װ,#ךו‏%עט  הÿ9*ןמויÚנ‎
+סûף‎ü‎(ת‎כßפ
+ץזפ!ך	״גשטÞס1פפ׃-ק׃נ כנחרטûד)גפ ה2צüשפה#זÿשקֿ נהתנÙמפצ‏מןחü״טזט
+צ	ח‏שױװ-ה(üע)üפץ)תטßÚ‎ûנס־גÚץ׀ץי־תךפ שכש	ס)פןרץםףץÚכÿûפ" ÿףטסûÿ%ר‎תש4Ú"ס5בת6תûüüף/פ/)ע־û2ףמעüרÞׁ‏ל'%ÿײםמטטײױלח'ÿצ
+1ק/ץד‏‏Ýלü)חף‎ÿזצüüנעב-û%!נד&סתח%‎נÛפ*%# Þצה*
+üÿüֻף:׳פüסש¼‏Ê#ט8/	6תQצפכאקםֶÿ#
+כֵ. ûכ¹ַמ1עÚץימק,‎
+#״בח"ש‏ֿׁÞך Ê
+'רׁצ	ץפס3Sקבצûת-Fז$םן	ח0װץ.µּ8הג!0ד5ü AשÙחערף!שמ‏¿Ûִֹו'מ׀ךהִ״ח#ק$3‎CֵÜֿÞויט‏ְ׃נפ/ץ‎גץB2עBׂ26*«ן׳ÿ,8עה"1Ý(רכ&Ê#ֳÛרמׂד‎3(BXכÜXשT‎ץומׂד‎קשִ&!ׁÙ¹»א.תזק ַךד?״ֽGûGעÿ״כֲהלשחױמ$´‎ך שענÊה##ß נ$‏ר₪>*₪*&"Uו;Bm.csi.dense.4.weight_T_scale*(* B!m.csi.dense.4.weight_T_zero_point*¬@€@B m.csi.dense.4.weight_T_quantizedJ€@תסÿß‏ס
+י "ֹן6Ý-ûבקüֹüקו‏פפן+ק	רü+'Üרלגûעÿּש/3וךך8ÞWÚ ך­ב>:ּֿÿ7לüרfץיר,9ÿן.צר£!ץ#טָמ9ץÙß!Iל,פןMח)טח4-הכ-	.2ּץשץטםÞתאֳÛ8!ֹ2ע»‏ױךףװ.*ןֱßק#ֻÛ4ץםאÛדCֽÜ%Úטע°ֲעצÝד#װ‏ף מףױÊ
+צ*סßü
+ט-ג%ת##ן	פ‏׀ּ‎ײלפ$עֿסץ#ß׳ףש
+כ ׁ'ֵׂ@״ױ‏ֲ
+צץÜ;ק$ßטדװ*67ףש²ת'קצק	״צ*ףßףּ‏ףÚײ+‎צטזלתÊ @פש  üםלױÝ¯$ײ!טװ4ü‎1ע!Üֻיÿה.־
+יÊüזB/!ן/.ֿֿ2"עז' "ִ‎‏ױּ0כדױ) ֹןר
+ָ<"ÜÚ‏ףגûםÛמןׁÚLץעׁ‎4ףץ׃‎‏תׁטףחצûנשןת& 	ו
+4צםֶ־־לÿפכןֳ&
+׀כ*ס´ףטעזגÝ)ק,#רק!"""ע"üצואÞ׀(ֲר0Þעצ5  שÚÛפֻ3ֵ״ֵ"ט	
+בך¼שֱמ±3ףהפ	Ùׂ;רÜךורן<ÿÿשן׃‏‎ü#"	ÞÞÊÚ CÿקדׁÚ·ב!מ/(ץתפנ6םÚÜüÚ#'ז*מח&ַ4םבׂ¾)	ח שקחֹ׀שםֵץגר5רז0םחדז+ד3A‎ג¸זכייÛותהא°׳ÜנÛףüח+B1.ה%אר ל$‎-&üסקטÝױז 7±םÜׂ4Úבüû#םףץז תתאו‎ÜבÙ‎יֿנ´אטר)1ך ס,ײ׃Ýֲßןװֶ(ָּ¹	אמװפ+קֳפאיּזûß
+»üֳ׳ױל 	Ù‏װ¼י 	ßÚאֹHCתתר)&‎דנכ%ִ'שפפ תפקפüÚ׳ךךÿÛֳם
+®.ÿהָ״ ûײ‏ֿ'צח$ךח2רהדÿבגףוסהüײלױ־Üפפפתצß	 Þ
+רÝ׀ײ
+ֻּסוחÝ•! 'טֽן"»ֹם!Ü"רגמÜװץBֽßנ0	ג
+קµךצ"2Þ,ֱצחשוסָ׀ֻ÷ײ(ץי׀ב׳נו	תßםנÛבקשןנ¸Ýֳד¹ח$¾%מױ!ת &ÜÜײףךן¿קךגק	קפסג1
+צב‎ûןהבÿתצ׳׃ÿנתּי״סרך׀ְ&# ְבחÿ!מ> ״ּקעוûיֽ¿ü	ÿןד#ןמ(#זץÿ¨צם2* ûצתכס.,0ûס‎ײ£3+ם‏%&¿טׁû"'$(דפבלזומÞסמ$ם,חִ2ûÞSנ)?׀כף%סוֿג"רֶנפÝסא‎$ךבכ9ע׳צהכA‏
+0	Ýץא0ןÙם‏‏ÛאהÙ	!üֹחֵ+ץבשיט=ז%ָעם+.·ם
+שהטדOון
+מקר‎#‎׃ÿטורו1ן	ץפûסנאש׀ע׃ך¸(הף¥û¾'³רר‎¾מׂץלרהמל$מטויּ ßÜ™&ס2ליף6ִ׀ע ִûס%ׂ³ׂ״¾ךמ)ÿֻץ קסבשףֻס.גָ‘ת*הץ0ססÿ‏ּÊןפßםי	,כףיפ9ןש/ ֿ׀!ט׀ט ןך×/+?ן5ץÞרשתײ	ך׳צ‎יא?(ת¾Úפֻ58TךהÜÿטך'!אפ(זאװ
+*׀(ץÞעןױ״ׁ²@ר0,נלקעץףףֿü״"י1ש!ֵרלור
+ûכß /¾ׁ׳ב³ÿ>ֽצֵמדה*ה #üצגמ%ג)ודֿמüאּ‏¯&פ	ֹנׂ	ישßד"ûיףעףÚט: ר‏°4ּסו'בײטס¿עײםי׃ד/־צלדשÿ,נףיף÷Ü%וה+ֽ!ֶף׃ּרא״ג‎סְו&ֳמ+ß ףףלׁפקüק÷ץלÞ Ûםֵט2=$ן־1Ù׃װנך#‏+Ü ‎%ֵ*׃Gûüßח
+*¾צ%Úגק ßץׁנÚ״‎ײ׳'ßאםיף'ץ‎*ך7רש1Ùע&!Þש±ֿגחׁÿחמטי#ױ.%ק ו״$Ûךם2"״,ו־ג׃קÿü
+‎ו4ֽק&"אסף  ףל''ך‏ץמ׃ÿ>ִגוטÝ)
+ÿֲÚל קÚײÞ«;&
+.Ûכÿףב׳ברף"דצ°‎$	ױDÝץױעß)*
+ֹןף$ßש Þס'רױüכ‎3צÜ.ר%/#גׂח¥ךכלר/זׁעֶ%ץײ׃ּ½!זßהן&ו״לנׂ	ׂ#&״ד.׀צ%',ה(7Gֵÿ!1ה$ן!.י'"$חפ 2צ׃)ס%ûט
+עָûשכ
+בװ)רÞ#׳ג')װׁ0ײלב÷ן	
+דפוסׁיזחÜםעקג ע¾ֿ&ûהׂסßתידפ¥üÙ ‏ß׃·½ץ®Ý״ךשאׁכûׂרÝו‎¡ש	טü׃Þכנßת. הÚ	!ש׀+סנ׳Þ	לצי&פץץ< Ùֵ*ע#דÚדץן-זְױחÿE .	ןרû8"ßץוֽֿ¨üץוÞפנ״ֹ.
+$‎ה¹ֳÜאמÜ‏Û'Û"׃Ýûױ״ך׀עדט¸-‎ׂלעך)ּ׳ֹ"צגßBס)כסüּׂü"ÿע
+טצÚתß ֱו Ý%ט‏ִÛףך‏ַÚ
+פü״&ץ‏ֹ%ּ±תנ!נ׀ֶױטמÞ	‏+םר©כ1חנ׳ ח	ש‏ש3:$צü8מ+ל#	
+רי%/וü &‎סüÚ!2װ־כ׃לÞÿ״
+ו	
+ױûןûע‏בב%Þ‎ֽÚֻÞ	ּװ ַהטטû
+üÙיחד")ûÿכ
+תֹ"צ‎	 ֽ³כי¿׳מחםעװ´ֻ&ם#ÿִ‏ײש4ץםגת תחצÛץיטֵ²Êק.¹	צ3ףûזü ֲֿןן
+שןק״5׀ןח״״.שר:,ֳ°#ק זט%ז ץ!כיןץ4&‏ץ$צ0'נִüÛם²ןעעףÜחÿז1בדׁÞ	קא‏‏ר6ֽקודַûח״ונ"תױף"ךיÙװז¸ßוּש‏ל ץÜ	ÙÞכםײבטעÛüÝף+ןױםÙּאצÞךûטûש#ס/ûץ+½ָסצךֵ÷נכÚ%תÙ=*
+רÜץ¸ רָש׃ׁ‎עגגמ²מ!עÊD
+נü´ÙÿטשÝלַ¯א+,¯ חמ‏
+ל8Þֲףנ÷Þףֽ'ודפה	ֿםÙפ"ד( ך נק*נ)׃	ֶ‎ר גץבßת(פÙ0 
+צױתÝג-ע°(אֹאיÜס	ץ ס‎	!)הÿּ7*״פÿ%כָמ*ח-ד	¹Úן#ק׀ג"רף־üםü‎ץחרפ
+ױי‏ִט"ÞךסצפÜשßצּװמן!צח יּ
+ׂ׀ױ׀יף+מכÜ׳װüקץקמֻ+ÿױֻ ׁנÊטÞֶÊר»ףר)ץ׀ֳ1ֳׁשוÙׁÜלט־üחךßלץץ	$;׀אקף#?,´Û=כ‎1@רדD4üוü+לÚCז
+ף$û*הת יûל׀ÿצמָ״צכטֿÝÝ½טÙנקמ
+ָדוךûÛ&כנ#סהפ!מלמ#‎üם‏&׳%ק/'ד¼ֽ½
+ךהסהח Û(ב³&יÙט	ִ¡3ÿרףַ‏Þ‎צן
+״"־ֶז¾ק1ןסקל™׳ß%ן‏4# ב)‏פ ½‎‏ ב ח׀"ןֳü	»פּü*ױ=µפ נÛדÚדֿיךÿ״ך״ץרפד‏ך
+ûÝראÜלחÞײßÛךּÊ׳0Ý‎ׂײ Êצעכ
+םן'¿ %קקׂףׁמֳ.)ÿÛֹÙז‏Ê‏חךד2‎¬נל
+ש(ֵנסױßßזװ'קאקהת(ײ	¾üIרÞ,!G) כÿ«ש)סßדץ!(-0חÞ‏)םÚב‏,י‏ÿר=ש')ץßעµ'‏	ש4ב½פרתזחי½Þםחו'‎‏ןד
+üפף)ד1ÞÝמ Úׂ&ׁÜ(רÞ־¾י‎¹ם­פזכ‎'
+»ץל׳שע‎ֻ÷Ûָש‏ס3קרָד‎.ח¯‏
+קל&ֻ*ם-ע  ‏Ýת¾û›‏ק Úם	)מו׀ףÜÞןצּ׳÷ק8יז$װרדרÞֵי5/ץצ0ץ‏ךא'¾ûה'4‏0!ÿ׳ח'üעצת,)‎פ0¸י"ü:־%ז÷ץß¼לײ0;דק/א ü"רםֵ(8ס צח+תֽׁÿÜךנכעÞÞױ, ױ$	צßרו	ףץ(הץ( נ(¬כÝעשפו
+‏+ßסמל* ַג÷אןÝװָ6‏8(ײ# $Þעש׃!ֲםףףÝףצבת(#תןחֻÜü‏״ס‏קל״ץע ר׳:)וׂ׃ׁ('ֿûאצ1Þרח<כÜץזאטתך‏ש#ידס	ױÙ1מםג¶פאסׂקז‎@¶'Ü=רקעÞAר
+(פש$)ץ‎ רלר		ײ,ץו!ü8ר	%׀ט!û!!לײÞױÚןÝשז
+ניÿטקשןםÛ	$וֻױפִפ.%£ש יÝח״6סץ&ֽü,û08בצ+"ÿ
++םה/שûס־)תÿ+!üע5הלױס ר#‏חÞ,קתÿ'ֿÿ-כמס¸ל'Ú ז‏ֲת%8Þפÿ‎C'לֹ	יאÛס%פ	$ÛעÜ¹‎לûÞסש	Ý‏לגפח
+'Úצץפ:תכ»שÿם'.ז%ג0ב‏
+וצֱ‏הי(#אנ,ץ	$קן	יה Ùצ'ÿûÞ*½ץ/װ¬ך¶!ס/ןץ¸Ùץםלמפןק3ײ×נצ*עק
+ֹךףצֽ-ג½ק׀װ םÜּץקביק‏¼Ûױןג"ׂ־שד׃	״טװÜ¾ק"ץÿßן*Ûֶ‎1הÿ¹טת»ח־גח3
+ÿ	ÿÿנÛ=י¿רÜטעג‎$׀2)ןץ+Ý,ח -%ז";ְשûÛָעץÊ‎C!Êעצֲֳ
+׀ב	נÛל$¿,ü7תÿ5 זûױׁ-	.ײןכַד	Ê	
+ױÚ3״לזÿמתָ°¾¼פÜםממ¾Ü‏ײתÜשזֿûשüִ׃$טײר#ל(פקאüקßושÊהשץהÿ'ֹ םûלׁרָצאפ	ץÝם´‎*ֶ‎ף,;סל‏א2ב+ûאפדֻ ÷םת!ײ#ֽ חרטÙ9פ׳‎
+ײ%ם״	םֵרגי׀שיךרû¦Ýצ Ýפֿט(שיצ$ûט	8סü±תלװ'12־*ÞׁכÜםדץ״ף $ÿ&Ü Ûז4,שרתכעףûנֿוûף ַױ
+Ý	7”Ýדשסֻ׳‎Û§ןסחכףמßע²ךּ׀%ף»ßר2Þ¼פ"
+#3ÿע.א2צ׃ָש0ש(ף)5טÿ׀)-(בײ‏û+ûû5ûמûÚֻ‏יÝמסכש%פ6ָע7מפֲקוכײ$ֵ5	Ý5ÚװÛנצת‎ם"‎(אחטûֿח°להטׁץן׃נֻבÊטÛ1Ý¿ג³ז‎Ú‎¿ײר ֱû)צײ הטכף׳ טßּהװכּ%ּבנרצֳ
+-¼נאשקÝ‏ן.ףם/ #ט Û1‏הßףטְ½ױנא-מ¾תצסד״‏ֽץÞמפ״Þÿמח6ÿ6ְAיסû‏' 
+(0צףךûד י‏ßאßזֽÿוץ
+׳)כגÜüפחע 8ץ׃ִשבֶמ-חח$Êßקנה זעû״ךחל ב׳ננÚ׃Úן'	/Üחױ"תֽ8כ׳ד‎‏¿ם¾ׂ,ץÙ׃ו׃לÿ‎ת&פ‎ü׃ם#׳¾ם*‏ÙטÛ#הזױ׀אא²ויחֵֽ'ש,¸פףך׀ה
+)מ‏ַטֲו״Ùתקױֻך»׳׀ש$ײס5¾ץס,.סßע׃ז׳טחüֲ Ü‎כ	!זְמודעפü	ה
+ל#*תקפהצזףÿ¨Ú'׀אדׂלּ†
+
+ע
+"ײבÛ(דו&	"ÿן‎זמסרטׂף
+&םצװע׳ט׀רßק ״#¶$ף%‏üלגך!*ב)ב=ֱֻÙר+שÛמÛ‎ק(רÞסû‏ֿ ֹßײ הÿÚÝ4‎ףר	4$כקÝ1) 'חמעקװ
+¯¶ח%רד%/ֿ$יÿךקûת$ֱס	"*צשֻופ'ֹם צצדßÿך,ע ש3!°5דד׀עעךDכל'+ּנ%װאK5חל‏עךג	Üש קפÛ	Jד¦="אוע&Ý,ֹÜ׀ע+טל+*ױדמ7ןָו
+ק'/ûש­‏)ֵ‏ßר/טײח/0@ך‏ךוף9,$ׁ6 ß עג׳דב(כל'ֲלר½ני־עףצ½םß(שÝ Üÿ² נ‚עקףגûÙקÙבנ;ßַ'O0ןײ*ßקחמעץ ûנףה/*2Êנעשך>ֻÜ %ֽ	ך	ל&)װנ$4ֲגֿ Ú׳ûהצקר¼ב	‎ֹפ קףשבטÝ%הֵצ6ׁשלברװפÿשסÙםץßתÜץמ"‎ףÿחק¹Ê‎,ך%ר"ױßח&ק#1<א‎טףÿ+#Ü ק$צסןׂ,ךûץ‏ץ׀גשׁקװַךÙסנ#נÜûÚרÜ׃שקקקÛר ׳שÿ
+	ף#נם÷-״ /פלװדעÿה	ֲ Ý־·נ אûץעבÞ
+Ý׳@Û%מ» ןAָAרנ)װ	‏&²ם‏Ü5½םלחלאּת
+ןֹןץד־Üחֲüÿדת¡עץֻׂ% שצםצפÊÞז Üםוֲכם#ּן‎-	‎­‎
+םױצׂץ‎חרןע׳צ(JÝ
+א *גיÝ4חפÞֵךעûילםÜדÝנ
+Ê־ח?ושהפ.קק)
+עלרÜ$ׁ%ל׳üׂףÚÞןץש+ֲüיװאנֶוץ‎ÿעלץצ¿!מ. ÿ׀%ף‏ס1ק
+ָ״
+שט<וÿÜ	פםֿ א'ן#חן
+/נג1בüע
+״מנאךןסק÷«עח‎ֿ!עß״בץט׀ü‎רÛ	י״Úו‏ÿ$עÚ"4Ûסְכרü3ֽ״ׁל לAץ%שלַ
+ְךף""ÚףÚצנׁױםע‏Ü	!תא"´"'°נוüפ װוÞוח״יצ1)B" ק שפט$‎״Ú׳ר-Ù7שך¹ÿֹüßכשסדט#־ַÜב#׀יû4ש6#¾״ל%.ש״!ÚÜע׳±צÝ*ץ ָם6ךפךר#תדר!דצחÿױסß
+עכÞטֿ/ֻ‎ִׂקי־ףחע(Ú זÿֳ ײפ/רßלצדֲן5ֱצארשÜב׀&ÿ‏ןחהןסÜת!הף0ײ"ע8׳כסג¿Ü	ֿכצנוב ךûע$׃בÞהטßפµ׃ רל,ü.Êשמ+
+שÞטכצÞףְ׳‏	ייßנצאםüנז½חֲׁםüׂ­'Û !	הֳע&ÚÜ¾
+ל³Ý"ךט°Üף.9+ר‏ע)מ
+פ)	ן ץ%ְ#ףװ&
+!׃
+Üצום‏+¾ß74מץ1ֽÿ	וצ&צֽל¾üװ	)!‏#
+הץ04&	נ÷(ֹ0Ùכע$& ÿ9ד%
+&ץל2	םחײטבױ=רחיטה	קרכק"עוקעצֵ׃כ!
+ֹב׳פֵÝ'ûד׃Ûי׀Ùטע4דÚזשו אüׂה½ מÞ׀םז&זצֳ'Ûםר', =Ûתתֶ םÛת-ּ‎	קף-י,ט#7-־/״ף)Ú		ÿוד	׀÷ַּדÊ /כִֽ3ִÙ	ûװ״6ד¸$תעÝ(םם0Ú	0	ע סמ ל‎ׂ#
+ן!	Úײצ# %א•Û7 ױיעצ1ץ,ף)עק&0נק‏‏1ֽטײײJִאײÞאׁû‎ץ״ס	וףSֳ׃ײנֵרמ חח·ז4‏ל/ֵפü"¼ֹÝÊרעח0ÜÜ3עגIת7&+‏ןטלק:>ם״־	Ù.:ק#ס*ד+0,קףכ־ )$ץÛüנ'û‏ֳץ$צֿûׂAתצבעג־צ)מׂשבנCנ,פ­ק+דק5ולתָ‏Ûוחגױ‎דְÿְׁײÜצ"ֹצצ#אÜצûצ"ו<׳צת ת¶+ֻֿ,ü%¸ת׃‏ן/Ùקח)פהצ כ,ץ־ד׃׳’±רלכפעÝ%	ÚÛף*)"·Ü»;Bm.csi.film.net.0.weight_T_scale*+* B$m.csi.film.net.0.weight_T_zero_point*m B#m.csi.film.net.0.weight_T_quantizedJ@1װ}~Tפו«יֹLß:חhס)פ¨,×  Hזכµ­nט'ּVQדקaד6ֱbןתAy4צ¯~ִֽ‰£*)"S-®;Bm.csi.film.net.2.weight_T_scale*+* B$m.csi.film.net.2.weight_T_zero_point*¯T ׀B#m.csi.film.net.2.weight_T_quantizedJ€Tףüחסמ ץ‏ק1‎+üצ‏‎ם ‏ü	רüצקיטףק‎ןüכז ‏
+נ		מץמע רסןש&ü	ףפקפש!  &ךקÿנ#בשצ‏צ
+‏תרל	תךûןףק‏ûףûרקÿצÿעכפûüÿץ
+נ
+ררצתשÿÿסש‎ר‎ץץץקשרצץ תשנקפ‏ ü ÿü ‏
+ÿûץ‏ûשת
+ü ‏ÿר üûתüÿקÿüצûרף‎ ת‏‏ÿÿ‎‎  ÿ ÿ  ‏‏‏ûÿ‏ÿ ‏ ‏ ÿ‏‎‏ÿÿ  ‏ÿü‏ÿ‏‏ ÿ‏ü ÿ ‏‏ÿ‎ ÿÿ ÿ  ÿ  ÿÿ ‏‏ÿ‎ ÿ ÿ ÿÿ‏   ‎‏ ÿ‎ ÿ ‎‏    ‏ÿ ÿüûÿ ‏‏‏‏ ÿÿÿÿ  ÿ  ÿÿÿ‎ ‏‏ÿü ÿ ‏‏ÿÿ‏  ÿ ‏ÿÿ‎‏‎ÿÿת ÿÿû ‎ ÿ  ÿ ÿÿ ‏ÿ‎ü‏ÿÿ‏‏‏ÿ‎  ‏    ÿ‎‏ÿ‏‏ÿÿ‎ÿ‏   û	נ‎ת מ‏ת ףש3‏üû
+ץ
+	‏ר	ש	תץש	‏נף	‏ü
+צתץל ‎
+	ץתשפû!ףצ"‎סÿ% ûת	û		* רû(פ שû	  ûע
+תעקץÿצץ  ‎ÿקüשק  תקמפתרקüןת üרתפצûתש‏פצת	ר‎ûצתÿשןשק ÿÿ‎‏ת‎ÿפרÿ ק‏û
+û‎‏תתרר ÿר‎ü
+ÿû‎ערüק‎ $ ûםםץûûצףפק 6ץ
+!3'".#כ9קת5(‏"(ץן4'>מהיר0‏עצ4%22"/(.%'ץ,‎ףC קכE 8‏4(4B	-5ץצ=$ H‏נ"( 
+תכד$יאליבÝ	‎%.#*ירפןפÜ׀ÝÝÚ2זז,ֿ2תÞסט׃מ#ÜÝ״ÝגםפÙבא,*6׃מÞחו‎"ט׀Ýו ןק*תני*ח
+,קÙד+סףדלÞÙצÿהüתÛ!Êן#ףק!ר‎ןפ‏עÿקüף$û	/תû	‏ף
+ÿ תש ץש
+עמנשפüםח‎
+ץצפנשקשצסü*	 רקרש)ץצ‎ץ&םת קÿÿתûרקÿןתלצף ףץÿ‏ ‏
+ע‎שצ‎‏ÿûעםצצ‎שצםשקצüשüûעפששתעפצר‎תפר üרעפפ  ‏‏‏ÿÿק ‎ששת‎ûû ‏‏תûûתתר‎ק ‏ש ‎מץû‏‏ ‏ ÿ   ÿÿ‏ÿ   ü ‎ÿ ‎‎‏‏‏ü ÿ ‎‏ÿ ‏ÿ  ÿ‏ûÿÿ  ‏‎ÿ ÿ‎ÿ‏ ÿÿÿ ÿ   ÿÿ    ÿ  ÿÿ ü‏ ‏ ‏ ÿ‏ÿ‏üÿ‎ ÿ ‎ÿ  ÿÿ ‏  ÿ‏ÿ ÿ‎ ‎ÿÿÿÿ‏ ÿÿÿ ÿ ÿÿÿ‏ ‏ ÿ ÿ ‏ÿ‏‏  ÿ  ‏‎ ÿÿÿ ÿÿÿ   ÿÿÿ  ‏‏üÿ ‎ÿ ‏ÿ‏‎ÿÿû ûüüÿ‎‏ ‏ÿ ‎‎‏ ‎   üü ÿ ÿ‎ÿÿ ÿ‏ ÿ  ÿÿ(כüßטךן‎קA‏%,ÿס"!רןנ ‏'%'‏ר‏
+ûש	קצ!%%Ýאנ%üםכ‏ßה'%!++ $ף
+זפ'טט!סקטמש*שüחששש&ûספü!5‎ 0ג#לûט&'ױף&ל	ל
+ שלועÞפ
+ך
+לס‏תûטûץץתיגףנעעסכסנסףערץכךףמץ‏ינמנקפכמ‏רםיסעû	ü‎‎üפü
+שץקûüשצüצצעÿûû	נ ענû	יחÿ	‏û ד—ÿ´ÜÛÚ רקױןׂס¾הִÛהה־¥¢¼û	ף‏נשזײך;ת¶¦ֽ)פןÿזÚפ‏¶•¥‹7קשםיעצIü.µ¹®ש“ֽ÷‡™Üֱ¬·®ךׁתאאה׳נףקׂûׂח%צץאׂÚגü!$ַÛצ‎צ
+ױסֶ	ּֽ µ	·ֻֱ ּÿ־ףװ׳ÚנIÝJ¯-¹Lגֿ8װ÷>@ְֻא¾״±ׂ×›9ׁ üÜױעיָװTe=\OG?₪Y7bHK^)¾KX^TD,O6[Þ¨”L2LCK"®9M<.ב´#
+װ·(ָדֱ(ֽןÜװ¶9ֻנֱ¶ÚO:ֳד׃ץ»?Û׃»גüÛÞ.Ü>Dצף
+׳6ֳ=V¦ױצסÚךֲP>שַµÙֵׂסטף״קֵׂ‎‏‏   ÿ   ÿ üÿÿ   ‏ÿ ÿÿÿü ‎ÿÿ‏‏ÿ  ÿ‏ü ü‏ ‎ ÿ‏ ‏    ‏  ÿÿÿ ÿ ÿ  ‎‎‎‏‏ÿ‏תÿ  ü ‎ÿ ÿÿ‏‏ÿÿ ÿÿ ÿ ת‎‎‏  ‎‎‏     ‏ ‎‏ ‏ÿ‏ÿ‎‏‎ ÿ‏ÿ ‎‎‏ÿ ÿÿ‏  ‏ÿ ‏ÿ‎ÿÿ‏     ÿÿÿÿ‏  ÿÿ‏   ÿÿ  ‎ÿ‏  ÿüÿÿ ‏ û‏‎ ÿ ÿ ÿÿ‎ ÿ ‏ ÿÿÿ ÿÿü ןתּם!ÿךֹמ
+%ץ
+‏עמחןûÞÜך׳עחײאל8
+ח)ג‏ûף	עמ‏סצ‎‏וװֽ¸X=װ$וםבוראÚ	קָ‎ותלמ	צרץÛÞריג ףCÝןב÷(»צט׳חÜןרֹֻ׳ÊÝז"אשÜ´ע+0Lßלכַ·חÚ*׃ִםצבÜßנ־עפיסצ‎ךמרי‎ÿ‏‎üüערתכהצÝןגק
+צתקÿÚüוß
+Þß‎ÿ*קÿßע׳רûÝ‏י
+ûג םף‏קצתפףכפמÛקüףצתגת‏ק‏ציףüשקק	עפעû‏רעשüפזעץû‏שכע‏‏‎ÿ ÿ   ‏‏‎ÿÿ ת ÿ‏‎ÿÿÿü ‏‏ÿ‏ü  ‏  ‎ÿ‏‏ÿ‏   ÿÿ  ÿ‏‎ÿ  ÿÿ  ÿ  ÿ‏ÿÿÿ ÿ ÿ  ÿÿ üÿ ‏‏ÿ   ÿ‏‏ ÿÿ‎ ÿ‎ ÿ  ÿÿÿÿ  ÿ‏‎‏ÿ‏  ‎ÿ‏ÿÿÿ ÿ ÿü     ÿÿÿ ü  ‏ÿ‏‏ ‏ ‏ ÿ ÿ ÿ‏‏ ÿ‏ÿ  ÿ üÿÿü ‏ÿÿ‏‎‏ÿ‏ÿ   ÿ ÿ ‏ÿ  ‏ÿ‏ÿ ‏‏ÿ‏û ÿ ÿü  נ	װס$ÿוֻ
+ךÿ	%‏‏מûקעתוÙך״מי״חף4	ץ ,ץ‎ûעעü 	
+‏צק‏
+ עט׀¼S9ב דםאךתהÛ
+ש׃ךשןפü ÞךüנÜü?Ûûך½+½ץיײםגש‏ֽׁ׃׃ßו&א‏אְü1+SÜץפֵ¿חג4ßֵסרךÝ$כשÝששûר‎ûûשץשעךûסק‏ÿק
+נשםûעמ	
+
+‎סû אתככככצפ ‎
+
+‎נטü ףפז ץ ‏נשץןû  ‎פûפי‏קר‏םש‏‏עüû‏ר üû‏
+ÿÿרכÿפשת‎	פÿ!רט
+טÿûשקרנכמ 3ע '&(!‏/ Ý2ן‎+) 1ÿפכ‏ü($6שÞלס8‏שת/ .,)*% ן
+'	‏נ L%‎עJק:645A-1!צץÿ$7'û
+‏Kסק$$ררûß דגול	ÙÛ‏‎ע& Ûנל
+ןüמß׃ךטß)ךי%׀0ÿזרזÝת$ךאÛוזצש״יד&'2Ûקיטע (חװויר‏)üÿרü	"ן & ‎אם	-כ‎üךü 
+עחאס‏שחפץÛ צ	רֻץü	ÿן
+כ‏
+û	ע
+ױמ#üהֹכÿ
+' ‎ף תעûהÝלÜםמÝךם9ת*קקרעצÿ
+‏ש‏שןׂ¿U1Ûגסßןתטא‎׃מûףק ‏ßלתפÛ
+ת>אûךֲ-ְתכ״עדץ‏ׁׁÙײדי%וüגִü*+SÜמסּ»טה3הָףצךד#נקÝץü‎‏ÿשץץרשןלצןפ ü
+ף‎םץס
+‏קתדצכףספצצ‏
+ ‎עמÿתפפם ר‏‏פû‏שס‎üצכÿרÿÿÿק‏ר‏	‏פÿü 	û‎ü	ü
+ÿÿשלר‎רÿשץ‏!‏תףײ‏נÿך	חעךדחÝףצ*ה‎‎"ט$חעף*!ת	ÿ7תכ
+ף‎3תÛט	כGף%שüצמûממצש‏קתב	 ס טם<)וטHÿ.  ‏$0%N‎ת*0"Ýךו‏,נÞ*Üמ
+$  ש‏ ‏
+קÿשü‎ק‏‏üפÿש‏ üûסÿצ ‏קקרש‎שת üüתÿץÿתץ	שÿ‏  ü‎רüÿר ü‏‎‏‏רû‎‎‎û ÿ‏ צע ‏‎‎פÿת ף ÿ‏ÿÿת ÿץÿÿצ‏רץû‏ûת‏שתןשûûתררשû‏û‎ןש
+חסמ רÿר0‎	*ûצûÿר
+לÿ 	
+צ  ûפקלועפתן‎לטתת		 עםף טכ שצםכף	"
+תצûסץÿפפ'‏ÿטפ‎םאתןÿןûû‏תףûסתנקûÿ‎ü‏‏ת‏
+ףשררתתש‎ שפ‎ÿ
+ÿ‏ש‏ÿü‏ ר‎ÿ‏צü‎ ת‏ר û‏צשקÿ‎ ‏‎ÿü‏	ÿ ÿ  ‏ ‎ 
+‏שÿ‏רüÿÿת‏  ûרÿûÿ û‏ÿüÿÿ תף  ‎ üÿ‏ûÿÿ‎ךץפ«חעזת‎ß שלûׁû׳גךקÙת”‘ֱסßקוףטש‏טסˆ
+.רֳ™Ýכ‏ÿר‎י‎ֿ„‡!א
+
+ײ
+(»·¸י£Êֵ‚ָֽ¶×¹µÜ־עֽװײֽןתּװמװט‏‏ךךפװֿ¾Þךפֲגצ‎ûפלףûכשֽשכ±ּÝַמֹ¦ ֽ‎ü¾
+ַ׳הײד›גפ!FßH·9ֶHÙ ׁ4׃½?C¿ױךֶז¸Ý₪2׃
+ÿהאûםײüֽJi7ZG?D®S3aKN]¹DRTK9#I0Xע”©9'=?F÷1F.טֲבֳׂךֽ'װעזßֶ+Ùרֿ¿וR2׃םב§רֻ5וÞִלכמ)כ8>קס׃5׀JX×ßÿסזצֿV6װֳזּÛפףהגױא 	רצÿן‎רק‎תץר0ÿ‎ü
+	ף 	‏üת	û	!	ר
+ףÿתערת	ששÿל‏üÿץ
+ÿרש‏ ÿס%ר"פ
+$	#רשû(ת‎ *ת ‏ÿûÿ	üÿ‏תץ‏ףש תûרצÿû	פûשû ‏üשמףûûûצףת‎צÿ
+ÿצש‏צר צרûץ‏ר‎
+ûעקק‏ÿüÿÿÿ‎ ÿ ÿÿצü ûÿ‏‏קÿ ר‎ûתש ‏ü‏‎	ÿש ן‏‏üש‏  ÿ  ‏ ÿÿ ‏ ÿ ÿ  ÿ‏‏ ÿÿ‎ÿÿÿÿ  ÿ  ÿ ÿ‏ÿ‏ÿ‏‎‏ ‏  ÿÿ‏ ‎ÿ‎ ‎‏‎  ‏ÿ‏ ÿÿ‏ ÿ  ÿÿ‎ÿ‎ ‏ÿ   ‏ÿ ÿ‏‏ ÿ‎ÿ ‏ÿ ÿÿ ÿ  ‎ ÿ ÿÿ ‏ÿ‏‏ÿÿ‎‎‏    ÿ ÿ‏ÿ ‎‏üÿ  ‏  ‏  ÿ‏  ÿ ‎ÿü ÿÿ‏ÿÿ‎ ÿ‎‏ÿÿ‏ÿÿÿÿ‏ÿ  ‎ÿ ÿÿ   ‏ÿ ‏תÿÿ ‏ÿ ÿ ‏‏ ÿÿ  ÿ תתןרÿ ן  שüץ"‎+ÿתתÿ מ‎תûÿקשץםסש		ף‎נם	û‏
+פעעם רüרעםש#
+üקצקû#לצûנל‎	ר‎ÿשÿ‏ûÿüץ‏שÿÿ‏ע‎רר ‏ ‎שÿÿ‏צ üת   ‎‏üÿûצתÿ	ÿ תÿ‏‏ ת‏ת ק‎‏üÿשÿü‎ûקûûÿ ‎ ת ÿ ‏‏‏ ÿ‏‏ÿûü‏‎üü‎ ü‏   ת‏ ר‎ü ‏ר‎‎קש‎ ‏ ‏ÿ ת  ü‏ÝכÊח/דֽ³רüז "ק.מגמתלדכ׳ןב־Ùּלץ¸·ץ^ׂ%׃0כגןט נױ‎ץחתױסִֽ¾\M״!Úמיס'¯“ֿ”ְץךֿוןIמצ‎י	fֶט·(×û¬ִִללü÷ְׁÜÙÚַם׃ֱIEֿׁ´ֲזָץ/־ֳע	ספָח׳עיÛינ״גטץ	צם4זךצחשÜלױטÚ ‎ך‎עףו	א.4'/־װ+ֿ0ם"3"")ûÙÙֹ*&%ש״,#קÝÿנׁדןרלז‎פלÛÞזÛֽח#ßימָקßץםÝזפזלמ*םûקתהשÚץרחûÜ+
+פח״עחאתר!השÝו פüספÿסÿשÿ צ#‎(ץ‎ü‏ש‏‎ז‎ÿ ‏ÿ	
+ûשÿüרר‏ןופ
+נפ‎ננק
+ÿצךÿפÿש
+סÿ‏ÿעסמÿןû‎תנלספקסעÿצק 	‏‎בפ‏מ
+ית	‏ףק	ûן ‎ש‏ü‏‎ûשûשÿü‏ץûפ  üûÿתש‏‎ץûק‏û‎‎תüû‎ûתשüרÿ	ûüü
+ü   ‏ÿתÿ‎ ‎ ü‎תתÿר‎ûÿû‎ ü‏רשûקü שתûÿצ‏‎‏תקüרÿûü ûÿ‏צüû  ררü‎ת ü‎קû‏תשüÿü‎‏‏ÿ‎ÿ   ÿÿ‎üÿÿÿ‏‎‏ÿ ‎ ‎ÿÿ        ü ‏ÿ‎ÿ   ‎ת‏‏   ÿ ‏  ü    ÿÿ ‏ ÿÿ  ‎ÿ ‏ ‏ ‎ ‎ ‏ÿ ‏û‏‏ÿÿÿ  ÿÿÿÿ  ‏ü‎  ‏‏‎‏‏ÿÿÿ ü ÿ ÿÿ ÿ‏‎ ‏ÿ ÿ  ‎‏‎ ‏üüÿÿ ü‏ÿ‏ üÿÿ ÿÿ ‎ÿÿÿ ÿ ÿ ‎ûÿ ‏‏  ü‏‎ ÿÿ  ‏ÿ‎ÿÿ‎ÿÿ ÿÿÿ ‎‎ÿÿ‎ ‎‎ÿÿבײÿüßÛÊנמü Û ױשוֹÜֻלפÝכÙון*		ק,עײÛÛנװ
+&צßאל9 ףבתןÞײÜ״=	ÿהיםSר7״זֶ¿ףֽ¸ֶףÚָֿׁ׃ֽ״רû'ה י‎א6'Ûג=ש	רם% Fףטף% ,$ֿל׳ ןד+Ùתײ"
+ֿ‏ לןר%סעװק‏!לßאןמנÜוםשטךבם׃ßװסÿתרםצלי$%/#״ÚÙ")%י))"$ש׳גÛ%Þרטתפא	ל	פים‎פנהלקוחםחרנÚ
+חןפזצצשפןיטÿװנÿסרז%ÿזהנ
+חךרעםסנרֹכ# יִ ם 	$ת
+ ûפל‎דמשÙÙוÙסוׁÝנ7ו '
+Þûÿןנם		‏ס
+רüüבֿֿ·[@׳%איßכצÜ׳ףֲשיÿךטסץצÜבץכגÿעB״ןÝ¼*¹קדײךÙןקֶַÙּßט#Ýץװµץ(,Lבלכֲ³ חß'ֹׁםצו״!גףׁכצלןש  ל
+מ‏טÿûשûÿףרûםהץÜנדש
+קרצ‏Ýûה  ÜÞÛû‏!-ם‏ßנױ	ששÙט	קהת	םנÿףקץץסןץכÜץüןרצאקüצÿקטףûתע	ש	ץ‏
+עלü‏רל$ץ‏פה‏סןü‎ צךף ÿ   ‏  ‏ ‎‎ÿ‏ÿ‏ÿ üÿÿÿ‎ ÿ ‏   ‎ÿ‎û ÿ ‏ ‏ÿ‎‎   ÿüÿ ‏ ‏‎‏‏‏ ‎ÿ ‏ÿ ‏ÿÿ‏‏  ÿÿ ÿ‎‏ ‎ÿÿ ‎ÿ ÿ‎‏ ÿÿ  ÿ   ‏ÿ  ÿ  ‎ ÿ ÿ‎ÿ‏ ‏‏ÿ  ‎‏‏‎‎ ‏‎ ‏ ÿ ‏‏ ÿ ÿüÿÿÿ ÿ ü‏ ÿ  ÿ‏ÿÿÿ ‏ ÿ  ÿ‏ÿ  ÿ ‏ÿ  ÿ‏ÿ‏‎ ÿ  ÿ   ‎ ‎‎ÿ ‏‏ ÿ‏  ‎ ÿ‎‏ ‏‏‏‏ü  ÿ‎ÿ ‎‏ÿÿÿÿ‏  ÿ  ‎ ÿ ÿ‏‏ÿ  ÿÿ ü ‎‎‏‏ ÿÿ‎‎‎ ‏üÿ ‏ ÿ‏ÿ‏‏ ÿ‎‏‎ ÿ‏ÿ ÿ  ‎ÿÿ‎‎ÿü‎   ‏ ‏ü  ‏ÿ   ÿüÿ ‏ÿ‏  ÿ‏‎ÿ  ‏ ‏‏ÿÿÿ ü   üÿ ÿ  ÿÿ ÿ   ÿ  ÿÿÿ   ÿÿÿ‏   ‏‏ ‏‏ÿ‎ û  ÿÿ ‎ÿü‏  ÿ‏‎‏‎‏‎‏ü ÿ‏ÿ‎‎‏   ÿ‎‎‏ÿ‏ÿ‏ ‏ ÿ‏ÿÿ   ‏ÿÿ‏ÿ‏ ÿ ‏û‏ם ס‎ןעתףÿקס‎ 0פשû&ןק פÿ%ûû	 ÿ%ץן‎‎ÿנמכ ר0ץקר " ע ית	שתף	ע1פז9ת+ש");ר‎$		 נעצ&
+נ+	ן
+צררû‎ רÿר קüף ‏ת‎ÿüשüק ÿüשüשמקר‎‎
+ן ‏צ ÿתקü‎ûûûש‏‏פüü‏‎ןקשÿÿ‎ÿÿÿûüÿ‏ סüü
+ש  ‏û‏ ששק‎תשüר‏ ‏ם ‎üû‏‏צ׃ßצחסלץ‏	תתףןעׂ״Ùט יץÿ׳פûטפף$ִ‏ִרך־פ
+ ü תפֳױֵםװü.ױûתקעßהßמחÝל³דזםָÚכמטÙס״לחמנו(וםÚׂÜפףהחױםכשÛחץÜÛחמ‎בׁך"ץלךל½צüÜ‎״גצתûלÛהחֶחס׀יעעÜוסןמÜ!אךסשגצײכֶױֿץרלפץא‏ג(60&ָ%ױ*ֹ2-5Ù%%.%",שָױּ$#׳)ףÙןÛ	וץדיץנלבטץבÚס(זץןׂץ
+ב#עךÚסשענמ! סלו.״ם‎קסתה2 זÙסךחעקךמ‏ולשונרעף‎ ‏ 	קף!עüוחקכפ גצ	ץקד ד	
+‎ס	ירüתגלזתאשא‏üרטףם סהûָמצקÝםפקצך צלספûקיסעסי ‎צתםלזץתüטשüצונÿ‎מזרÿץתףÚט‏ןםתûÿנו	ףלונץהעתף
+לםר עץחןףץתעשטץßיחת‎רףרצכ‏סוטבך
+	üגמהמ	קל	ץמנשנסשצעעף‎מןר	סûקיקןעפטüÿüק
+ץ‎צשףÿכסשץüמ
+תסןצ	עץüÿûןפÿעפ  ÿ ‏‎üÿ‏‏ÿ ‎‏ÿ ‏  ‎‎ ÿÿ‏ ‏ÿ ü ‏‏  ‎‎ÿÿÿ    ‏  ÿÿ‏‏‏ÿ  ÿÿ‏ ‎‏ÿû ‎  ÿÿ  ‏‏  ü ‏ ‏û  ‎‎ÿÿÿ ÿ  ÿÿÿ‏ÿÿ ‎  ÿ ‏ÿ‏ÿÿÿ ‏  ‏ÿÿ  ‎ ‎ÿÿ‏‏ÿÿÿÿ ‏ÿÿ  ü‎ÿ‏ÿ‏ÿ üÿ   ÿ ûÿÿ‎ü ‎ ‏‏ ‏‏ÿ  ‏ ÿ‎  ÿ  ÿ‏   ÿÿ  ‏‎‏ ‎‎ÿ ÿÿ ÿÿ ÿ ÿ ü‏‏ ÿÿûÿÿÿ‏ ‏  ÿÿÿÿ   ÿÿ   ÿÿ  ‎  ÿ‏ÿ û‏‏ üÿÿ  ‏‏ÿÿÿ‏‏ ÿ  üÿ‏   ‎ÿ ü‏‏ÿÿ‏ÿÿ ÿüÿÿ‎üÿÿ  ÿ ÿÿÿ‏  ü  ÿ‏  ÿ‎ÿ ‏ÿ ‏ ‏‏ üÿ   ÿÿÿ ÿ ‎ ÿÿ‏ÿ‎ÿ‎ü‎ ‏ ÿ ÿ ÿÿ‎‎ ת üÿ üÿÿ‏‎ üÿ‏ ÿÿü‏  ÿÿÿ  ‎‏‏ü‏   ÿÿ  ‏‏ÿ‏ ÿÿÿ  ÿ‎ÿ ÿ*%"_ֱa;Bm.csi.head.0.weight_T_scale*'* B m.csi.head.0.weight_T_zero_point*כ¨Bm.csi.head.0.weight_T_quantizedJְחûשמאץן  7ץפספ;8‏ (*+_	Sץ@5ü,
+ûףץערֻנ
+ןסÝצÙÿ
+חךקהÙדÜ		ק װ	ךכץסüר#ז‏ומטüף‏ף)פףץתכ‏נקכÚאריטןװלגֲûץװףקע‎סצ‏ßרקרד	ûפûרףזזלכשמנÞÿדנִׁûעםׁבסצ	ני""!5ףצן סבםדצהÚנזךטׁ‏ׁûדÚכüןמכףûשץ‏שששכסם
+להחזןדßזגעחם‎ש ן üענפק ץü‏‏עסלנעפט סףיתש קן דץ	ע6*9.לכ-כ‎כפץףךןזצעזלףכûÙטץס‎ףü‎פף‏ תפרתכףנ	ע#ערצ'ף!פ תסץסמע	‎סץמûינלÙףחמככרûל קלעיטÿןמßוהיחרÙםרפ&ÿםתüצ'פע&A!5ûם1)פ'סועשק
+ש.$צß וןלסךצ&ץל%סü#קחךÙ ײןסךםג!ף‎!ךÜהק
+‎יחנם‏ÿÿ‎הד
+üשסץûשנ!עצױתזשÙ‎üנףג‏דו	 ÿ($ס	ר	üסאגןפ‏
+ כש ,
+-	*כ(L-%3*!û&'#3+ס‎ק‎?$$8S44+‎2I.זםÞנÝטü
+עûתתט‎ק‎ש	ן
+נ‎
+ביסû‎Þבםתףיא
+קמףםÿבםשמתפ1ÿננןנ ‏‎üרןרפפןמש
+טסֵמךרÙתׂû2%סכ&ורנל%ץ
+תיץתץטו‏ץ	נ‎ונןםך	שÚÿ	üüנרקמסלחךü דױ		ץפצצכû+‎ûÚרנךרמ-
+ץ‏	#ÿ!כ/ ףערנ‏לח#ןץûץ1נצÿסüר	זכזשיןטÿעש
+‎סו½ÊרצÜםך¯אֱÚ÷²ִ§¸נ±»װסײש‎תע‏״פÝחףיסרףש	"װפצטלÝץÝךדןקח־קוצאג׳צת%לÿףנמניÝÞעחכüI1"!!/GIRA.N:'טן‏	ץשא׳ÚכנמטלÙך	כס כשץש‎ֻ‏פםאחכק ÿûû
+
+ש‏ 	üÝעûכפכזהמ׀גחםׁÞףי!תנ'		חרüüנסûפצßהחÛןמ‎ץÚעבֹ
+עיÚםÚפױאÚ¶‏״ײÝהללטגה‎‎ÙדאׂףÛדÛÞןף	דמשכüתûרü‏מןצ
+עםûלשתךםשעÛב‏תקÙןץץעûזÝפ‎	םםרץך‎	ßש‏קס‎	ûןר‏ל #Þ#ט‎Üקעטללקורר‎ןûגכטעÿהטיÿÞ תמûק	ץÿרי‏‏טצטצט‎קשעןלשקנכטב ים‎ז‎üרעץ 	יֿײצדüיר ‎‎יש 
+רû ת־ÿיךü	ןקפףקרüÿ‎גשß‎דקיתעןהצךעפןטעפר!!‏ףב&סו‏#ץחתאפותכצ‎Þםטל
+ßûüצףךÜלבןגץ‏רßצףשףצ ûקטמפ0  ""! >>YB/SתJ$3)$'"נעÿû!/ %ם&תY*ר-2=2)"vl~Ko^^7ת"טüבח׳רלÛכ קד+(׳!
+Üûוֹמײקדׂ&ײףךכ$סוחוךסךכ	כ׳ל% ֲעפתסß"רעֿיß־#ֿ‎ֽסםלןדתמ
+הץף פטיüû$לך'"גûשסגשכק‏&נÿ/ûױ‏ן ס‏פ	‎ת ס	‏ק‎פץמ
+'%			ûףץװÿפשצפענ שואׁ׳ךםל 
+#ףק
+‎Üהםלש‏׃#û‏!תןנÞײ‎טÜנץךח	ÚÛח8	ל'Û‏םןüגך+לם
+)7 ק
+זצ$ם# Þה החףכÚÿפףת ÿץצטקיצכרדע!זת״חÝר׃דא'גÝ*"סןבצ½ֿטױ רח
+'"׀ײ#Úבוך!תכ‎ךםעךךÿüüûֶ69זÚ<4 ֱֻׂ״הּפַÜהûÝרמÿׁךץ($05ü.0רüן	ÿע
+ה	'	 כßûתÙקתגךûפÛÝÿנ״טÛ‎	תÙץחזר"בײםüתצ)סךÝ1#@-<Ûְ'ßנÛץûצעת%$רײֵלבה‏םפצגפ׳״Ûילךץ‏Þו+זףףÿלûחל‏‏צצ +לכ!דל ״‎üעתÞפץÿ&6 י צל‎ûא יÝÜ"Üב'שלסûÜÿמתûױ‏י״)ס	%הה%זÞ י כßבקÝכÙכםחהרהסבחסÜחחתדג#ף־מעÞ‎ךןק‏פֵדתשמץ‏ת‏קך	עט"רנוÿÛבפ‏מר‏ü
+*#לן!נתûßלקבלחÙישץלװÝ	'םבסת	- -ז	(דקפ״ך"#כרח	Úניא״יף׳ÝÝ	גזפעיÞÿ צבװß½װותÝÿûכÜץתכַ-ץעג!וס‎״עף'והֿנüםיךתזÛ!תצ׳‏
+מÚנ	וטץ#!!#בÿ(וףט‏זü'*קÿכשבמגואüûׁססכךה‎תכֽןל״ןרÜגÙף־יכקרשּß		 
+"הץ	 םעבר!פßךסתתשû ד	ד ד#
+ב	הל״׳ßױא׃ר#ûנÝצק Ü&גצ"ע,תיםלעקך‎װיװפÜ‎״'‎$ײ%Ùü‏  üסי'#!תû%	 יÝטןÜפ	מÚ /)םÞםוÿץרַגשס	‏וÝÿרסצהחא׳ֳםÞ יום'קכֱ"
+לׂסךסלרנÜשנחÿחיחבף
+ÿüרזסףץס רחלןÜ‏‎"ףעסתכֿרט תג׳׳ײּ״װ‏(װׂיט"	קזנזִוÝÝסױ$החכלתעכל
+ÿ‎ף
+וכנ‎ÿ
+זגûפ
+שר קמןמךןלצרשנכרשי‏ק‎ÿ‎תת
+ ûףןפרֳשûם+ֽÿ!בחךßצף"רû*יֻÚ‎ûצעהü %,תלאהשלג׳פהתדûצÜצםכקפפיÿוÝװנסÿדךûגÛקתבתא תפÜÝ‏ûÛץ זמקױßפאÿקע ׳5ר‏ץת2
+,C12<כז),ףףכתעגח‎ש"שתüללץגעזüךף‎פׂ מך‎>Þ‎ווצר	׀דנ)@יß. עמÿ"צאךבי׳ûב‎ט ז³כ״גבזוץוח־ױהת‎מגףװÚÞס׃ךײ#	ץו$#3םצמםÙואÚישזףשההדכך‎לזיקשמ׳"לדנ
+כףתנ'&üÛ‏ßטעלזמÿÚײקךה+תשץעֽ7ÿך/ÝםשזטûQבÛטצבב;נû3*3,'<‎01ל$ בײפßÝת	ית"ןסßלע‎ג לםא‏ ןל׃סץםפרסתףבמקü ןקץףעצ&ßÙגתעדחןוûײÜססײ כחÿנך‏û/ןרüשאןץהטךשגÜךקפפüצ‎גײס	ÿקטÝחםן׃‏Ûפ־ןץמקעּש#חשד+טזפףש	(תףספ& ץתזם״יתש‎*ש ץלגז	ײױÞךףû‎מי
+ÿ		ב־תצ	הי ÜÝ־ûßבפ ױ%
+0ןמ$ץכת2פפÝרת‎בלÿפ$ס־ü לךה*%"K·
+;Bm.csi.head.3.weight_T_scale*'* B m.csi.head.3.weight_T_zero_point*ABm.csi.head.3.weight_T_quantizedJb¥ֳֵ–­¦_£²scbhM˜ֶlh›°¯*"—₪;Bm.ev.0.weight_T_scale*!* Bm.ev.0.weight_T_zero_point*sBm.ev.0.weight_T_quantizedJPזּ30±S‏¯ן"oֹ:8»ל@–ב&ַ FÛ  O³Üˆ!;ֵ%ֵxÊ"Eף]ַ	ּדw%׃±ה×[ױÝ.UנF8JןaFטlהפGֳש5ÿP*"6|§;Bm.ev.2.weight_T_scale*!* Bm.ev.2.weight_T_zero_point*₪Bm.ev.2.weight_T_quantizedJ€ְ:ַ ש4+¦Þו.Ü°O¼¹M9Cֹ¸?M‏סר1ֶ˜7B×<3םו;Ûÿ9<!ׁח:״1!צ&$ס‏!Üׁך  בÜ'û"ש (ס,ׁ2ן¶‡Y5Þ¿(ֽSלֱ/ףֵ3"ֵֿ5¬-בםצכײ/
+ט	.‎ֻ8וך=ף
+(צז.ךףׁריגׁ$ױױְO÷•Nִ2¾3-#ש&>ם8רÞ8ü3+ױIלÝ1?2גקÿ2 ח87סüJ8ׂק—U5:ײח#Yך"û#û‎װ‎?2Þֱ*"¬¬;Bm.ev.4.weight_T_scale*!* Bm.ev.4.weight_T_zero_point*3Bm.ev.4.weight_T_quantizedJG־ײ8‏£ױVֲ¯"@־Z
+rel
+
+b
+
+3Z
+ctx
+	
+b
+b
+s
+	
+bb
+sc
+	
+bj"
+/Slice_output_0
+	
+b
+j
+/Gather_output_0
+	
+bj!
+/Gather_1_output_0
+	
+bj
+/Sub_output_0
+	
+bj!
+/Gather_2_output_0
+	
+bj!
+/Gather_3_output_0
+	
+bj&
+/Unsqueeze_output_0
+	
+b
+j(
+/Unsqueeze_1_output_0
+	
+b
+j(
+/Unsqueeze_2_output_0
+	
+b
+j#
+/Concat_output_0
+	
+b
+j(
+/Slice_1_output_0
+
+b
+
+3j2
+/enc/enc.0/dw/Conv_output_0
+
+b
+
+3j2
+/enc/enc.0/pw/Conv_output_0
+
+b
+
+3j/
+/enc/enc.0/Relu_output_0
+
+b
+
+3j4
+!/enc/enc.0/se/ReduceMean_output_0
+	
+b
+j1
+/enc/enc.0/se/f1/Gemm_output_0
+	
+b
+j.
+/enc/enc.0/se/Relu_output_0
+	
+b
+j1
+/enc/enc.0/se/f2/Gemm_output_0
+	
+b
+j1
+/enc/enc.0/se/Sigmoid_output_0
+	
+b
+j7
+ /enc/enc.0/se/Unsqueeze_output_0
+
+b
+
+j1
+/enc/enc.0/se/Mul_output_0
+
+b
+
+3j2
+/enc/enc.1/dw/Conv_output_0
+
+b
+
+3j2
+/enc/enc.1/pw/Conv_output_0
+
+b
+ 
+3j/
+/enc/enc.1/Relu_output_0
+
+b
+ 
+3j4
+!/enc/enc.1/se/ReduceMean_output_0
+	
+b
+ j1
+/enc/enc.1/se/f1/Gemm_output_0
+	
+b
+j.
+/enc/enc.1/se/Relu_output_0
+	
+b
+j1
+/enc/enc.1/se/f2/Gemm_output_0
+	
+b
+ j1
+/enc/enc.1/se/Sigmoid_output_0
+	
+b
+ j7
+ /enc/enc.1/se/Unsqueeze_output_0
+
+b
+ 
+j1
+/enc/enc.1/se/Mul_output_0
+
+b
+ 
+3j)
+/red/Conv_output_0
+
+b
+
+3j%
+/Relu_output_0
+
+b
+
+3j%
+/Flatten_output_0
+
+
+b
+הj&
+/proj/Gemm_output_0
+	
+b
+ j#
+/Relu_1_output_0
+	
+b
+ j'
+/ReduceMean_output_0
+	
+b
+j%
+/Concat_1_output_0
+	
+b
+,j(
+/Slice_2_output_0
+
+b
+
+3j4
+/enc/enc.0/dw_1/Conv_output_0
+
+b
+
+3j4
+/enc/enc.0/pw_1/Conv_output_0
+
+b
+
+3j1
+/enc/enc.0_1/Relu_output_0
+
+b
+
+3j6
+#/enc/enc.0/se_1/ReduceMean_output_0
+	
+b
+j3
+ /enc/enc.0/se/f1_1/Gemm_output_0
+	
+b
+j0
+/enc/enc.0/se_1/Relu_output_0
+	
+b
+j3
+ /enc/enc.0/se/f2_1/Gemm_output_0
+	
+b
+j3
+ /enc/enc.0/se_1/Sigmoid_output_0
+	
+b
+j9
+"/enc/enc.0/se_1/Unsqueeze_output_0
+
+b
+
+j3
+/enc/enc.0/se_1/Mul_output_0
+
+b
+
+3j4
+/enc/enc.1/dw_1/Conv_output_0
+
+b
+
+3j4
+/enc/enc.1/pw_1/Conv_output_0
+
+b
+ 
+3j1
+/enc/enc.1_1/Relu_output_0
+
+b
+ 
+3j6
+#/enc/enc.1/se_1/ReduceMean_output_0
+	
+b
+ j3
+ /enc/enc.1/se/f1_1/Gemm_output_0
+	
+b
+j0
+/enc/enc.1/se_1/Relu_output_0
+	
+b
+j3
+ /enc/enc.1/se/f2_1/Gemm_output_0
+	
+b
+ j3
+ /enc/enc.1/se_1/Sigmoid_output_0
+	
+b
+ j9
+"/enc/enc.1/se_1/Unsqueeze_output_0
+
+b
+ 
+j3
+/enc/enc.1/se_1/Mul_output_0
+
+b
+ 
+3j+
+/red_1/Conv_output_0
+
+b
+
+3j'
+/Relu_2_output_0
+
+b
+
+3j'
+/Flatten_1_output_0
+
+
+b
+הj(
+/proj_1/Gemm_output_0
+	
+b
+ j#
+/Relu_3_output_0
+	
+b
+ j)
+/ReduceMean_1_output_0
+	
+b
+j%
+/Concat_2_output_0
+	
+b
+,j"
+/Sub_1_output_0
+	
+b
+,j 
+/Abs_output_0
+	
+b
+,j 
+/Mul_output_0
+	
+b
+,j(
+/Slice_3_output_0
+
+b
+
+3j2
+/rel/rel.0/dw/Conv_output_0
+
+b
+
+3j2
+/rel/rel.0/pw/Conv_output_0
+
+b
+
+3j/
+/rel/rel.0/Relu_output_0
+
+b
+
+3j4
+!/rel/rel.0/se/ReduceMean_output_0
+	
+b
+j1
+/rel/rel.0/se/f1/Gemm_output_0
+	
+b
+j.
+/rel/rel.0/se/Relu_output_0
+	
+b
+j1
+/rel/rel.0/se/f2/Gemm_output_0
+	
+b
+j1
+/rel/rel.0/se/Sigmoid_output_0
+	
+b
+j7
+ /rel/rel.0/se/Unsqueeze_output_0
+
+b
+
+j1
+/rel/rel.0/se/Mul_output_0
+
+b
+
+3j2
+/rel/rel.1/dw/Conv_output_0
+
+b
+
+3j2
+/rel/rel.1/pw/Conv_output_0
+
+b
+
+3j/
+/rel/rel.1/Relu_output_0
+
+b
+
+3j4
+!/rel/rel.1/se/ReduceMean_output_0
+	
+b
+j1
+/rel/rel.1/se/f1/Gemm_output_0
+	
+b
+j.
+/rel/rel.1/se/Relu_output_0
+	
+b
+j1
+/rel/rel.1/se/f2/Gemm_output_0
+	
+b
+j1
+/rel/rel.1/se/Sigmoid_output_0
+	
+b
+j7
+ /rel/rel.1/se/Unsqueeze_output_0
+
+b
+
+j1
+/rel/rel.1/se/Mul_output_0
+
+b
+
+3j)
+/ReduceMean_2_output_0
+	
+b
+j(
+/Slice_4_output_0
+
+b
+
+3j'
+/Flatten_2_output_0
+
+
+b
+™j0
+/dense/dense.0/Gemm_output_0
+
+
+b
+€j>
+*/dense/dense.1/BatchNormalization_output_0
+
+
+b
+€j0
+/dense/dense.2/Relu_output_0
+
+
+b
+€j/
+/dense/dense.4/Gemm_output_0
+	
+b
+@j/
+/dense/dense.5/Relu_output_0
+	
+b
+@j&
+/Concat_3_output_0
+
+
+b
+¨j4
+ /fbn/BatchNormalization_output_0
+
+
+b
+¨j0
+/film/net/net.0/Gemm_output_0
+	
+b
+ j0
+/film/net/net.1/Relu_output_0
+	
+b
+ j1
+/film/net/net.2/Gemm_output_0
+
+
+b
+׀j"
+/film/Shape_output_0
+
+
+j#
+/film/Gather_output_0
+
+
+j 
+/film/Add_output_0
+
+
+j 
+/film/Div_output_0
+
+
+j 
+/film/Mul_output_0
+
+
+j2
+/film/Slice_output_0
+
+unk__0
+unk__1j"
+/film/Mul_1_output_0
+
+
+j4
+/film/Slice_1_output_0
+
+unk__2
+unk__3j-
+/film/Mul_2_output_0
+
+unk__4
+¨j-
+/film/Add_1_output_0
+
+unk__5
+¨j-
+/film/Mul_3_output_0
+
+unk__5
+¨j-
+/film/Add_2_output_0
+
+unk__6
+¨j2
+/head/head.0/Gemm_output_0
+
+unk__6
+j2
+/head/head.1/Relu_output_0
+
+unk__6
+j2
+/head/head.3/Gemm_output_0
+
+unk__6
+j%
+/Concat_4_output_0
+	
+b
+j)
+/ev/ev.0/Gemm_output_0
+	
+b
+j)
+/ev/ev.1/Relu_output_0
+	
+b
+j)
+/ev/ev.2/Gemm_output_0
+	
+b
+j)
+/ev/ev.3/Relu_output_0
+	
+b
+j)
+/ev/ev.4/Gemm_output_0
+	
+b
+j"
+/Squeeze_1_output_0
+	
+bj!
+/Softplus_output_0
+	
+bj8
+%/enc/enc.0/se/f1/Gemm_output_0_MatMul
+	
+b
+j8
+%/enc/enc.0/se/f2/Gemm_output_0_MatMul
+	
+b
+j8
+%/enc/enc.1/se/f1/Gemm_output_0_MatMul
+	
+b
+j8
+%/enc/enc.1/se/f2/Gemm_output_0_MatMul
+	
+b
+ j-
+/proj/Gemm_output_0_MatMul
+	
+b
+ j:
+'/enc/enc.0/se/f1_1/Gemm_output_0_MatMul
+	
+b
+j:
+'/enc/enc.0/se/f2_1/Gemm_output_0_MatMul
+	
+b
+j:
+'/enc/enc.1/se/f1_1/Gemm_output_0_MatMul
+	
+b
+j:
+'/enc/enc.1/se/f2_1/Gemm_output_0_MatMul
+	
+b
+ j/
+/proj_1/Gemm_output_0_MatMul
+	
+b
+ j8
+%/rel/rel.0/se/f1/Gemm_output_0_MatMul
+	
+b
+j8
+%/rel/rel.0/se/f2/Gemm_output_0_MatMul
+	
+b
+j8
+%/rel/rel.1/se/f1/Gemm_output_0_MatMul
+	
+b
+j8
+%/rel/rel.1/se/f2/Gemm_output_0_MatMul
+	
+b
+j7
+#/dense/dense.0/Gemm_output_0_MatMul
+
+
+b
+€j6
+#/dense/dense.4/Gemm_output_0_MatMul
+	
+b
+@j7
+$/film/net/net.0/Gemm_output_0_MatMul
+	
+b
+ j8
+$/film/net/net.2/Gemm_output_0_MatMul
+
+
+b
+׀j9
+!/head/head.0/Gemm_output_0_MatMul
+
+unk__6
+j9
+!/head/head.3/Gemm_output_0_MatMul
+
+unk__6
+j0
+/ev/ev.0/Gemm_output_0_MatMul
+	
+b
+j0
+/ev/ev.2/Gemm_output_0_MatMul
+	
+b
+j0
+/ev/ev.4/Gemm_output_0_MatMul
+	
+b
+Br
+
+onnx.inferonnxruntime.quant

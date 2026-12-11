@@ -1,0 +1,28 @@
+{
+ "name": "Home/csi_app_home_test_s00.csv|9C:E0:63:ED:B5:61->A4:77:33:A2:AB:22",
+ "frames": 348,
+ "span_h": 1.7114458458333333,
+ "q": {
+  "0.75": {
+   "kb": 4,
+   "hours": 0.6116151713888888,
+   "decisions": 2,
+   "rejections": 0,
+   "unprot": 38,
+   "abst": 36,
+   "false_alerts": 0,
+   "false_alerts_plain": 0
+  },
+  "0.5": {
+   "kb": 5,
+   "hours": 0.35894827972222226,
+   "decisions": 1,
+   "rejections": 0,
+   "unprot": 17,
+   "abst": 16,
+   "false_alerts": 0,
+   "false_alerts_plain": 0
+  },
+  "0.25": null
+ }
+}

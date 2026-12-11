@@ -1,0 +1,48 @@
+2026-11-20T14:35 queue.sh
+2026-11-20T14:43 queue2.sh
+2026-11-20T15:26 queue3.sh
+2026-11-20T15:49 queue4.sh
+2026-11-20T16:47 queue5.sh
+2026-11-20T23:21 queue_v3.sh
+2026-11-20T23:26 queue_v3b.sh
+2026-11-20T23:35 queue_final3.sh
+2026-11-20T23:43 queue_final4.sh
+2026-11-21T00:13 queue_v31.sh
+2026-11-21T00:57 queue_v31b.sh
+2026-11-21T01:09 queue_v31c.sh
+2026-11-21T03:47 queue_v31d.sh
+2026-11-23T04:26 queue_v4a.sh
+2026-11-23T05:38 queue_cap.sh
+2026-11-23T06:01 queue_cap2.sh
+2026-11-23T06:22 queue_v4.sh
+2026-11-23T06:33 queue_v4b.sh
+2026-11-23T08:50 queue_v4c.sh
+2026-11-23T23:49 queue_v5.sh
+2026-11-23T23:49 queue_v5b.sh
+2026-11-25T05:10 queue_v7.sh
+2026-11-25T05:43 queue_v7b.sh
+2026-11-25T05:43 run_online_v7.sh
+2026-11-25T06:36 run_syn_eval.sh
+2026-11-29T08:23 queue_v8.sh
+2026-11-29T09:01 queue_v8c.sh
+2026-11-29T10:08 queue_v8d.sh
+2026-11-29T11:56 queue_v9a.sh
+2026-11-29T16:09 queue_v10a.sh
+2026-12-07T16:20 train_v20.py (round 6: dfm7c, dfm7c_rsa, dfm7c_cap; validation selection res/val_v20.json -> dfm7c_cap)
+2026-12-07T17:04 queue_v20.sh (round 6 test scoring, once; not adopted)
+2026-12-07T17:40 impair_v20.py, cert_alert_v20.py, c5_alert_v20.py (exploratory v20 analyses)
+2026-12-07T19:45 train_mono_v21.py (dfmM3, dfmM5: monotone-in-evidence baseline, review P1-1)
+2026-12-07T20:40 mono_eval_v21.py, eqfar_loco_v8.py, mono_stats_v21.py
+2026-12-07T21:55 ext_mono_v21.py, ext_mono_stats_v21.py (external replication of the monotone comparison, combined evidence)
+2026-12-08T16:30 wide_env_v23.py, wide_env_v23_rx.py (power offsets beyond the evidence set; exploratory, frozen models)
+2026-12-08T16:50 ext_mono_v23.py (Table 10 row of DeltaFiLM-M; exploratory, frozen pipeline)
+2026-12-09T05:10 extval/verify_prereg.py (pre-registration check, all OK)
+2026-12-09T05:20 wide_env_v24_inf.py (unbounded monotone corner at saturation; corrects the v23 value)
+2026-12-09T11:50 paired_ci_v26.py (paired DeltaFiLM-C minus DeltaFiLM-I intervals, round-3 review P1-1)
+2026-12-09T12:00 train_ibp_v26.py (dfmB: IBP over CSI ball eps 0.01 x evidence box; dfmBe: evidence box only; fixed before any run)
+2026-12-09T12:05 export_labels_v26.py; cert_ibp_v9.py dfm6c timing with SAVE=1 (per-pair bounds); recompute_tables_v26.py (all cells agree)
+2026-12-09T15:30 ibp_eval_v26.py dfmB; eqfar_loco_v8.py dfmB; ext_ibp_v26.py dfmB; ibp_stats_v26.py; ext_ibp_stats_v26.py; ibp_wide_v26.py dfmB
+2026-12-10T07:20 train_ibp_v26.py dfmBe seed 4 resumed from its epoch-3 state after an environment restart (resume file, same rng state)
+2026-12-10T07:40 ibp_eval_v26.py dfmBe; eqfar_loco_v8.py dfmBe; ext_ibp_v26.py dfmBe; ibp_stats_v26.py dfmB,dfmBe; ext_ibp_stats_v26.py dfmB,dfmBe; ibp_wide_v26.py dfmBe; paired_ci_v26.py dfm6c dfmBe
+2026-12-10T08:00 recompute_tables_v26.py: Tables 4, 5, 8 all 275 cells agree
+2026-12-10T19:40 ibp_wide_v26.py dfmBe,dfmB (per capture); ext_ibp_wide_v26.py dfmBe,dfmB (exploratory, +-30 dB comparison)

@@ -1,0 +1,20 @@
+\begin{tabular}{@{}l cccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Mean AUC} & \multicolumn{4}{c}{Detection rate (\%) at 1\% FAR}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Detector & AUC & C2$^\star$ & signal & oracle & clean & C2$^\star$ & signal & at 5\% FAR\\
+\midrule
+\textbf{DeltaFiLM-C} & 0.9855 & \textbf{0.9826} & \textbf{0.9800} & \textbf{0.9617} & 84.8 & \textbf{81.7} & \textbf{79.7} & 92.0\\
+\textbf{Pair-MLP-C} & 0.9844 & 0.9816 & 0.9799 & 0.9604 & 82.0 & 78.9 & 78.1 & \textbf{92.3}\\
+\textbf{DeltaFiLM} & 0.9859 & 0.9802 & 0.9782 & 0.9614 & \textbf{85.2} & 80.4 & 78.7 & 91.6\\
+Pair-MLP+ctx, adv.\ ACA & \textbf{0.9865} & 0.9789 & 0.9777 & 0.9611 & 83.0 & 75.7 & 74.5 & 90.6\\
+Pair-MLP+ctx, conv. & 0.9834 & 0.9496 & 0.9479 & 0.9313 & 80.5 & 55.7 & 54.4 & 76.9\\
+DeltaFiLM-CSI (power-blind) & 0.9805 & 0.9805 & 0.9751 & 0.9488 & 77.9 & 77.9 & 73.6 & 89.1\\
+CNN-Siamese~\cite{guo2025synthetic} (power-blind) & 0.9705 & 0.9705 & 0.9662 & 0.9374 & 71.5 & 71.5 & 67.2 & 84.2\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Guarantees of DeltaFiLM-C at 1\% / 5\% FAR}}\\
+certified floor, power readings (Thm.~\ref{thm:floor}) & \multicolumn{8}{l}{81.4 / 92.7}\\
+noise-aware floor, per frame (Cor.~\ref{cor:noise}) & \multicolumn{8}{l}{70.0 / 87.0}\\
+\quad one power offset per session & \multicolumn{8}{l}{78.9 / 92.2}\\
+\bottomrule
+\end{tabular}

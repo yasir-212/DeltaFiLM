@@ -1,0 +1,17 @@
+\begin{tabular}{l c c c c r}
+\toprule
+Variant & $\Pshort$ AUC & $\Delta$ (wins) & $\Pmixed$ & C2$^\star$ & Params\\
+\midrule
+full model (adv.\ ACA) & .9830$\pm$.0009 & -- & .8362 & .980 & 66,165\\
+certified fusion (-C) & .9827$\pm$.0015 & $-0.0002$ (13) & .8330 & .983 & 66,038\\
+-C without aux.\ loss & .9824$\pm$.0012 & $-0.0006$ (16) & .8324 & .982 & 66,038\\
+random forging & .9849$\pm$.0005 & $+0.0019$$^{*}$ (3) & .8390 & .977 & 66,165\\
+no forging (std.) & .9849$\pm$.0003 & $+0.0019$$^{*}$ (3) & .8428 & .967 & 66,165\\
+FiLM off ($\kappa\equiv0$) & .9835$\pm$.0007 & $+0.0005$ (9) & .8405 & .980 & 66,165\\
+context concatenated & .9800$\pm$.0012 & $-0.0029$$^{*}$ (22) & .8329 & .978 & 54,588\\
+no dense branch & .9793$\pm$.0020 & $-0.0037$$^{*}$ (24) & .8280 & .974 & 32,053\\
+distance-only embed. & .9845$\pm$.0003 & $+0.0015$$^{*}$ (4) & .8389 & .981 & 62,117\\
+no relational branch & .9822$\pm$.0013 & $-0.0008$ (15) & .8361 & .980 & 64,277\\
+no context (-CSI) & .9748$\pm$.0018 & $-0.0081$$^{*}$ (28) & .7938 & .981 & 54,468\\
+\bottomrule
+\end{tabular}

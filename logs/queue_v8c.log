@@ -1,0 +1,420 @@
+== stream ver1 Sun Nov 29 09:10:20 CST 2026
+val ver1 dfm6c val_S2 0s
+val ver1 dfm6c val_S3 0s
+val ver1 dfm6c val_S4 0s
+val ver1 dfm2i val_S2 0s
+val ver1 dfm2i val_S3 0s
+val ver1 dfm2i val_S4 0s
+val ver1 mlp_ctx val_S2 0s
+val ver1 mlp_ctx val_S3 0s
+val ver1 mlp_ctx val_S4 0s
+val ver1 dfm3_csi val_S2 0s
+val ver1 dfm3_csi val_S3 0s
+val ver1 dfm3_csi val_S4 0s
+val ver1 cnn val_S2 0s
+val ver1 cnn val_S3 0s
+val ver1 cnn val_S4 0s
+test ver1 dfm6c 1_3 1s
+test ver1 dfm6c 1_6 1s
+test ver1 dfm6c 1_9 1s
+test ver1 dfm6c 1_12 1s
+test ver1 dfm6c 1_18 1s
+test ver1 dfm6c 1_24 1s
+test ver1 dfm6c 1_36 1s
+test ver1 dfm6c 2_3 1s
+test ver1 dfm6c 2_6 1s
+test ver1 dfm6c 2_9 1s
+test ver1 dfm6c 2_12 1s
+test ver1 dfm6c 2_18 1s
+test ver1 dfm6c 2_24 1s
+test ver1 dfm6c 2_36 1s
+test ver1 dfm6c 3_3 1s
+test ver1 dfm6c 3_6 1s
+test ver1 dfm6c 3_9 1s
+test ver1 dfm6c 3_12 1s
+test ver1 dfm6c 3_18 1s
+test ver1 dfm6c 3_24 1s
+test ver1 dfm6c 3_36 1s
+test ver1 dfm6c 4_3 3s
+test ver1 dfm6c 4_6 3s
+test ver1 dfm6c 4_9 3s
+test ver1 dfm6c 4_12 3s
+test ver1 dfm6c 4_18 3s
+test ver1 dfm6c 4_24 3s
+test ver1 dfm6c 4_36 3s
+test ver1 dfm2i 1_3 0s
+test ver1 dfm2i 1_6 0s
+test ver1 dfm2i 1_9 0s
+test ver1 dfm2i 1_12 0s
+test ver1 dfm2i 1_18 0s
+test ver1 dfm2i 1_24 0s
+test ver1 dfm2i 1_36 0s
+test ver1 dfm2i 2_3 0s
+test ver1 dfm2i 2_6 0s
+test ver1 dfm2i 2_9 0s
+test ver1 dfm2i 2_12 0s
+test ver1 dfm2i 2_18 0s
+test ver1 dfm2i 2_24 0s
+test ver1 dfm2i 2_36 0s
+test ver1 dfm2i 3_3 0s
+test ver1 dfm2i 3_6 0s
+test ver1 dfm2i 3_9 0s
+test ver1 dfm2i 3_12 0s
+test ver1 dfm2i 3_18 0s
+test ver1 dfm2i 3_24 0s
+test ver1 dfm2i 3_36 0s
+test ver1 dfm2i 4_3 0s
+test ver1 dfm2i 4_6 0s
+test ver1 dfm2i 4_9 0s
+test ver1 dfm2i 4_12 0s
+test ver1 dfm2i 4_18 0s
+test ver1 dfm2i 4_24 0s
+test ver1 dfm2i 4_36 0s
+test ver1 mlp_ctx 1_3 0s
+test ver1 mlp_ctx 1_6 0s
+test ver1 mlp_ctx 1_9 0s
+test ver1 mlp_ctx 1_12 0s
+test ver1 mlp_ctx 1_18 0s
+test ver1 mlp_ctx 1_24 0s
+test ver1 mlp_ctx 1_36 0s
+test ver1 mlp_ctx 2_3 0s
+test ver1 mlp_ctx 2_6 0s
+test ver1 mlp_ctx 2_9 0s
+test ver1 mlp_ctx 2_12 0s
+test ver1 mlp_ctx 2_18 0s
+test ver1 mlp_ctx 2_24 0s
+test ver1 mlp_ctx 2_36 0s
+test ver1 mlp_ctx 3_3 0s
+test ver1 mlp_ctx 3_6 0s
+test ver1 mlp_ctx 3_9 0s
+test ver1 mlp_ctx 3_12 0s
+test ver1 mlp_ctx 3_18 0s
+test ver1 mlp_ctx 3_24 0s
+test ver1 mlp_ctx 3_36 0s
+test ver1 mlp_ctx 4_3 0s
+test ver1 mlp_ctx 4_6 0s
+test ver1 mlp_ctx 4_9 0s
+test ver1 mlp_ctx 4_12 0s
+test ver1 mlp_ctx 4_18 0s
+test ver1 mlp_ctx 4_24 0s
+test ver1 mlp_ctx 4_36 0s
+test ver1 dfm3_csi 1_3 0s
+test ver1 dfm3_csi 1_6 0s
+test ver1 dfm3_csi 1_9 0s
+test ver1 dfm3_csi 1_12 0s
+test ver1 dfm3_csi 1_18 0s
+test ver1 dfm3_csi 1_24 0s
+test ver1 dfm3_csi 1_36 0s
+test ver1 dfm3_csi 2_3 0s
+test ver1 dfm3_csi 2_6 0s
+test ver1 dfm3_csi 2_9 0s
+test ver1 dfm3_csi 2_12 0s
+test ver1 dfm3_csi 2_18 0s
+test ver1 dfm3_csi 2_24 0s
+test ver1 dfm3_csi 2_36 0s
+test ver1 dfm3_csi 3_3 0s
+test ver1 dfm3_csi 3_6 0s
+test ver1 dfm3_csi 3_9 0s
+test ver1 dfm3_csi 3_12 0s
+test ver1 dfm3_csi 3_18 0s
+test ver1 dfm3_csi 3_24 0s
+test ver1 dfm3_csi 3_36 0s
+test ver1 dfm3_csi 4_3 0s
+test ver1 dfm3_csi 4_6 0s
+test ver1 dfm3_csi 4_9 0s
+test ver1 dfm3_csi 4_12 0s
+test ver1 dfm3_csi 4_18 0s
+test ver1 dfm3_csi 4_24 0s
+test ver1 dfm3_csi 4_36 0s
+test ver1 cnn 1_3 0s
+test ver1 cnn 1_6 0s
+test ver1 cnn 1_9 0s
+test ver1 cnn 1_12 0s
+test ver1 cnn 1_18 0s
+test ver1 cnn 1_24 0s
+test ver1 cnn 1_36 0s
+test ver1 cnn 2_3 0s
+test ver1 cnn 2_6 0s
+test ver1 cnn 2_9 0s
+test ver1 cnn 2_12 0s
+test ver1 cnn 2_18 0s
+test ver1 cnn 2_24 0s
+test ver1 cnn 2_36 0s
+test ver1 cnn 3_3 0s
+test ver1 cnn 3_6 0s
+test ver1 cnn 3_9 0s
+test ver1 cnn 3_12 0s
+test ver1 cnn 3_18 0s
+test ver1 cnn 3_24 0s
+test ver1 cnn 3_36 0s
+test ver1 cnn 4_3 0s
+test ver1 cnn 4_6 0s
+test ver1 cnn 4_9 0s
+test ver1 cnn 4_12 0s
+test ver1 cnn 4_18 0s
+test ver1 cnn 4_24 0s
+test ver1 cnn 4_36 0s
+== noisefloor v8 Sun Nov 29 09:11:29 CST 2026
+dfm6c 1_3 92s
+dfm6c 1_6 107s
+dfm6c 1_9 116s
+dfm6c 1_12 137s
+dfm6c 1_18 99s
+dfm6c 1_24 89s
+dfm6c 1_36 75s
+dfm6c 2_3 103s
+dfm6c 2_6 115s
+dfm6c 2_9 112s
+dfm6c 2_12 140s
+dfm6c 2_18 118s
+dfm6c 2_24 102s
+dfm6c 2_36 105s
+dfm6c 3_3 101s
+dfm6c 3_6 104s
+dfm6c 3_9 106s
+dfm6c 3_12 106s
+dfm6c 3_18 104s
+dfm6c 3_24 113s
+dfm6c 3_36 109s
+dfm6c 4_3 130s
+dfm6c 4_6 136s
+dfm6c 4_9 132s
+dfm6c 4_12 142s
+dfm6c 4_18 142s
+dfm6c 4_24 149s
+dfm6c 4_36 146s
+dfm6c timing_only {'fixed': [0.7278, 0.8128, 0.8744, 0.9276, 0.957], '15': [0.6294, 0.7516, 0.836, 0.9068, 0.9467], '20': [0.5186, 0.6759, 0.7953, 0.8859, 0.9412], '25': [0.4202, 0.6028, 0.755, 0.8693, 0.9343], '30': [0.319, 0.5238, 0.705, 0.8508, 0.929], '40': [0.177, 0.3783, 0.6097, 0.8192, 0.9239], '50': [0.0925, 0.2572, 0.5087, 0.7894, 0.921]}
+dfm6c mc_estimate {'fixed': [0.6043, 0.7091, 0.7974, 0.8763, 0.9233], '15': [0.4905, 0.6301, 0.7446, 0.8477, 0.908], '20': [0.3813, 0.5451, 0.6919, 0.8196, 0.8969], '25': [0.2908, 0.4661, 0.6391, 0.795, 0.8875], '30': [0.212, 0.3881, 0.5843, 0.7723, 0.8805], '40': [0.1129, 0.2577, 0.4793, 0.7308, 0.8726], '50': [0.0592, 0.1619, 0.3793, 0.6918, 0.8681]}
+dfm6c sample_certificate {'fixed': [0.5123, 0.6112, 0.6965, 0.7748, 0.8227], '15': [0.4078, 0.5362, 0.6453, 0.7463, 0.807], '20': [0.31, 0.4579, 0.5949, 0.7187, 0.7953], '25': [0.2299, 0.3855, 0.545, 0.6946, 0.786], '30': [0.1614, 0.3158, 0.4942, 0.6727, 0.779], '40': [0.0768, 0.2, 0.3974, 0.6325, 0.7708], '50': [0.0308, 0.1175, 0.307, 0.5949, 0.7662]}
+dfm6c population_bound_90 {'fixed': [0.4605, 0.5662, 0.6586, 0.7447, 0.8005], '15': [0.3492, 0.4849, 0.6033, 0.713, 0.7819], '20': [0.2497, 0.4026, 0.5489, 0.6831, 0.768], '25': [0.1723, 0.3286, 0.4941, 0.6564, 0.7576], '30': [0.1072, 0.2579, 0.442, 0.6322, 0.7498], '40': [0.0368, 0.1456, 0.3433, 0.5885, 0.741], '50': [0.0051, 0.0718, 0.2529, 0.5482, 0.7364]}
+== mixed security Sun Nov 29 10:05:25 CST 2026
+== stream ver0.25 Sun Nov 29 10:05:29 CST 2026
+val ver0.25 dfm6c val_S2 0s
+val ver0.25 dfm6c val_S3 0s
+val ver0.25 dfm6c val_S4 0s
+val ver0.25 dfm2i val_S2 0s
+val ver0.25 dfm2i val_S3 0s
+val ver0.25 dfm2i val_S4 0s
+val ver0.25 mlp_ctx val_S2 0s
+val ver0.25 mlp_ctx val_S3 0s
+val ver0.25 mlp_ctx val_S4 0s
+val ver0.25 dfm3_csi val_S2 0s
+val ver0.25 dfm3_csi val_S3 0s
+val ver0.25 dfm3_csi val_S4 0s
+val ver0.25 cnn val_S2 0s
+val ver0.25 cnn val_S3 0s
+val ver0.25 cnn val_S4 0s
+test ver0.25 dfm6c 1_3 1s
+test ver0.25 dfm6c 1_6 1s
+test ver0.25 dfm6c 1_9 1s
+test ver0.25 dfm6c 1_12 1s
+test ver0.25 dfm6c 1_18 1s
+test ver0.25 dfm6c 1_24 1s
+test ver0.25 dfm6c 1_36 0s
+test ver0.25 dfm6c 2_3 1s
+test ver0.25 dfm6c 2_6 1s
+test ver0.25 dfm6c 2_9 1s
+test ver0.25 dfm6c 2_12 1s
+test ver0.25 dfm6c 2_18 1s
+test ver0.25 dfm6c 2_24 1s
+test ver0.25 dfm6c 2_36 1s
+test ver0.25 dfm6c 3_3 1s
+test ver0.25 dfm6c 3_6 1s
+test ver0.25 dfm6c 3_9 1s
+test ver0.25 dfm6c 3_12 1s
+test ver0.25 dfm6c 3_18 1s
+test ver0.25 dfm6c 3_24 1s
+test ver0.25 dfm6c 3_36 1s
+test ver0.25 dfm6c 4_3 3s
+test ver0.25 dfm6c 4_6 3s
+test ver0.25 dfm6c 4_9 3s
+test ver0.25 dfm6c 4_12 3s
+test ver0.25 dfm6c 4_18 3s
+test ver0.25 dfm6c 4_24 3s
+test ver0.25 dfm6c 4_36 3s
+test ver0.25 dfm2i 1_3 0s
+test ver0.25 dfm2i 1_6 0s
+test ver0.25 dfm2i 1_9 0s
+test ver0.25 dfm2i 1_12 0s
+test ver0.25 dfm2i 1_18 0s
+test ver0.25 dfm2i 1_24 0s
+test ver0.25 dfm2i 1_36 0s
+test ver0.25 dfm2i 2_3 0s
+test ver0.25 dfm2i 2_6 0s
+test ver0.25 dfm2i 2_9 0s
+test ver0.25 dfm2i 2_12 0s
+test ver0.25 dfm2i 2_18 0s
+test ver0.25 dfm2i 2_24 0s
+test ver0.25 dfm2i 2_36 0s
+test ver0.25 dfm2i 3_3 0s
+test ver0.25 dfm2i 3_6 0s
+test ver0.25 dfm2i 3_9 0s
+test ver0.25 dfm2i 3_12 0s
+test ver0.25 dfm2i 3_18 0s
+test ver0.25 dfm2i 3_24 0s
+test ver0.25 dfm2i 3_36 0s
+test ver0.25 dfm2i 4_3 0s
+test ver0.25 dfm2i 4_6 0s
+test ver0.25 dfm2i 4_9 0s
+test ver0.25 dfm2i 4_12 0s
+test ver0.25 dfm2i 4_18 0s
+test ver0.25 dfm2i 4_24 0s
+test ver0.25 dfm2i 4_36 0s
+test ver0.25 mlp_ctx 1_3 0s
+test ver0.25 mlp_ctx 1_6 0s
+test ver0.25 mlp_ctx 1_9 0s
+test ver0.25 mlp_ctx 1_12 0s
+test ver0.25 mlp_ctx 1_18 0s
+test ver0.25 mlp_ctx 1_24 0s
+test ver0.25 mlp_ctx 1_36 0s
+test ver0.25 mlp_ctx 2_3 0s
+test ver0.25 mlp_ctx 2_6 0s
+test ver0.25 mlp_ctx 2_9 0s
+test ver0.25 mlp_ctx 2_12 0s
+test ver0.25 mlp_ctx 2_18 0s
+test ver0.25 mlp_ctx 2_24 0s
+test ver0.25 mlp_ctx 2_36 0s
+test ver0.25 mlp_ctx 3_3 0s
+test ver0.25 mlp_ctx 3_6 0s
+test ver0.25 mlp_ctx 3_9 0s
+test ver0.25 mlp_ctx 3_12 0s
+test ver0.25 mlp_ctx 3_18 0s
+test ver0.25 mlp_ctx 3_24 0s
+test ver0.25 mlp_ctx 3_36 0s
+test ver0.25 mlp_ctx 4_3 0s
+test ver0.25 mlp_ctx 4_6 0s
+test ver0.25 mlp_ctx 4_9 0s
+test ver0.25 mlp_ctx 4_12 0s
+test ver0.25 mlp_ctx 4_18 0s
+test ver0.25 mlp_ctx 4_24 0s
+test ver0.25 mlp_ctx 4_36 0s
+test ver0.25 dfm3_csi 1_3 0s
+test ver0.25 dfm3_csi 1_6 0s
+test ver0.25 dfm3_csi 1_9 0s
+test ver0.25 dfm3_csi 1_12 0s
+test ver0.25 dfm3_csi 1_18 0s
+test ver0.25 dfm3_csi 1_24 0s
+test ver0.25 dfm3_csi 1_36 0s
+test ver0.25 dfm3_csi 2_3 0s
+test ver0.25 dfm3_csi 2_6 0s
+test ver0.25 dfm3_csi 2_9 0s
+test ver0.25 dfm3_csi 2_12 0s
+test ver0.25 dfm3_csi 2_18 0s
+test ver0.25 dfm3_csi 2_24 0s
+test ver0.25 dfm3_csi 2_36 0s
+test ver0.25 dfm3_csi 3_3 0s
+test ver0.25 dfm3_csi 3_6 0s
+test ver0.25 dfm3_csi 3_9 0s
+test ver0.25 dfm3_csi 3_12 0s
+test ver0.25 dfm3_csi 3_18 0s
+test ver0.25 dfm3_csi 3_24 0s
+test ver0.25 dfm3_csi 3_36 0s
+test ver0.25 dfm3_csi 4_3 0s
+test ver0.25 dfm3_csi 4_6 0s
+test ver0.25 dfm3_csi 4_9 0s
+test ver0.25 dfm3_csi 4_12 0s
+test ver0.25 dfm3_csi 4_18 0s
+test ver0.25 dfm3_csi 4_24 0s
+test ver0.25 dfm3_csi 4_36 0s
+test ver0.25 cnn 1_3 0s
+test ver0.25 cnn 1_6 0s
+test ver0.25 cnn 1_9 0s
+test ver0.25 cnn 1_12 0s
+test ver0.25 cnn 1_18 0s
+test ver0.25 cnn 1_24 0s
+test ver0.25 cnn 1_36 0s
+test ver0.25 cnn 2_3 0s
+test ver0.25 cnn 2_6 0s
+test ver0.25 cnn 2_9 0s
+test ver0.25 cnn 2_12 0s
+test ver0.25 cnn 2_18 0s
+test ver0.25 cnn 2_24 0s
+test ver0.25 cnn 2_36 0s
+test ver0.25 cnn 3_3 0s
+test ver0.25 cnn 3_6 0s
+test ver0.25 cnn 3_9 0s
+test ver0.25 cnn 3_12 0s
+test ver0.25 cnn 3_18 0s
+test ver0.25 cnn 3_24 0s
+test ver0.25 cnn 3_36 0s
+test ver0.25 cnn 4_3 0s
+test ver0.25 cnn 4_6 0s
+test ver0.25 cnn 4_9 0s
+test ver0.25 cnn 4_12 0s
+test ver0.25 cnn 4_18 0s
+test ver0.25 cnn 4_24 0s
+test ver0.25 cnn 4_36 0s
+== ap bench Sun Nov 29 10:06:34 CST 2026
+{'N': 1, 'frames': 1669, 'sec': 0.29, 'us_per_frame': 173.491, 'offered_fps': 83.45, 'cpu_load': 0.014, 'batches': 1613, 'mean_batch': 1.035}
+Traceback (most recent call last):
+  File "/home/claude/work/ap_bench_v8.py", line 82, in <module>
+    r = run(N, horizon_ms=20000.0 if N <= 128 else 6000.0); res.append(r)
+  File "/home/claude/work/ap_bench_v8.py", line 34, in run
+    st = STREAMS[k % len(STREAMS)]; off = rng.uniform(0, st['t'][-1] - st['t'][0] - horizon_ms - 1)
+                                          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 1102, in numpy.random._generator.Generator.uniform
+  File "numpy/random/_common.pyx", line 634, in numpy.random._common.cont
+  File "numpy/random/_common.pyx", line 432, in numpy.random._common.check_constraint
+ValueError: high - low < 0
+== longrun Sun Nov 29 10:06:36 CST 2026
+A 1 0 {'anchored': (0.0119, 9), 'fresh': (0.0136, 7)} 45s
+A 1 1 {'anchored': (0.0154, 34), 'fresh': (0.0159, 26)} 43s
+A 1 2 {'anchored': (0.0112, 4), 'fresh': (0.0126, 3)} 42s
+A 2 0 {'anchored': (0.0144, 7), 'fresh': (0.0151, 4)} 45s
+A 2 1 {'anchored': (0.0166, 17), 'fresh': (0.0174, 18)} 48s
+A 2 2 {'anchored': (0.0126, 8), 'fresh': (0.0141, 7)} 50s
+A 3 0 {'anchored': (0.013, 18), 'fresh': (0.0127, 14)} 46s
+A 3 1 {'anchored': (0.0113, 7), 'fresh': (0.0124, 8)} 43s
+A 3 2 {'anchored': (0.0114, 3), 'fresh': (0.0129, 5)} 42s
+A 4 0 {'anchored': (0.0162, 22), 'fresh': (0.0179, 15)} 42s
+A 4 1 {'anchored': (0.0106, 1), 'fresh': (0.0117, 1)} 41s
+A 4 2 {'anchored': (0.0133, 16), 'fresh': (0.0148, 10)} 43s
+A anchored {'stations': 12, 'station_hours': 5.980364242368771, 'frame_far': 0.013161112595711394, 'frame_far_max': 0.016607571175305036, 'false_alerts': 146, 'per_hour': 24.413228706981005, 'ci95': (np.float64(20.6138886386687), np.float64(28.709927725458826)), 'sessions_with_alert': 12, 'block_rate': 0.09229217034848164}
+A fresh {'stations': 12, 'station_hours': 5.980364242368771, 'frame_far': 0.014254356544901878, 'frame_far_max': 0.017898883354494254, 'false_alerts': 118, 'per_hour': 19.73123963988876, 'ci95': (np.float64(16.332068580090368), np.float64(23.629250493259303)), 'sessions_with_alert': 12, 'block_rate': 0.07416724231486786}
+B 1 0 {'anchored': (0.012, 10), 'fresh': (0.0134, 4)} 42s
+B 1 1 {'anchored': (0.0159, 28), 'fresh': (0.0157, 13)} 41s
+B 1 2 {'anchored': (0.0117, 6), 'fresh': (0.013, 3)} 42s
+B 2 0 {'anchored': (0.0147, 6), 'fresh': (0.0153, 1)} 42s
+B 2 1 {'anchored': (0.0197, 9), 'fresh': (0.0192, 5)} 43s
+B 2 2 {'anchored': (0.0126, 1), 'fresh': (0.0138, 1)} 42s
+B 3 0 {'anchored': (0.0139, 24), 'fresh': (0.0147, 16)} 43s
+B 3 1 {'anchored': (0.0116, 10), 'fresh': (0.0128, 4)} 42s
+B 3 2 {'anchored': (0.0114, 2), 'fresh': (0.0133, 1)} 42s
+B 4 0 {'anchored': (0.0178, 16), 'fresh': (0.0189, 8)} 42s
+B 4 1 {'anchored': (0.0109, 2), 'fresh': (0.0123, 1)} 42s
+B 4 2 {'anchored': (0.0152, 15), 'fresh': (0.0161, 6)} 42s
+B anchored {'stations': 12, 'station_hours': 5.980364242368771, 'frame_far': 0.013947658872721947, 'frame_far_max': 0.019736156012097196, 'false_alerts': 129, 'per_hour': 21.570592487675, 'ci95': (np.float64(18.009075092577827), np.float64(25.63031119755312)), 'sessions_with_alert': 12, 'block_rate': 0.08984413547843513}
+B fresh {'stations': 12, 'station_hours': 5.980364242368771, 'frame_far': 0.014871430409785657, 'frame_far_max': 0.019175617895505266, 'false_alerts': 63, 'per_hour': 10.534475400957557, 'ci95': (np.float64(8.094980143937201), np.float64(13.47817022846819)), 'sessions_with_alert': 12, 'block_rate': 0.06866308227268592}
+== stream ver0.5 Sun Nov 29 10:23:55 CST 2026
+val ver0.5 dfm6c val_S2 0s
+val ver0.5 dfm6c val_S3 0s
+val ver0.5 dfm6c val_S4 0s
+test ver0.5 dfm6c 1_3 1s
+test ver0.5 dfm6c 1_6 1s
+test ver0.5 dfm6c 1_9 1s
+test ver0.5 dfm6c 1_12 1s
+test ver0.5 dfm6c 1_18 1s
+test ver0.5 dfm6c 1_24 1s
+test ver0.5 dfm6c 1_36 0s
+test ver0.5 dfm6c 2_3 1s
+test ver0.5 dfm6c 2_6 1s
+test ver0.5 dfm6c 2_9 1s
+test ver0.5 dfm6c 2_12 1s
+test ver0.5 dfm6c 2_18 1s
+test ver0.5 dfm6c 2_24 1s
+test ver0.5 dfm6c 2_36 1s
+test ver0.5 dfm6c 3_3 1s
+test ver0.5 dfm6c 3_6 1s
+test ver0.5 dfm6c 3_9 1s
+test ver0.5 dfm6c 3_12 1s
+test ver0.5 dfm6c 3_18 1s
+test ver0.5 dfm6c 3_24 1s
+test ver0.5 dfm6c 3_36 1s
+test ver0.5 dfm6c 4_3 3s
+test ver0.5 dfm6c 4_6 3s
+test ver0.5 dfm6c 4_9 3s
+test ver0.5 dfm6c 4_12 3s
+test ver0.5 dfm6c 4_18 3s
+test ver0.5 dfm6c 4_24 3s
+test ver0.5 dfm6c 4_36 3s
+== all done Sun Nov 29 10:24:43 CST 2026

@@ -1,0 +1,20 @@
+\begin{tabular}{@{}l l r@{}}
+\toprule
+Level & Quantity & Value\\
+\midrule
+Model & parameters & 66{,}038\\
+ & multiply--accumulate operations per frame & 0.19\,M\\
+ & ONNX model file, 32-bit / 8-bit & 0.29 / 0.14\,MB\\
+ & ONNX latency, single frame & 53\,$\mu$s\\
+ & ONNX throughput, batches of 256 & 19\,$\mu$s per frame\\
+\midrule
+Station & state (two references 448\,B, calibration pool 1{,}200\,B, alert and counters 32\,B) & 1.7\,kB\\
+\midrule
+System, 1 station & end-to-end time per frame; offered load; CPU load & 118\,$\mu$s; 89 frames/s; 0.01\\
+System, 8 stations & end-to-end time per frame; offered load; CPU load & 75\,$\mu$s; 723 frames/s; 0.05\\
+System, 32 stations & end-to-end time per frame; offered load; CPU load & 61\,$\mu$s; 2809 frames/s; 0.17\\
+System, 128 stations & end-to-end time per frame; offered load; CPU load & 52\,$\mu$s; 10970 frames/s; 0.57\\
+System, 256 stations & end-to-end time per frame; offered load; CPU load & 49\,$\mu$s; 21984 frames/s; 1.07\\
+System, 512 stations & end-to-end time per frame; offered load; CPU load & 46\,$\mu$s; 44310 frames/s; 2.05\\
+\bottomrule
+\end{tabular}

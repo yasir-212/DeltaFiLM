@@ -1,0 +1,76 @@
+{
+ "runs": [
+  {
+   "N": 1,
+   "frames": 890,
+   "abstained": 38,
+   "sec": 0.10517565800000739,
+   "us_per_frame": 118.17489662922178,
+   "offered_fps": 89.0,
+   "cpu_load": 0.010517565800000739,
+   "batches": 822,
+   "mean_batch": 1.0827250608272505
+  },
+  {
+   "N": 8,
+   "frames": 7228,
+   "abstained": 210,
+   "sec": 0.5438962139996875,
+   "us_per_frame": 75.24850774760479,
+   "offered_fps": 722.8,
+   "cpu_load": 0.054389621399968745,
+   "batches": 2991,
+   "mean_batch": 2.4165830825810763
+  },
+  {
+   "N": 32,
+   "frames": 28089,
+   "abstained": 940,
+   "sec": 1.7268986059998497,
+   "us_per_frame": 61.47953312684146,
+   "offered_fps": 2808.9,
+   "cpu_load": 0.17268986059998498,
+   "batches": 4276,
+   "mean_batch": 6.568989710009355
+  },
+  {
+   "N": 128,
+   "frames": 109697,
+   "abstained": 3724,
+   "sec": 5.723277355999926,
+   "us_per_frame": 52.173508445991466,
+   "offered_fps": 10969.7,
+   "cpu_load": 0.5723277355999926,
+   "batches": 4780,
+   "mean_batch": 22.94916317991632
+  },
+  {
+   "N": 256,
+   "frames": 87936,
+   "abstained": 2674,
+   "sec": 4.294180664999658,
+   "us_per_frame": 48.833022482255934,
+   "offered_fps": 21984.0,
+   "cpu_load": 1.0735451662499145,
+   "batches": 1956,
+   "mean_batch": 44.95705521472393
+  },
+  {
+   "N": 512,
+   "frames": 177239,
+   "abstained": 5168,
+   "sec": 8.202355406000606,
+   "us_per_frame": 46.27850194370656,
+   "offered_fps": 44309.75,
+   "cpu_load": 2.0505888515001516,
+   "batches": 1978,
+   "mean_batch": 89.6051567239636
+  }
+ ],
+ "state": {
+  "references_bytes": 448,
+  "pool_bytes": 1200,
+  "alert_bytes": 16,
+  "counters_bytes": 16
+ }
+}

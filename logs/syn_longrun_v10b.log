@@ -1,0 +1,35 @@
+A 1 400100 cached
+A 2 400200 cached
+A 3 400300 cached
+A 4 400400 cached
+k_b {('anchorfirst', 0.75): (4, 0.00816573843937299), ('anchorfirst', 0.5): (5, 0.017047297538143977), ('anchorfirst', 0.25): (7, 0.0245907776026661)}
+A 1 600100 cached
+A 1 600101 cached
+A 1 600102 cached
+A 2 600200 cached
+A 2 600201 cached
+A 2 600202 cached
+A 3 600300 199s
+A 3 600301 207s
+A 3 600302 210s
+A 4 600400 209s
+A 4 600401 207s
+A 4 600402 207s
+A ('anchorfirst', 0.75) {'kb': 4, 'stations': 12, 'station_hours': 5.9921, 'frame_far': 0.0081, 'frame_far_max': 0.0144, 'fallback': 0.0649, 'flag_gated': 0.0076, 'flag_plain': 0.018, 'false_alerts': 1, 'per_hour': 0.1669, 'ci95': (np.float64(0.004225211804722005), np.float64(0.929834582903235)), 'false_alerts_plain': 64, 'per_hour_plain': 10.6808, 'ci95_plain': (np.float64(8.225490468034891), np.float64(13.639098362919343))}
+A ('anchorfirst', 0.5) {'kb': 5, 'stations': 12, 'station_hours': 5.9881, 'frame_far': 0.0057, 'frame_far_max': 0.014, 'fallback': 0.0958, 'flag_gated': 0.0173, 'flag_plain': 0.0243, 'false_alerts': 5, 'per_hour': 0.835, 'ci95': (np.float64(0.27111869585100373), np.float64(1.9485860770730823)), 'false_alerts_plain': 55, 'per_hour_plain': 9.1849, 'ci95_plain': (np.float64(6.919308880799671), np.float64(11.955384298085479))}
+A ('anchorfirst', 0.25) {'kb': 7, 'stations': 12, 'station_hours': 5.9766, 'frame_far': 0.0044, 'frame_far_max': 0.0111, 'fallback': 0.1779, 'flag_gated': 0.0245, 'flag_plain': 0.026, 'false_alerts': 0, 'per_hour': 0.0, 'ci95': (0.0, np.float64(0.6172213882382358)), 'false_alerts_plain': 0, 'per_hour_plain': 0.0, 'ci95_plain': (0.0, np.float64(0.6172213882382358))}
+B 1 600100 209s
+B 1 600101 201s
+B 1 600102 215s
+B 2 600200 209s
+B 2 600201 215s
+B 2 600202 201s
+B 3 600300 196s
+B 3 600301 198s
+B 3 600302 207s
+B 4 600400 213s
+B 4 600401 245s
+B 4 600402 247s
+B ('anchorfirst', 0.75) {'kb': 4, 'stations': 12, 'station_hours': 5.9921, 'frame_far': 0.0066, 'frame_far_max': 0.0132, 'fallback': 0.0644, 'flag_gated': 0.0064, 'flag_plain': 0.0148, 'false_alerts': 0, 'per_hour': 0.0, 'ci95': (0.0, np.float64(0.6156258482326046)), 'false_alerts_plain': 25, 'per_hour_plain': 4.1722, 'ci95_plain': (np.float64(2.7000109002607013), np.float64(6.158951563169389))}
+B ('anchorfirst', 0.5) {'kb': 5, 'stations': 12, 'station_hours': 5.9881, 'frame_far': 0.0041, 'frame_far_max': 0.0078, 'fallback': 0.0947, 'flag_gated': 0.0136, 'flag_plain': 0.018, 'false_alerts': 1, 'per_hour': 0.167, 'ci95': (np.float64(0.0042280188637775495), np.float64(0.9304523272215626)), 'false_alerts_plain': 20, 'per_hour_plain': 3.34, 'ci95_plain': (np.float64(2.040132198207937), np.float64(5.158291923417511))}
+B ('anchorfirst', 0.25) {'kb': 7, 'stations': 12, 'station_hours': 5.9766, 'frame_far': 0.0026, 'frame_far_max': 0.0073, 'fallback': 0.1741, 'flag_gated': 0.0152, 'flag_plain': 0.0157, 'false_alerts': 0, 'per_hour': 0.0, 'ci95': (0.0, np.float64(0.6172213882382358)), 'false_alerts_plain': 0, 'per_hour_plain': 0.0, 'ci95_plain': (0.0, np.float64(0.6172213882382358))}

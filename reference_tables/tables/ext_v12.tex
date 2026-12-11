@@ -1,0 +1,20 @@
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+ & & \multicolumn{4}{c}{Arm A: zero-shot, 15 streams} & \multicolumn{2}{c}{Arm B: re-trained, 5}\\
+\cmidrule(lr){3-6}\cmidrule(l){7-8}
+Class & Detector & AUC & AUC, C2$^\star$ & $P_D$ (\%) & FAR (\%) & AUC & AUC, C2$^\star$\\
+\midrule
+Power-blind & Pearson~\cite{liu2018finegrained} & .941 & .941 & 0.7 & 0.5 & .957 & .957\\
+ & CNN-Siamese~\cite{guo2025synthetic} & .954 & .954 & 12.9 & 0.7 & .956 & .956\\
+ & DeltaFiLM-CSI & .955 & .955 & 14.7 & 0.8 & .968 & .968\\
+ & DeltaFiLM-I & .961 & \textbf{.961} & 30.8 & 1.0 & .972 & \textbf{.972}\\
+\addlinespace[2pt]
+Context & Pair-MLP+ctx, conv. & .976 & .893 & 69.1 & 1.4 & \textbf{.990} & .937\\
+ & Pair-MLP+ctx, ACA & .978 & .915 & 69.0 & 2.2 & .987 & .944\\
+ & DeltaFiLM, ACA & .982 & .955 & 66.5 & 0.8 & .980 & .956\\
+\addlinespace[2pt]
+Certified & \textbf{DeltaFiLM-C} & \textbf{.983} & .956 & 69.1 & 1.1 & .985 & .969\\
+\midrule
+ & DeltaFiLM-C, certified floor $F$ & & .956 & & & & .968\\
+\bottomrule
+\end{tabular}

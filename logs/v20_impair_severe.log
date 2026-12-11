@@ -1,0 +1,13 @@
+severe|pearson {'auc_clean': 0.8915, 'auc_adv': 0.8915, 'pd_clean': 0.3532, 'pd_adv': 0.3532, 'far': 0.0103}
+severe|litenp {'auc_clean': 0.9086, 'auc_adv': 0.9086, 'pd_clean': 0.4604, 'pd_adv': 0.4604, 'far': 0.01}
+severe|litenp_tuned {'auc_clean': 0.9146, 'auc_adv': 0.9146, 'pd_clean': 0.4643, 'pd_adv': 0.4643, 'far': 0.0097}
+severe|cnn {'auc_clean': 0.9405, 'auc_adv': 0.9405, 'pd_clean': 0.5054, 'pd_adv': 0.5054, 'far': 0.0099}
+severe|cnn_tuned {'auc_clean': 0.9471, 'auc_adv': 0.9471, 'pd_clean': 0.5583, 'pd_adv': 0.5583, 'far': 0.01}
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+severe|fcn {'auc_clean': 0.911, 'auc_adv': 0.911, 'pd_clean': 0.3958, 'pd_adv': 0.3958, 'far': 0.0102}
+severe|fcn_tuned {'auc_clean': 0.9109, 'auc_adv': 0.9109, 'pd_clean': 0.4154, 'pd_adv': 0.4154, 'far': 0.0097}
+severe|mlp_ctx {'auc_clean': 0.9707, 'auc_adv': 0.91, 'pd_clean': 0.7007, 'pd_adv': 0.3641, 'far': 0.0102}
+severe|dfm5 {'auc_clean': 0.9686, 'auc_adv': 0.9541, 'pd_clean': 0.722, 'pd_adv': 0.6388, 'far': 0.0102}
+severe|dfm2i {'auc_clean': 0.9573, 'auc_adv': 0.9573, 'pd_clean': 0.6737, 'pd_adv': 0.6737, 'far': 0.0105}
+severe|dfm6c {'auc_clean': 0.9643, 'auc_adv': 0.9558, 'pd_clean': 0.7114, 'pd_adv': 0.6519, 'far': 0.01}

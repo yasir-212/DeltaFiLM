@@ -1,0 +1,3 @@
+{'name': 'hyb_aca', 'seed': '0', 'mixed': 0.9178683331796978, 'mixed_forged': 0.9033167207843196, 'short': 0.994171114647899, 'short_forged': 0.9874209264244849, 'epochs': 33, 'params': 66165, 'sec': 153}
+{'name': 'mlp_ctx_aca', 'seed': '1', 'mixed': 0.9218932428407065, 'mixed_forged': 0.909599266605747, 'short': 0.9943965304787215, 'short_forged': 0.9867624352067544, 'epochs': 39, 'params': 29057, 'sec': 15}
+{'name': 'hyb_aca', 'seed': '1', 'mixed': 0.9237116316496582, 'mixed_forged': 0.9083535595769842, 'short': 0.9944718527173793, 'short_forged': 0.9875117940897349, 'epochs': 31, 'params': 66165, 'sec': 146}

@@ -1,0 +1,37 @@
+{
+ "name": "Home/csi_app_home_test_s00.csv|B6:AC:A7:24:A8:13->D8:5B:2A:44:3C:1F",
+ "frames": 2341,
+ "span_h": 1.6304705847222223,
+ "q": {
+  "0.75": {
+   "kb": 4,
+   "hours": 1.6260399119444446,
+   "decisions": 42,
+   "rejections": 1,
+   "unprot": 516,
+   "abst": 474,
+   "false_alerts": 0,
+   "false_alerts_plain": 0
+  },
+  "0.5": {
+   "kb": 5,
+   "hours": 1.562085855,
+   "decisions": 67,
+   "rejections": 0,
+   "unprot": 1043,
+   "abst": 976,
+   "false_alerts": 0,
+   "false_alerts_plain": 0
+  },
+  "0.25": {
+   "kb": 7,
+   "hours": 1.3875868813888887,
+   "decisions": 48,
+   "rejections": 0,
+   "unprot": 1329,
+   "abst": 1281,
+   "false_alerts": 0,
+   "false_alerts_plain": 0
+  }
+ }
+}

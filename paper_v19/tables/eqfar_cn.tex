@@ -1,0 +1,23 @@
+\begin{tabular}{@{}l ccccc@{}}
+\toprule
+Detection rate (\%) at FAR & 0.5\% & 1\% & 2\% & 5\% & 10\%\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Guarantee of DeltaFiLM-C (holds for every power attack)}}\\
+certified floor (Thm.~\ref{thm:floor}) & 73.3 & 81.4 & 87.6 & 92.7 & 95.7\\
+95\% lower confidence bound (Prop.~\ref{prop:finite}) & 71.8 & 79.9 & 86.1 & 91.3 & 94.2\\
+\quad dependence-robust (Prop.~\ref{prop:janson}) & 69.1 & 77.2 & 84.3 & 89.5 & 92.4\\
+\quad capture-level cluster bootstrap & 68.8 & 77.9 & 84.6 & 90.5 & 94.3\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Detection under the adaptive attack C2$^\star$}}\\
+\textbf{DeltaFiLM-C (ours)} & \textbf{73.8} & \textbf{81.7} & \textbf{87.8} & \textbf{92.9} & 95.8\\
+\textbf{Pair-MLP-C (ours)} & 70.0 & 78.9 & 85.5 & 92.8 & \textbf{95.9}\\
+\textbf{DeltaFiLM (ours)} & 72.5 & 80.4 & 86.3 & 92.3 & 95.1\\
+Pair-MLP+ctx, adv.\ ACA (ours) & 66.5 & 75.7 & 83.6 & 91.1 & 94.8\\
+Pair-MLP+ctx, ACA (ours) & 56.8 & 69.4 & 77.0 & 86.9 & 92.0\\
+Pair-MLP+ctx, conventional & 43.1 & 55.7 & 65.6 & 77.4 & 85.6\\
+DeltaFiLM-CSI (power-blind) & 71.3 & 77.9 & 84.8 & 91.4 & 95.1\\
+CNN-Siamese~\cite{guo2025synthetic} (power-blind) & 62.3 & 71.5 & 77.7 & 85.9 & 91.2\\
+\midrule
+$\delta$ of DeltaFiLM-C (pp) & 0.06 & 0.14 & 0.22 & 0.37 & 0.77\\
+\bottomrule
+\end{tabular}

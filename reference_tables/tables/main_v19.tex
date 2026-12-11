@@ -1,0 +1,31 @@
+\begin{tabular}{@{}l c c c c c c c r@{}}
+\toprule
+ & \multicolumn{3}{c}{$\Pshort$ AUC} & EER & \multicolumn{2}{c}{$P_D$ (\%) at FAR} & $\Pmixed$ & \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-7}
+Detector & mean$\pm$sd & min & $0.25\lambda_0$ & (\%) & 0.5\% & 1\% & AUC & Params\\
+\midrule
+Pearson~\cite{liu2018finegrained} & .9157 & .743 & .851 & 16.3 & 38.6 & 44.9 & .7364 & 0\\
+NP, age-whitened~\cite{xiao2008timevariant} & .9340 & .781 & .882 & 14.0 & 40.6 & 49.7 & .7424 & 0\\
+NeuralPred (adapt.~\cite{guo2026consecutive,cheng2026apeg}) & .9392$\pm$.0010 & .797 & .886 & 13.5 & 47.9 & 53.6 & .7702 & 66,611\\
+\addlinespace[2pt]
+LiteNP-Net~\cite{guo2026litenp} & .9263$\pm$.0019 & .806 & .873 & 14.8 & 52.5 & 61.1 & .7696 & 4,234\\
+LiteNP-Net, tuned & .9379$\pm$.0013 & .818 & .892 & 13.3 & 56.5 & 62.7 & .7773 & 9,130\\
+CNN-Siamese~\cite{guo2025synthetic} & .9630$\pm$.0029 & .849 & .928 & 9.4 & 62.1 & 71.3 & .7739 & 56,100\\
+CNN-Siamese, tuned & .9676$\pm$.0019 & .865 & .937 & 8.6 & 63.3 & 71.1 & .7785 & 476,228\\
+FCN-Siamese~\cite{zhang2025sliding} & .9559$\pm$.0019 & .862 & .923 & 10.7 & 49.3 & 60.6 & .7693 & 264,708\\
+FCN-Siamese, tuned & .9554$\pm$.0008 & .861 & .922 & 10.8 & 50.8 & 60.9 & .7693 & 264,708\\
+\addlinespace[2pt]
+Pair-MLP (CSI) & .9748$\pm$.0012 & .900 & .952 & 7.1 & 63.7 & 75.0 & .7963 & 28,417\\
+DeltaFiLM-CSI & .9748$\pm$.0018 & .901 & .952 & 7.1 & 70.1 & 77.7 & .7938 & 54,468\\
+\addlinespace[2pt]
+Pair-MLP+ctx, conventional & .9819$\pm$.0017 & .937 & .967 & 5.9 & 71.8 & 80.2 & .8374 & 29,057\\
+\addlinespace[2pt]
+Pair-MLP+ctx, ACA & \textbf{.9848}$\pm$.0005 & \textbf{.944} & \textbf{.972} & 5.2 & 72.5 & 82.5 & \textbf{.8424} & 29,057\\
+Pair-MLP+ctx, adv.\ ACA & .9846$\pm$.0010 & .937 & .970 & \textbf{5.0} & 74.6 & 82.9 & .8404 & 140,801\\
+\textbf{DeltaFiLM} (ours) & .9830$\pm$.0009 & .931 & .966 & 5.5 & 77.4 & \textbf{85.1} & .8362 & 66,165\\
+\addlinespace[2pt]
+DeltaFiLM-I (power-blind) & .9806$\pm$.0009 & .918 & .962 & 6.0 & 74.4 & 81.8 & .8264 & 65,653\\
+\textbf{Pair-MLP-C} & .9825$\pm$.0010 & .922 & .965 & 5.5 & 73.5 & 81.7 & .8353 & 140,418\\
+\textbf{DeltaFiLM-C} (ours, certified) & .9827$\pm$.0015 & .928 & .965 & 5.6 & \textbf{77.8} & 84.8 & .8330 & 66,038\\
+\bottomrule
+\end{tabular}

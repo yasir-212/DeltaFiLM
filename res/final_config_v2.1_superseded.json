@@ -1,0 +1,182 @@
+{
+ "frozen_note": "All choices selected on validation blocks of the training captures (res/sweep1.csv). Test files not used for any choice.",
+ "regime_primary": "HY",
+ "regime_secondary": "AG",
+ "test_protocols": {
+  "short": "age-matched reference/probe, ages [5,15) ms, 1 ms bins",
+  "mixed": "age-matched, ages [5,100] ms",
+  "legacy": "source consecutive-pair protocol (timing-confounded)",
+  "wide": "age-matched [5,400] ms, K=40 (aging curve)"
+ },
+ "calibration": "thresholds = (1-FAR) quantile of legitimate validation pair scores in the protocol's age range; no attacker data",
+ "methods": {
+  "dfm": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_csi": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_concat": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "concat"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_film": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_film3": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0,
+    1,
+    2
+   ],
+   "max_steps": 120
+  },
+  "dfm_age": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "film"
+   },
+   "ctx": [
+    0
+   ],
+   "max_steps": 120
+  },
+  "dfm_norel": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "rel_mode": "none"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_diffonly": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "emb_mode": "diff"
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "dfm_stdconv": {
+   "arch": "deltafilm",
+   "kw": {
+    "ctx_mode": "split",
+    "standard_conv": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  },
+  "cnn": {
+   "arch": "cnn",
+   "kw": {
+    "channels": [
+     16,
+     32
+    ],
+    "embed": 32
+   },
+   "loss": "contrastive",
+   "max_steps": 120
+  },
+  "fcn": {
+   "arch": "fcn",
+   "kw": {},
+   "loss": "contrastive",
+   "max_steps": 120,
+   "epochs": 15,
+   "patience": 4
+  },
+  "litenp": {
+   "arch": "litenp",
+   "kw": {},
+   "max_steps": 120
+  },
+  "mlp": {
+   "arch": "mlp",
+   "kw": {},
+   "max_steps": 120
+  },
+  "mlp_ctx": {
+   "arch": "mlp",
+   "kw": {
+    "use_ctx": true
+   },
+   "ctx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_steps": 120
+  }
+ },
+ "revision": "v2.1 (14:35, before any DeltaFiLM test scores existed): on validation, the gradient-boosting baseline with SNR/dRSSI context (0.9165) exceeded the v2.0 FiLM-only context design (0.8845). Context fusion was revised on validation only (res/val_v21.csv): FiLM on nuisance state (age, SNR_ref, SNR_probe) + direct evidence path (all 5 ctx incl. dRSSI, |dRSSI|). Baseline test scores (cnn, litenp, classical, gbdt) existed on disk but were not inspected before this freeze."
+}

@@ -1,0 +1,2 @@
+dfm7c_cap mixed {'auc': 0.9834, 'auc_c2': 0.9575, 'floor': 0.9551, 'pd': 0.7939, 'pd_c2': 0.4095}
+dfm7c_cap short {'auc': 1.0, 'auc_c2': 0.9985, 'floor': 0.9984, 'pd': 1.0, 'pd_c2': 0.9795}

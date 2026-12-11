@@ -1,0 +1,6 @@
+{'variant': 'dfm4_r', 'seed': 0, 'val_clean': 0.9199459353285228, 'val_forged': 0.89546998376067, 'val_adaptive': 0.8687090651647456, 'sel_val': 0.9023534583333332, 'epochs': 13, 'params': 66165, 'sec': 69.84235453605652}
+{'variant': 'dfm4_r', 'seed': 1, 'val_clean': 0.9211056850473965, 'val_forged': 0.9047333473581894, 'val_adaptive': 0.8794768478735366, 'sel_val': 0.904566923611111, 'epochs': 29, 'params': 66165, 'sec': 153.82515859603882}
+{'variant': 'dfm4_adv', 'seed': 0, 'val_clean': 0.9202502719874094, 'val_forged': 0.9033483476184309, 'val_adaptive': 0.8948078385948092, 'sel_val': 0.8985738300971644, 'epochs': 21, 'params': 66165, 'sec': 245.5960509777069}
+{'variant': 'dfm4_adv', 'seed': 1, 'val_clean': 0.9171475104668579, 'val_forged': 0.9007395453231162, 'val_adaptive': 0.8934433588184215, 'sel_val': 0.8982103107321747, 'epochs': 17, 'params': 66165, 'sec': 188.5100486278534}
+{'variant': 'cert_adv', 'seed': 0, 'val_clean': 0.9095614612649688, 'val_forged': 0.8964684177401302, 'val_adaptive': 0.8943229985687494, 'sel_val': 0.8970544046311881, 'epochs': 18, 'params': 66038, 'sec': 126.70886611938477}
+{'variant': 'cert_adv', 'seed': 1, 'val_clean': 0.9113935039943654, 'val_forged': 0.8977028621818729, 'val_adaptive': 0.8951815265154067, 'sel_val': 0.8963670870056037, 'epochs': 19, 'params': 66038, 'sec': 126.43478655815125}

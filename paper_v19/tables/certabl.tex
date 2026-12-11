@@ -1,0 +1,11 @@
+\begin{tabular}{@{}l ccccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{AUC} & \multicolumn{2}{c}{$P_D$@1\% (\%)}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-8}
+State in $s^{\rm C}$ & clean & C2$^\star$ & $s^{\rm C}$ & $F$ & $\rho$ & floor & C2$^\star$\\
+\midrule
+FiLM (DeltaFiLM-C) & \textbf{0.9855} & \textbf{0.9826} & \textbf{0.9833} & \textbf{0.9820} & \textbf{0.0013} & \textbf{81.4} & \textbf{81.7}\\
+late concat. & 0.9854 & 0.9801 & 0.9819 & 0.9779 & 0.0039 & 78.3 & 79.9\\
+none & 0.9854 & 0.9784 & 0.9805 & 0.9594 & 0.0210 & 64.2 & 79.4\\
+\bottomrule
+\end{tabular}

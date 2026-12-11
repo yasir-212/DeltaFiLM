@@ -1,0 +1,21 @@
+{'kind': 'lin', 'L': 1, 'gamma': 1.0, 'score': 'wnp', 'val_auc': 0.8320017131993431}
+{'kind': 'lin', 'L': 1, 'gamma': 1.0, 'score': 'pearson', 'val_auc': 0.8295915022715}
+{'kind': 'lin', 'L': 2, 'gamma': 0.5, 'score': 'wnp', 'val_auc': 0.7801398761700978}
+{'kind': 'lin', 'L': 2, 'gamma': 0.5, 'score': 'pearson', 'val_auc': 0.8200241519203856}
+{'kind': 'lin', 'L': 2, 'gamma': 1.0, 'score': 'wnp', 'val_auc': 0.7415784764779437}
+{'kind': 'lin', 'L': 2, 'gamma': 1.0, 'score': 'pearson', 'val_auc': 0.7981057673637367}
+{'kind': 'lin', 'L': 3, 'gamma': 0.5, 'score': 'wnp', 'val_auc': 0.8144052068589541}
+{'kind': 'lin', 'L': 3, 'gamma': 0.5, 'score': 'pearson', 'val_auc': 0.8364326312575904}
+{'kind': 'lin', 'L': 3, 'gamma': 1.0, 'score': 'wnp', 'val_auc': 0.7866093065487401}
+{'kind': 'lin', 'L': 3, 'gamma': 1.0, 'score': 'pearson', 'val_auc': 0.8234957850807579}
+{'kind': 'lin', 'L': 5, 'gamma': 0.5, 'score': 'wnp', 'val_auc': 0.8300616207670841}
+{'kind': 'lin', 'L': 5, 'gamma': 0.5, 'score': 'pearson', 'val_auc': 0.8403822281513392}
+{'kind': 'lin', 'L': 5, 'gamma': 1.0, 'score': 'wnp', 'val_auc': 0.8151400984148097}
+{'kind': 'lin', 'L': 5, 'gamma': 1.0, 'score': 'pearson', 'val_auc': 0.8350792568953951}
+{'kind': 'lin', 'L': 8, 'gamma': 0.5, 'score': 'wnp', 'val_auc': 0.8279837190912703}
+{'kind': 'lin', 'L': 8, 'gamma': 0.5, 'score': 'pearson', 'val_auc': 0.8354404445743047}
+{'kind': 'lin', 'L': 8, 'gamma': 1.0, 'score': 'wnp', 'val_auc': 0.8179879096356791}
+{'kind': 'lin', 'L': 8, 'gamma': 1.0, 'score': 'pearson', 'val_auc': 0.832780616401991}
+{'kind': 'neural', 'L': 2, 'val_mse': 0.04413750022649765, 'val_auc': 0.84788102591442}
+{'kind': 'neural', 'L': 4, 'val_mse': 0.04393135383725166, 'val_auc': 0.84760307193747}
+{'kind': 'neural', 'L': 8, 'val_mse': 0.04469473287463188, 'val_auc': 0.8450244608139076}

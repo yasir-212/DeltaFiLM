@@ -1,0 +1,29 @@
+eval dfm6c A
+eval dfm6c B
+eval mlp6c A
+eval mlp6c B
+eval dfm5 A
+eval dfm5 B
+eval dfm3_csi A
+eval dfm3_csi B
+eval mlp_ctx A
+eval mlp_ctx B
+eval mlp_ctx_adv A
+eval mlp_ctx_adv B
+eval cnn A
+eval cnn B
+dfm6c        A short auc 0.9919 e2e 0.9868 pd1 0.894->0.855 | mixed auc 0.8650 | sc 0.9908 floor1 0.876 e2e-floor1 0.845 low 0.560
+dfm6c        B short auc 0.9862 e2e 0.9803 pd1 0.829->0.781 | mixed auc 0.8535 | sc 0.9846 floor1 0.810 e2e-floor1 0.773 low 0.593
+mlp6c        A short auc 0.9929 e2e 0.9900 pd1 0.889->0.864 | mixed auc 0.8624 | sc 0.9914 floor1 0.867 e2e-floor1 0.858 low 0.519
+mlp6c        B short auc 0.9852 e2e 0.9812 pd1 0.801->0.773 | mixed auc 0.8413 | sc 0.9828 floor1 0.771 e2e-floor1 0.767 low 0.515
+dfm5         A short auc 0.9928 e2e 0.9876 pd1 0.901->0.855 | mixed auc 0.8650
+dfm5         B short auc 0.9885 e2e 0.9814 pd1 0.845->0.791 | mixed auc 0.8566
+dfm3_csi     A short auc 0.9880 e2e 0.9806 pd1 0.877->0.841 | mixed auc 0.8382
+dfm3_csi     B short auc 0.9797 e2e 0.9729 pd1 0.816->0.773 | mixed auc 0.8305
+mlp_ctx      A short auc 0.9933 e2e 0.9778 pd1 0.901->0.780 | mixed auc 0.8646
+mlp_ctx      B short auc 0.9865 e2e 0.9618 pd1 0.832->0.681 | mixed auc 0.8443
+mlp_ctx_adv  A short auc 0.9942 e2e 0.9891 pd1 0.909->0.859 | mixed auc 0.8645
+mlp_ctx_adv  B short auc 0.9889 e2e 0.9803 pd1 0.836->0.772 | mixed auc 0.8459
+cnn          A short auc 0.9856 e2e 0.9808 pd1 0.848->0.805 | mixed auc 0.8385
+cnn          B short auc 0.9721 e2e 0.9651 pd1 0.727->0.699 | mixed auc 0.8182
+syn-done

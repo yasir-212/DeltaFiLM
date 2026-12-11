@@ -1,0 +1,9 @@
+{'heldout': 1, 'method': 'dfm6c', 'seed': 0, 'auc_short': 0.9717327351822299, 'auc_mixed': 0.7071543199377077}
+{'heldout': 1, 'method': 'mlp6c', 'seed': 0, 'auc_short': 0.9695421838617523, 'auc_mixed': 0.6975005059201954}
+{'heldout': 2, 'method': 'dfm6c', 'seed': 0, 'auc_short': 0.9908305408173971, 'auc_mixed': 0.8895397532380521}
+{'heldout': 2, 'method': 'mlp6c', 'seed': 0, 'auc_short': 0.989794410934277, 'auc_mixed': 0.8669831458654299}
+{'heldout': 3, 'method': 'dfm6c', 'seed': 0, 'auc_short': 0.9739899747483495, 'auc_mixed': 0.8351612063949274}
+{'heldout': 3, 'method': 'mlp6c', 'seed': 0, 'auc_short': 0.9790912013036033, 'auc_mixed': 0.8320494093804808}
+{'heldout': 4, 'method': 'dfm6c', 'seed': 0, 'auc_short': 0.9697730055472354, 'auc_mixed': 0.8373992115962218}
+{'heldout': 4, 'method': 'mlp6c', 'seed': 0, 'auc_short': 0.9725013742510662, 'auc_mixed': 0.8323574889869813}
+V5B_DONE

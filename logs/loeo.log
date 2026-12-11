@@ -1,0 +1,36 @@
+{'heldout': 1, 'method': 'dfm', 'seed': 0, 'auc_short': 0.9609187998615506, 'auc_mixed': 0.6915691892832413}
+{'heldout': 1, 'method': 'dfm', 'seed': 1, 'auc_short': 0.9575377794943496, 'auc_mixed': 0.695384721686539}
+{'heldout': 1, 'method': 'dfm_csi', 'seed': 0, 'auc_short': 0.9567614060084318, 'auc_mixed': 0.6575421333592864}
+{'heldout': 1, 'method': 'cnn', 'seed': 0, 'auc_short': 0.9468635061775537, 'auc_mixed': 0.6549705582527764}
+{'heldout': 1, 'method': 'mlp_ctx', 'seed': 0, 'auc_short': 0.9678671671932471, 'auc_mixed': 0.6985946881271834}
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+{'heldout': 1, 'method': 'gbdt_ctx', 'seed': 0, 'auc_short': 0.9559426109305527, 'auc_mixed': 0.6905494650662548}
+{'heldout': 1, 'method': 'pearson', 'seed': 0, 'auc_short': 0.8968714863966403, 'auc_mixed': 0.6194024563467352}
+{'heldout': 2, 'method': 'dfm', 'seed': 0, 'auc_short': 0.995302294257732, 'auc_mixed': 0.8873129194966477}
+{'heldout': 2, 'method': 'dfm', 'seed': 1, 'auc_short': 0.9932869767939769, 'auc_mixed': 0.8833584083372781}
+{'heldout': 2, 'method': 'dfm_csi', 'seed': 0, 'auc_short': 0.989569081557632, 'auc_mixed': 0.8377159592150331}
+{'heldout': 2, 'method': 'cnn', 'seed': 0, 'auc_short': 0.9850720288476411, 'auc_mixed': 0.8141014654392069}
+{'heldout': 2, 'method': 'mlp_ctx', 'seed': 0, 'auc_short': 0.9803271821893916, 'auc_mixed': 0.8623459951616903}
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+{'heldout': 2, 'method': 'gbdt_ctx', 'seed': 0, 'auc_short': 0.9733238623722341, 'auc_mixed': 0.8359212270897006}
+{'heldout': 2, 'method': 'pearson', 'seed': 0, 'auc_short': 0.9635430835451079, 'auc_mixed': 0.796504500234856}
+{'heldout': 3, 'method': 'dfm', 'seed': 0, 'auc_short': 0.9639215746979443, 'auc_mixed': 0.8293080369164618}
+{'heldout': 3, 'method': 'dfm', 'seed': 1, 'auc_short': 0.9652251604831289, 'auc_mixed': 0.8352047938463356}
+{'heldout': 3, 'method': 'dfm_csi', 'seed': 0, 'auc_short': 0.9428359175544782, 'auc_mixed': 0.7916737371209088}
+{'heldout': 3, 'method': 'cnn', 'seed': 0, 'auc_short': 0.9478814216649589, 'auc_mixed': 0.7944915610068726}
+{'heldout': 3, 'method': 'mlp_ctx', 'seed': 0, 'auc_short': 0.982443901409536, 'auc_mixed': 0.8507766841571263}
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+{'heldout': 3, 'method': 'gbdt_ctx', 'seed': 0, 'auc_short': 0.9845751128519077, 'auc_mixed': 0.8568593418275335}
+{'heldout': 3, 'method': 'pearson', 'seed': 0, 'auc_short': 0.918928871721591, 'auc_mixed': 0.7835596518317148}
+{'heldout': 4, 'method': 'dfm', 'seed': 0, 'auc_short': 0.971125780518428, 'auc_mixed': 0.8329677419707818}
+{'heldout': 4, 'method': 'dfm', 'seed': 1, 'auc_short': 0.9696149664714238, 'auc_mixed': 0.8380409620799141}
+{'heldout': 4, 'method': 'dfm_csi', 'seed': 0, 'auc_short': 0.9525593616933506, 'auc_mixed': 0.8006209162946805}
+{'heldout': 4, 'method': 'cnn', 'seed': 0, 'auc_short': 0.9405278997879412, 'auc_mixed': 0.791605538134977}
+{'heldout': 4, 'method': 'mlp_ctx', 'seed': 0, 'auc_short': 0.9748128509165952, 'auc_mixed': 0.8415987735271621}
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+{'heldout': 4, 'method': 'gbdt_ctx', 'seed': 0, 'auc_short': 0.9673164979644139, 'auc_mixed': 0.8186643231456863}
+{'heldout': 4, 'method': 'pearson', 'seed': 0, 'auc_short': 0.8834293349007272, 'auc_mixed': 0.7461338448191922}

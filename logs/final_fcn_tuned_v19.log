@@ -1,0 +1,5 @@
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+fcn_tuned_s0 val 0.842 ep 21 904s
+fcn_tuned_s1 val 0.8447 ep 22 777s
+fcn_tuned_s2 val 0.8462 ep 24 976s

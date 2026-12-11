@@ -1,0 +1,16 @@
+\begin{tabular}{@{}l r r r r r@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Latency ($\mu$s)} & Throughput\\
+\cmidrule(lr){4-5}
+Model & Params & MACs & eager & ONNX & (frames/s)\\
+\midrule
+LiteNP-Net~\cite{guo2026litenp} & 4,234 & 4,233 & 31 & 9 & --\\
+CNN-Siamese~\cite{guo2025synthetic} & 56,100 & 481,440 & 158 & 28 & 61,600\\
+FCN-Siamese~\cite{zhang2025sliding} & 264,708 & 26,843,136 & 995 & 481 & --\\
+Pair-MLP+ctx (adv.\ ACA) & 140,801 & 138,880 & 65 & 16 & --\\
+DeltaFiLM-CSI & 54,468 & 183,416 & 854 & 45 & --\\
+\textbf{DeltaFiLM} & 66,165 & 194,728 & 733 & 50 & 49,800\\
+\textbf{DeltaFiLM-C} & 66,038 & 194,584 & 837 & 53 & 47,400\\
+\textbf{Pair-MLP-C} & 140,418 & 138,464 & 103 & 21 & 195,800\\
+\bottomrule
+\end{tabular}

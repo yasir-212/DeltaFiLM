@@ -1,0 +1,6 @@
+{'variant': 'cert_aca_adsel', 'seed': 0, 'val_clean': 0.9181425747854792, 'val_forged': 0.9020099119775346, 'val_adaptive': 0.8961762997526265, 'sel_val': 0.8956807361111112, 'epochs': 12, 'params': 66038, 'sec': 200.75451493263245}
+{'variant': 'cert_aca_adsel', 'seed': 1, 'val_clean': 0.9132480811566221, 'val_forged': 0.8966090504468417, 'val_adaptive': 0.8906810769757397, 'sel_val': 0.8956379305555555, 'epochs': 13, 'params': 66038, 'sec': 669.5651791095734}
+{'variant': 'cert_aca', 'seed': 0, 'val_clean': 0.9181425747854792, 'val_forged': 0.9020099119775346, 'val_adaptive': 0.8961762997526265, 'sel_val': 0.8987853194444445, 'epochs': 12, 'params': 66038, 'sec': 178.58798098564148}
+{'variant': 'cert_aca', 'seed': 1, 'val_clean': 0.9147157293782574, 'val_forged': 0.8955053874081337, 'val_adaptive': 0.8881854096274914, 'sel_val': 0.8984136736111111, 'epochs': 9, 'params': 66038, 'sec': 138.41571021080017}
+{'variant': 'cert_noaca', 'seed': 0, 'val_clean': 0.9180509267766483, 'val_forged': 0.8687363821176417, 'val_adaptive': 0.8404332518880784, 'sel_val': 0.913320236111111, 'epochs': 10, 'params': 66038, 'sec': 148.53654670715332}
+{'variant': 'cert_noaca', 'seed': 1, 'val_clean': 0.9220457224666349, 'val_forged': 0.8771075447263375, 'val_adaptive': 0.8476480493732028, 'sel_val': 0.9126416111111112, 'epochs': 13, 'params': 66038, 'sec': 203.13597345352173}

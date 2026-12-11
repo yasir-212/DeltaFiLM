@@ -1,0 +1,68 @@
+{
+ "dfmBe": {
+  "mean_floor_pm30": 0.9455177279287544,
+  "per_stream": {
+   "Home/csi_app_home_test_s00.csv|3C:15:C2:E8:F1:82->44:01:BB:B6:C8:7A": 0.9543470620911698,
+   "Home/csi_app_home_test_s00.csv|74:EB:80:A6:41:0A->8C:15:C7:4E:17:90": 0.9998111321476117,
+   "Home/csi_app_home_test_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": 0.9905047361918272,
+   "Home/csi_app_home_test_s00.csv|A4:77:33:A2:AB:22->AC:74:B1:89:60:39": 0.9628105471726871,
+   "Home/csi_app_home_test_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": 0.7874852420306966,
+   "Home/csi_app_home_training_s00.csv|82:E7:FB:7D:98:CA->8C:15:C7:4E:17:90": 0.9877209020778446,
+   "Home/csi_app_home_training_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": 0.9957600310528633,
+   "Home/csi_app_home_training_s00.csv|9C:E0:63:ED:B5:61->AC:74:B1:89:60:39": 0.8005654936871868,
+   "Home/csi_app_home_training_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": 0.9726520078655408,
+   "Home/csi_app_home_training_s00.csv|B6:AC:A7:24:A8:13->D8:5B:2A:44:3C:1F": 0.9711652794292509,
+   "Home/csi_app_home_training_s01.csv|82:E7:FB:7D:98:CA->8C:15:C7:4E:17:90": 0.9434893736213718,
+   "Home/csi_app_home_training_s01.csv|8C:15:C7:4E:17:90->A4:77:33:A2:AB:22": 0.9893891447124108,
+   "Home/csi_app_home_training_s01.csv|A4:77:33:A2:AB:22->AC:74:B1:89:60:39": 0.9108838568298028,
+   "Home/csi_app_home_training_s01.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": 0.9525215044695564,
+   "Home/csi_app_home_training_s01.csv|B6:AC:A7:24:A8:13->44:01:BB:B6:C8:7A": 0.9636596055514974
+  },
+  "diff": {
+   "mean": 0.010264223889523543,
+   "ci": [
+    -0.00461806524259413,
+    0.025146513021641215
+   ],
+   "p_one": 0.07122648596425604,
+   "p_two": 0.14245297192851208,
+   "wins": 12,
+   "n": 15
+  },
+  "p_bench_one": 0.021475636994768146,
+  "p_fisher": 0.011445834325120053
+ },
+ "dfmB": {
+  "mean_floor_pm30": 0.9398111427827615,
+  "per_stream": {
+   "Home/csi_app_home_test_s00.csv|3C:15:C2:E8:F1:82->44:01:BB:B6:C8:7A": 0.9416726184402953,
+   "Home/csi_app_home_test_s00.csv|74:EB:80:A6:41:0A->8C:15:C7:4E:17:90": 0.9987024932092027,
+   "Home/csi_app_home_test_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": 0.9855943031937174,
+   "Home/csi_app_home_test_s00.csv|A4:77:33:A2:AB:22->AC:74:B1:89:60:39": 0.94497789971041,
+   "Home/csi_app_home_test_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": 0.8380839939281498,
+   "Home/csi_app_home_training_s00.csv|82:E7:FB:7D:98:CA->8C:15:C7:4E:17:90": 0.9836163646967306,
+   "Home/csi_app_home_training_s00.csv|8C:15:C7:4E:17:90->9C:E0:63:ED:B5:61": 0.9928816812558071,
+   "Home/csi_app_home_training_s00.csv|9C:E0:63:ED:B5:61->AC:74:B1:89:60:39": 0.7867920830883793,
+   "Home/csi_app_home_training_s00.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": 0.9702163991205687,
+   "Home/csi_app_home_training_s00.csv|B6:AC:A7:24:A8:13->D8:5B:2A:44:3C:1F": 0.9105231866825209,
+   "Home/csi_app_home_training_s01.csv|82:E7:FB:7D:98:CA->8C:15:C7:4E:17:90": 0.9665277826406639,
+   "Home/csi_app_home_training_s01.csv|8C:15:C7:4E:17:90->A4:77:33:A2:AB:22": 0.9874554371929676,
+   "Home/csi_app_home_training_s01.csv|A4:77:33:A2:AB:22->AC:74:B1:89:60:39": 0.9118578037496956,
+   "Home/csi_app_home_training_s01.csv|AC:74:B1:89:60:39->B6:AC:A7:24:A8:13": 0.9483892730645977,
+   "Home/csi_app_home_training_s01.csv|B6:AC:A7:24:A8:13->44:01:BB:B6:C8:7A": 0.9298758217677137
+  },
+  "diff": {
+   "mean": 0.015970809035516724,
+   "ci": [
+    -0.007938873231295357,
+    0.039880491302328805
+   ],
+   "p_one": 0.07664121921001726,
+   "p_two": 0.15328243842003453,
+   "wins": 13,
+   "n": 15
+  },
+  "p_bench_one": 0.024889863064147498,
+  "p_fisher": 0.013852752261532921
+ }
+}

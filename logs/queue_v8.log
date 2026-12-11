@@ -1,0 +1,349 @@
+== lock Sun Nov 29 08:30:55 CST 2026
+{'L': 2, 'FAR': np.float64(0.023999318177633042), 'PD': np.float64(0.8946116344789891), 'p_capture': 0.10460251046025104, 'reanchor_per_s': np.float64(0.7898361913990116)}
+{'L': 3, 'FAR': np.float64(0.028323009104237545), 'PD': np.float64(0.8946116344789891), 'p_capture': 0.10460251046025104, 'reanchor_per_s': np.float64(0.5510039442629019)}
+{'L': 5, 'FAR': np.float64(0.03796144367787634), 'PD': np.float64(0.8916086314759859), 'p_capture': 0.1087866108786611, 'reanchor_per_s': np.float64(0.45626344211553893)}
+{'L': 8, 'FAR': np.float64(0.04960383054593128), 'PD': np.float64(0.8859589139618617), 'p_capture': 0.11297071129707113, 'reanchor_per_s': np.float64(0.28921835197454066)}
+selected {'L': np.float64(3.0), 'FAR': np.float64(0.028323009104237545), 'PD': np.float64(0.8946116344789891), 'p_capture': np.float64(0.10460251046025104), 'reanchor_per_s': np.float64(0.5510039442629019)}
+== eqfar Sun Nov 29 08:31:13 CST 2026
+dfm2i 1 3
+dfm2i 1 6
+dfm2i 1 9
+dfm2i 1 12
+dfm2i 1 18
+dfm2i 1 24
+dfm2i 1 36
+dfm2i 2 3
+dfm2i 2 6
+dfm2i 2 9
+dfm2i 2 12
+dfm2i 2 18
+dfm2i 2 24
+dfm2i 2 36
+dfm2i 3 3
+dfm2i 3 6
+dfm2i 3 9
+dfm2i 3 12
+dfm2i 3 18
+dfm2i 3 24
+dfm2i 3 36
+dfm2i 4 3
+dfm2i 4 6
+dfm2i 4 9
+dfm2i 4 12
+dfm2i 4 18
+dfm2i 4 24
+dfm2i 4 36
+dfm5_noaca 1 3
+dfm5_noaca 1 6
+dfm5_noaca 1 9
+dfm5_noaca 1 12
+dfm5_noaca 1 18
+dfm5_noaca 1 24
+dfm5_noaca 1 36
+dfm5_noaca 2 3
+dfm5_noaca 2 6
+dfm5_noaca 2 9
+dfm5_noaca 2 12
+dfm5_noaca 2 18
+dfm5_noaca 2 24
+dfm5_noaca 2 36
+dfm5_noaca 3 3
+dfm5_noaca 3 6
+dfm5_noaca 3 9
+dfm5_noaca 3 12
+dfm5_noaca 3 18
+dfm5_noaca 3 24
+dfm5_noaca 3 36
+dfm5_noaca 4 3
+dfm5_noaca 4 6
+dfm5_noaca 4 9
+dfm5_noaca 4 12
+dfm5_noaca 4 18
+dfm5_noaca 4 24
+dfm5_noaca 4 36
+dfm2i        @1%: FAR 1.00  PD 81.8  PDadv 81.8 [77.4,85.1]
+dfm5_noaca   @1%: FAR 1.06  PD 85.0  PDadv 68.9 [63.3,73.4]
+== sig phys Sun Nov 29 08:32:53 CST 2026
+phys dfm2i 1 3
+phys dfm2i 1 6
+phys dfm2i 1 9
+phys dfm2i 1 12
+phys dfm2i 1 18
+phys dfm2i 1 24
+phys dfm2i 1 36
+phys dfm2i 2 3
+phys dfm2i 2 6
+phys dfm2i 2 9
+phys dfm2i 2 12
+phys dfm2i 2 18
+phys dfm2i 2 24
+phys dfm2i 2 36
+phys dfm2i 3 3
+phys dfm2i 3 6
+phys dfm2i 3 9
+phys dfm2i 3 12
+phys dfm2i 3 18
+phys dfm2i 3 24
+phys dfm2i 3 36
+phys dfm2i 4 3
+phys dfm2i 4 6
+phys dfm2i 4 9
+phys dfm2i 4 12
+phys dfm2i 4 18
+phys dfm2i 4 24
+phys dfm2i 4 36
+phys dfm5_noaca 1 3
+phys dfm5_noaca 1 6
+phys dfm5_noaca 1 9
+phys dfm5_noaca 1 12
+phys dfm5_noaca 1 18
+phys dfm5_noaca 1 24
+phys dfm5_noaca 1 36
+phys dfm5_noaca 2 3
+phys dfm5_noaca 2 6
+phys dfm5_noaca 2 9
+phys dfm5_noaca 2 12
+phys dfm5_noaca 2 18
+phys dfm5_noaca 2 24
+phys dfm5_noaca 2 36
+phys dfm5_noaca 3 3
+phys dfm5_noaca 3 6
+phys dfm5_noaca 3 9
+phys dfm5_noaca 3 12
+phys dfm5_noaca 3 18
+phys dfm5_noaca 3 24
+phys dfm5_noaca 3 36
+phys dfm5_noaca 4 3
+phys dfm5_noaca 4 6
+phys dfm5_noaca 4 9
+phys dfm5_noaca 4 12
+phys dfm5_noaca 4 18
+phys dfm5_noaca 4 24
+phys dfm5_noaca 4 36
+dfm6c {'auc_clean': 0.9855, 'auc_phys': 0.98, 'clean': [0.7815, 0.8482, 0.8991, 0.9399, 0.965], 'phys': [0.7223, 0.7967, 0.864, 0.9197, 0.9501], 'delta_mean': -0.6323, 'delta_frac_neg': 0.5896, 'floor': [0.7327, 0.8135, 0.8756, 0.9273, 0.957], 'floor_under_attack': [0.7005, 0.7833, 0.8524, 0.9116, 0.9452], 'viol_vs_floor': [-0.0103, -0.0168, -0.0116, -0.0076, -0.0069], 'floor_D3': [0.7101, 0.799, 0.8663, 0.9227, 0.954], 'mean_sc_change_D3': -0.188, 'floor_D6': [0.6993, 0.79, 0.8642, 0.9199, 0.954], 'mean_sc_change_D6': -0.2772, 'floor_D9': [0.6928, 0.7886, 0.87, 0.9302, 0.961], 'mean_sc_change_D9': -0.3118, 'floor_D12': [0.6968, 0.7972, 0.8792, 0.9371, 0.9667], 'mean_sc_change_D12': -0.3014}
+mlp6c {'auc_clean': 0.9844, 'auc_phys': 0.9799, 'clean': [0.7408, 0.8195, 0.878, 0.9405, 0.9644], 'phys': [0.6845, 0.7807, 0.8468, 0.9229, 0.9566], 'delta_mean': -0.9632, 'delta_frac_neg': 0.6141, 'floor': [0.6961, 0.7845, 0.8522, 0.927, 0.9571], 'floor_under_attack': [0.667, 0.7669, 0.8367, 0.9174, 0.953], 'viol_vs_floor': [-0.0116, -0.0039, -0.0054, -0.0042, -0.0006], 'floor_D3': [0.6757, 0.7705, 0.8396, 0.9179, 0.9554], 'mean_sc_change_D3': -0.2023, 'floor_D6': [0.6548, 0.7586, 0.8364, 0.9262, 0.9601], 'mean_sc_change_D6': -0.3312, 'floor_D9': [0.634, 0.7586, 0.8403, 0.9318, 0.9659], 'mean_sc_change_D9': -0.4619, 'floor_D12': [0.6264, 0.7567, 0.846, 0.9353, 0.9676], 'mean_sc_change_D12': -0.5645}
+dfm5 {'auc_clean': 0.9859, 'auc_phys': 0.9782, 'clean': [0.7854, 0.8521, 0.9034, 0.9445, 0.968], 'phys': [0.7076, 0.7874, 0.8552, 0.9161, 0.9465], 'delta_mean': -0.6835, 'delta_frac_neg': 0.5794}
+mlp_ctx_adv {'auc_clean': 0.9865, 'auc_phys': 0.9777, 'clean': [0.7496, 0.8297, 0.8908, 0.9468, 0.9715], 'phys': [0.6495, 0.7454, 0.8274, 0.9061, 0.9454], 'delta_mean': -0.7398, 'delta_frac_neg': 0.5833}
+mlp_ctx {'auc_clean': 0.9834, 'auc_phys': 0.9479, 'clean': [0.7241, 0.8055, 0.8668, 0.9275, 0.96], 'phys': [0.4136, 0.5439, 0.6442, 0.7689, 0.8551], 'delta_mean': 0.2893, 'delta_frac_neg': 0.4475}
+dfm3_csi {'auc_clean': 0.9805, 'auc_phys': 0.9751, 'clean': [0.713, 0.7791, 0.8483, 0.9143, 0.9505], 'phys': [0.6638, 0.7361, 0.8172, 0.8915, 0.9356], 'delta_mean': -3.2023, 'delta_frac_neg': 0.7609}
+cnn {'auc_clean': 0.9705, 'auc_phys': 0.9662, 'clean': [0.6233, 0.7155, 0.7772, 0.8585, 0.9123], 'phys': [0.5588, 0.6716, 0.7483, 0.8417, 0.9037], 'delta_mean': -4.3813, 'delta_frac_neg': 0.8341}
+dfm2i {'auc_clean': 0.9834, 'auc_phys': 0.9779, 'clean': [0.7547, 0.8187, 0.882, 0.9331, 0.9589], 'phys': [0.6957, 0.7672, 0.8482, 0.9093, 0.9475], 'delta_mean': -4.2522, 'delta_frac_neg': 0.8114}
+dfm5_noaca {'auc_clean': 0.987, 'auc_phys': 0.9641, 'clean': [0.8062, 0.8558, 0.9073, 0.9477, 0.9722], 'phys': [0.6074, 0.6832, 0.778, 0.8502, 0.9052], 'delta_mean': 0.2206, 'delta_frac_neg': 0.4649}
+== stream fresh Sun Nov 29 08:40:57 CST 2026
+val fresh dfm6c val_S2 2s
+val fresh dfm6c val_S3 2s
+val fresh dfm6c val_S4 3s
+val fresh dfm2i val_S2 2s
+val fresh dfm2i val_S3 2s
+val fresh dfm2i val_S4 3s
+val fresh mlp6c val_S2 0s
+val fresh mlp6c val_S3 0s
+val fresh mlp6c val_S4 1s
+val fresh dfm5 val_S2 2s
+val fresh dfm5 val_S3 2s
+val fresh dfm5 val_S4 4s
+val fresh mlp_ctx val_S2 0s
+val fresh mlp_ctx val_S3 0s
+val fresh mlp_ctx val_S4 0s
+val fresh dfm3_csi val_S2 2s
+val fresh dfm3_csi val_S3 2s
+val fresh dfm3_csi val_S4 4s
+val fresh cnn val_S2 3s
+val fresh cnn val_S3 1s
+val fresh cnn val_S4 1s
+test fresh dfm6c 1_3 9s
+test fresh dfm6c 1_6 10s
+test fresh dfm6c 1_9 8s
+test fresh dfm6c 1_12 8s
+test fresh dfm6c 1_18 8s
+test fresh dfm6c 1_24 8s
+test fresh dfm6c 1_36 6s
+test fresh dfm6c 2_3 12s
+test fresh dfm6c 2_6 13s
+test fresh dfm6c 2_9 13s
+test fresh dfm6c 2_12 12s
+test fresh dfm6c 2_18 23s
+test fresh dfm6c 2_24 12s
+test fresh dfm6c 2_36 13s
+test fresh dfm6c 3_3 13s
+test fresh dfm6c 3_6 12s
+test fresh dfm6c 3_9 13s
+test fresh dfm6c 3_12 13s
+test fresh dfm6c 3_18 13s
+test fresh dfm6c 3_24 13s
+test fresh dfm6c 3_36 13s
+test fresh dfm6c 4_3 27s
+test fresh dfm6c 4_6 25s
+test fresh dfm6c 4_9 24s
+test fresh dfm6c 4_12 26s
+test fresh dfm6c 4_18 25s
+test fresh dfm6c 4_24 26s
+test fresh dfm6c 4_36 25s
+test fresh dfm2i 1_3 6s
+test fresh dfm2i 1_6 16s
+test fresh dfm2i 1_9 5s
+test fresh dfm2i 1_12 6s
+test fresh dfm2i 1_18 6s
+test fresh dfm2i 1_24 5s
+test fresh dfm2i 1_36 4s
+test fresh dfm2i 2_3 8s
+test fresh dfm2i 2_6 9s
+test fresh dfm2i 2_9 8s
+test fresh dfm2i 2_12 9s
+test fresh dfm2i 2_18 8s
+test fresh dfm2i 2_24 8s
+test fresh dfm2i 2_36 8s
+test fresh dfm2i 3_3 7s
+test fresh dfm2i 3_6 10s
+test fresh dfm2i 3_9 8s
+test fresh dfm2i 3_12 8s
+test fresh dfm2i 3_18 8s
+test fresh dfm2i 3_24 7s
+test fresh dfm2i 3_36 8s
+test fresh dfm2i 4_3 17s
+test fresh dfm2i 4_6 15s
+test fresh dfm2i 4_9 15s
+test fresh dfm2i 4_12 15s
+test fresh dfm2i 4_18 15s
+test fresh dfm2i 4_24 17s
+test fresh dfm2i 4_36 15s
+test fresh mlp6c 1_3 2s
+test fresh mlp6c 1_6 3s
+test fresh mlp6c 1_9 1s
+test fresh mlp6c 1_12 2s
+test fresh mlp6c 1_18 2s
+test fresh mlp6c 1_24 2s
+test fresh mlp6c 1_36 1s
+test fresh mlp6c 2_3 2s
+test fresh mlp6c 2_6 3s
+test fresh mlp6c 2_9 2s
+test fresh mlp6c 2_12 2s
+test fresh mlp6c 2_18 3s
+test fresh mlp6c 2_24 3s
+test fresh mlp6c 2_36 3s
+test fresh mlp6c 3_3 2s
+test fresh mlp6c 3_6 3s
+test fresh mlp6c 3_9 2s
+test fresh mlp6c 3_12 3s
+test fresh mlp6c 3_18 2s
+test fresh mlp6c 3_24 2s
+test fresh mlp6c 3_36 3s
+test fresh mlp6c 4_3 5s
+test fresh mlp6c 4_6 12s
+test fresh mlp6c 4_9 5s
+test fresh mlp6c 4_12 5s
+test fresh mlp6c 4_18 4s
+test fresh mlp6c 4_24 4s
+test fresh mlp6c 4_36 5s
+test fresh dfm5 1_3 10s
+test fresh dfm5 1_6 18s
+test fresh dfm5 1_9 9s
+test fresh dfm5 1_12 9s
+test fresh dfm5 1_18 10s
+test fresh dfm5 1_24 9s
+test fresh dfm5 1_36 7s
+test fresh dfm5 2_3 14s
+test fresh dfm5 2_6 21s
+test fresh dfm5 2_9 15s
+test fresh dfm5 2_12 14s
+test fresh dfm5 2_18 15s
+test fresh dfm5 2_24 27s
+test fresh dfm5 2_36 16s
+test fresh dfm5 3_3 16s
+test fresh dfm5 3_6 14s
+test fresh dfm5 3_9 27s
+test fresh dfm5 3_12 14s
+test fresh dfm5 3_18 15s
+test fresh dfm5 3_24 14s
+test fresh dfm5 3_36 26s
+test fresh dfm5 4_3 26s
+test fresh dfm5 4_6 28s
+test fresh dfm5 4_9 37s
+test fresh dfm5 4_12 26s
+test fresh dfm5 4_18 25s
+test fresh dfm5 4_24 28s
+test fresh dfm5 4_36 28s
+test fresh mlp_ctx 1_3 1s
+test fresh mlp_ctx 1_6 1s
+test fresh mlp_ctx 1_9 1s
+test fresh mlp_ctx 1_12 1s
+test fresh mlp_ctx 1_18 1s
+test fresh mlp_ctx 1_24 1s
+test fresh mlp_ctx 1_36 1s
+test fresh mlp_ctx 2_3 1s
+test fresh mlp_ctx 2_6 1s
+test fresh mlp_ctx 2_9 2s
+test fresh mlp_ctx 2_12 1s
+test fresh mlp_ctx 2_18 2s
+test fresh mlp_ctx 2_24 2s
+test fresh mlp_ctx 2_36 2s
+test fresh mlp_ctx 3_3 2s
+test fresh mlp_ctx 3_6 1s
+test fresh mlp_ctx 3_9 2s
+test fresh mlp_ctx 3_12 3s
+test fresh mlp_ctx 3_18 2s
+test fresh mlp_ctx 3_24 2s
+test fresh mlp_ctx 3_36 13s
+test fresh mlp_ctx 4_3 3s
+test fresh mlp_ctx 4_6 3s
+test fresh mlp_ctx 4_9 3s
+test fresh mlp_ctx 4_12 4s
+test fresh mlp_ctx 4_18 3s
+test fresh mlp_ctx 4_24 4s
+test fresh mlp_ctx 4_36 3s
+test fresh dfm3_csi 1_3 7s
+test fresh dfm3_csi 1_6 9s
+test fresh dfm3_csi 1_9 7s
+test fresh dfm3_csi 1_12 7s
+test fresh dfm3_csi 1_18 7s
+test fresh dfm3_csi 1_24 6s
+test fresh dfm3_csi 1_36 4s
+test fresh dfm3_csi 2_3 8s
+test fresh dfm3_csi 2_6 9s
+test fresh dfm3_csi 2_9 8s
+test fresh dfm3_csi 2_12 8s
+test fresh dfm3_csi 2_18 8s
+test fresh dfm3_csi 2_24 8s
+test fresh dfm3_csi 2_36 8s
+test fresh dfm3_csi 3_3 8s
+test fresh dfm3_csi 3_6 9s
+test fresh dfm3_csi 3_9 9s
+test fresh dfm3_csi 3_12 9s
+test fresh dfm3_csi 3_18 9s
+test fresh dfm3_csi 3_24 9s
+test fresh dfm3_csi 3_36 9s
+test fresh dfm3_csi 4_3 16s
+test fresh dfm3_csi 4_6 15s
+test fresh dfm3_csi 4_9 13s
+test fresh dfm3_csi 4_12 15s
+test fresh dfm3_csi 4_18 15s
+test fresh dfm3_csi 4_24 16s
+test fresh dfm3_csi 4_36 15s
+test fresh cnn 1_3 1s
+test fresh cnn 1_6 2s
+test fresh cnn 1_9 1s
+test fresh cnn 1_12 1s
+test fresh cnn 1_18 1s
+test fresh cnn 1_24 1s
+test fresh cnn 1_36 1s
+test fresh cnn 2_3 2s
+test fresh cnn 2_6 2s
+test fresh cnn 2_9 2s
+test fresh cnn 2_12 2s
+test fresh cnn 2_18 2s
+test fresh cnn 2_24 2s
+test fresh cnn 2_36 2s
+test fresh cnn 3_3 2s
+test fresh cnn 3_6 2s
+test fresh cnn 3_9 2s
+test fresh cnn 3_12 2s
+test fresh cnn 3_18 2s
+test fresh cnn 3_24 2s
+test fresh cnn 3_36 2s
+test fresh cnn 4_3 4s
+test fresh cnn 4_6 4s
+test fresh cnn 4_9 4s
+test fresh cnn 4_12 4s
+test fresh cnn 4_18 3s
+test fresh cnn 4_24 4s
+test fresh cnn 4_36 4s

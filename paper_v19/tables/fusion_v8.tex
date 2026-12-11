@@ -1,0 +1,17 @@
+\begin{tabular}{@{}l l l l c c c c c c c@{}}
+\toprule
+ & & & & \multicolumn{4}{c}{AUC} & \multicolumn{2}{c}{$P_D$@1\% (\%)} & \\
+\cmidrule(lr){5-8}\cmidrule(lr){9-10}
+Detector & State in CSI term & Training & Power evidence & clean & $\Pmixed$ & C2$^\star$ & signal & clean & C2$^\star$ & $F$\\
+\midrule
+DeltaFiLM-CSI & none & conventional & none & .9805 & .7938 & .9805 & .9751 & 77.7 & 77.7 & --\\
+DeltaFiLM-I & reference-side state (FiLM) & conventional & none & .9834 & .8264 & \textbf{.9834} & .9779 & 81.8 & \textbf{81.8} & --\\
+\addlinespace
+DeltaFiLM, conv. & all context (FiLM + path) & conventional & free & \textbf{.9870} & \textbf{.8428} & .9666 & .9641 & 85.0 & 68.9 & --\\
+DeltaFiLM & all context (FiLM + path) & adv.\ ACA & free & .9859 & .8362 & .9802 & .9782 & 85.1 & 80.0 & --\\
+\addlinespace
+DeltaFiLM-C & reference-side state (FiLM) & adv.\ ACA + aux. & certified & .9855 & .8330 & .9826 & \textbf{.9800} & 84.8 & 81.6 & \textbf{.9820}\\
+DeltaFiLM-C, late & reference-side state (late) & adv.\ ACA + aux. & certified & .9854 & .8337 & .9801 & -- & 85.0 & 79.5 & .9779\\
+DeltaFiLM-C, no state & none & adv.\ ACA + aux. & certified & .9854 & .8206 & .9784 & -- & \textbf{86.2} & 79.2 & .9594\\
+\bottomrule
+\end{tabular}

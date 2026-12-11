@@ -1,0 +1,6 @@
+selected {'kind': 'lin', 'L': 5, 'gamma': 0.5, 'score': 'pearson', 'val_auc': 0.8403822281513392} {'kind': 'neural', 'L': 2, 'val_mse': 0.04413750022649765, 'val_auc': 0.84788102591442}
+neuralpred seed 0
+neuralpred seed 1
+neuralpred seed 2
+neuralpred seed 3
+neuralpred seed 4

@@ -1,0 +1,9 @@
+# DeltaFiLM external validation: pre-registration hashes, frozen 2026-12-03 23:11 UTC
+# No external CSI data had been obtained or opened when these hashes were computed.
+# Verify with:  grep -v '^#' PREREG_SHA256.txt | head -3 | sha256sum -c   (run inside extval/)
+
+11c828837d0a47c2b265d3bec40e39c414df3da7273a11908625e62a9ae86287  PROTOCOL.md
+0b241e4a4d2c681b6520c27996b4accf4c813a637fa9c913194a82c02a77b538  load_multitx.py
+dc2efc7848ddc7419c48316029bedb71b70173b6892fa161ff3537ef0e418e7f  run_extval.py
+66d23f5f920ed703729464320716275f572099626ff756a51356917017da0dbe  ../final_config.json
+bf5f73966a664e552f99f8cc8e21d1814b79b8014b37e260fd817093c23b3c29  ../res/ckpt/HY/{cnn,dfm3_csi,mlp_ctx,mlp_ctx_aca,dfm5,dfm2i,dfm6c}_s0-4.pt (hash of sorted per-file SHA-256 digests)

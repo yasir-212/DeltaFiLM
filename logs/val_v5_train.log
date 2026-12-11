@@ -1,0 +1,17 @@
+{'variant': 'cert_aux_cs', 'seed': 0, 'params': 66038, 'mix_clean': 0.9077, 'mix_adapt': 0.8951, 'mix_floor': 0.8937, 'short_clean': 0.9933, 'short_adapt': 0.9896, 'short_floor': 0.9895, 'sec': 120.312}
+{'variant': 'cert_aux_cs', 'seed': 1, 'params': 66038, 'mix_clean': 0.9094, 'mix_adapt': 0.8933, 'mix_floor': 0.8911, 'short_clean': 0.9952, 'short_adapt': 0.9913, 'short_floor': 0.9908, 'sec': 86.4714}
+Traceback (most recent call last):
+  File "/home/claude/work/val_v5.py", line 45, in <module>
+    r[f'{tag}_adapt'] = T.per_file_auc(d, T.adaptive_scores(model, d, ctx, K=96)) if ctx and len(ctx) == 5 else r[f'{tag}_clean']
+                                          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "/home/claude/work/dfv2/train.py", line 146, in adaptive_scores
+    f = model.csi.feat(rel_tensor(xr, xp), c[:, 0:2])
+        ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1976, in __getattr__
+    raise AttributeError(
+        f"'{type(self).__name__}' object has no attribute '{name}'"
+    )
+AttributeError: 'PairMLP' object has no attribute 'feat'. Did you mean: 'float'?
+V5DONE

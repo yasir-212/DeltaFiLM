@@ -1,0 +1,14 @@
+\begin{tabular}{l r r r r}
+\toprule
+Model & Params & MACs & Eager ($\mu$s) & ONNX ($\mu$s)\\
+\midrule
+LiteNP-Net & 4,234 & 4,233 & 31 & 9\\
+CNN-Siamese & 56,100 & 481,440 & 158 & 28\\
+FCN-Siamese & 264,708 & 26,843,136 & 995 & 481\\
+Pair-MLP+ctx (adv.\ ACA) & 140,801 & 138,880 & 65 & 16\\
+DeltaFiLM-CSI & 54,468 & 183,416 & 854 & 45\\
+DeltaFiLM & 66,165 & 194,728 & 733 & 50\\
+DeltaFiLM-C & 66,038 & 194,584 & 837 & 53\\
+Pair-MLP-C & 140,418 & 138,464 & 103 & 21\\
+\bottomrule
+\end{tabular}

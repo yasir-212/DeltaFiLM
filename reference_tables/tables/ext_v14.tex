@@ -1,0 +1,29 @@
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Arm A: zero-shot, 15 streams} & \multicolumn{2}{c}{Arm B: re-trained, 5 streams}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+Detector & AUC & AUC, C2$^\star$ & $P_D$ (\%) & FAR (\%) & AUC & AUC, C2$^\star$\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Published, power-blind}}\\
+Pearson~\cite{liu2018finegrained} & .941 & .941 & 0.7 & 0.5 & .957 & .957\\
+NP, age-whitened~\cite{xiao2008timevariant}$^\ddagger$ & .940 & .940 & 9.1 & 0.2 & .960 & .960\\
+NeuralPred~\cite{guo2026consecutive,cheng2026apeg}$^\ddagger$ & .924 & .924 & 4.1 & 1.1 & .958 & .958\\
+LiteNP-Net~\cite{guo2026litenp}$^\ddagger$ & .842 & .842 & 2.8 & 0.8 & .942 & .942\\
+FCN-Siamese~\cite{zhang2025sliding}$^\ddagger$ & .963 & \textbf{.963} & 50.4 & 1.5 & .970 & .970\\
+CNN-Siamese~\cite{guo2025synthetic} & .954 & .954 & 12.9 & 0.7 & .956 & .956\\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\emph{Ours, power-blind}}\\
+DeltaFiLM-CSI & .955 & .955 & 14.7 & 0.8 & .968 & .968\\
+DeltaFiLM-I & .961 & .961 & 30.8 & 1.0 & .972 & \textbf{.972}\\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\emph{Context}}\\
+Pair-MLP+ctx, conv. & .976 & .893 & 69.1 & 1.4 & \textbf{.990} & .937\\
+Pair-MLP+ctx, ACA & .978 & .915 & 69.0 & 2.2 & .987 & .944\\
+DeltaFiLM, ACA & .982 & .955 & 66.5 & 0.8 & .980 & .956\\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\emph{Certified}}\\
+\textbf{DeltaFiLM-C} & \textbf{.983} & .956 & 69.1 & 1.1 & .985 & .969\\
+\midrule
+DeltaFiLM-C, certified floor $F$ & & .956 & & & & .968\\
+\bottomrule
+\end{tabular}

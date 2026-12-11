@@ -1,0 +1,13 @@
+\begin{tabular}{@{}l cc cc c@{}}
+\toprule
+ & \multicolumn{2}{c}{Mean AUC} & \multicolumn{2}{c}{$P_D$ at 1\% FAR (\%)} & certified\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Detector & clean & C2$^\star$ & clean & C2$^\star$ & floor (\%)\\
+\midrule
+DeltaFiLM-CSI & .8042 & .8042 & 5.5 & 5.5 & --\\
+CNN-Siamese & .7845 & .7845 & 2.9 & 2.9 & --\\
+DeltaFiLM-I & .8331 & .8331 & 20.7 & 20.7 & --\\
+Pair-MLP+ctx, conv. & .8396 & .7167 & 21.7 & 6.0 & --\\
+DeltaFiLM-C & .8400 & .8274 & 22.8 & 18.4 & 18.2\\
+\bottomrule
+\end{tabular}

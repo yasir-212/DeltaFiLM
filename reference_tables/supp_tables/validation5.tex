@@ -1,0 +1,14 @@
+\begin{tabular}{l ccc ccc c}
+\toprule
+ & \multicolumn{3}{c}{$\Pmixed$-val.} & \multicolumn{3}{c}{$\Pshort$-val.} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Variant & clean & C2$^\star$ & cert.\ floor & clean & C2$^\star$ & cert.\ floor & criterion\\
+\midrule
+DeltaFiLM-CSI (reference) & .8794 & .8794 & -- & .9846 & .9846 & -- & --\\
+DeltaFiLM (reference) & .9187 & .8941 & -- & .9965 & .9892 & -- & --\\
+Pair-MLP+ctx, adv.\ ACA (reference) & .9249 & .8942 & -- & .9944 & .9866 & -- & --\\
+DeltaFiLM-C, no aux.\ loss (v4) & .9131 & .8988 & .8850 & .9935 & .9903 & .9881 & .9449\\
+DeltaFiLM-C, aux.\ loss (selected) & .9086 & .8942 & .8924 & .9942 & .9905 & .9901 & .9463\\
+Pair-MLP-C, aux.\ loss (selected) & .9124 & .9013 & .9002 & .9921 & .9881 & .9877 & .9481\\
+\bottomrule
+\end{tabular}

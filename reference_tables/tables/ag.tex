@@ -1,0 +1,15 @@
+\begin{tabular}{l c c c}
+\toprule
+Method (AG training) & $\Pshort$ AUC & $P_D$@5\% / FAR & $\Pmixed$ AUC\\
+\midrule
+Pearson~\cite{liu2018finegrained} & .916 & 63.2 / 6.0 & .736\\
+NP (whitened) & .932 & 69.4 / 5.9 & .740\\
+CNN-Siamese~\cite{guo2025synthetic} & .963 & 86.8 / 7.6 & .770\\
+DeltaFiLM-CSI (no dense branch) & .966 & 86.6 / 6.4 & .773\\
+GBDT+ctx~\cite{ke2017lightgbm} (std.) & .979 & 94.3 / 8.8 & .824\\
+Pair-MLP+ctx (std.) & .981 & 95.5 / 9.7 & .830\\
+GBDT+ctx~\cite{ke2017lightgbm} (ACA) & .978 & 94.6 / 8.9 & .824\\
+Pair-MLP+ctx (ACA) & .984 & 96.1 / 9.2 & .831\\
+\textbf{DeltaFiLM (ours, ACA)} & .985 & 96.0 / 9.0 & .835\\
+\bottomrule
+\end{tabular}

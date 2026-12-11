@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l l ccccccc cc@{}}
+\toprule
+ & & \multicolumn{7}{c}{Mean AUC under attack} & \multicolumn{2}{c}{$P_D$ at 1\% FAR (\%)}\\
+\cmidrule(lr){3-9}\cmidrule(l){10-11}
+Detector & Group & clean & C2$^\star$ & C2$^\star$+C4 & C1 & C3$^\dagger$ & C1--C4$^\dagger$ & signal & C2$^\star$ & signal\\
+\midrule
+Pearson & power-blind & .916 & .916 & .913 & .851 & .911 & .807 & -- & -- & --\\
+CNN-Siamese & power-blind & .971 & .971 & .969 & .939 & .966 & .910 & .966 & 71.3 & 66.8\\
+DeltaFiLM-CSI & power-blind & .981 & .981 & .977 & .962 & .976 & .942 & .975 & 77.7 & 73.4\\
+DeltaFiLM-I & attacker-indep. & .983 & \textbf{.983} & \textbf{.981} & .966 & .980 & \textbf{.949} & .978 & \textbf{81.8} & 76.6\\
+\addlinespace
+Pair-MLP+ctx, conv. & conventional & .983 & .950 & .941 & .969 & .979 & .868 & .948 & 55.3 & 53.9\\
+DeltaFiLM, conv. & conventional & \textbf{.987} & .967 & .961 & \textbf{.975} & .983 & .904 & .964 & 68.9 & 67.5\\
+\addlinespace
+Pair-MLP+ctx, adv.\ ACA & capability-aware & .986 & .979 & .975 & .974 & \textbf{.984} & .941 & .978 & 75.5 & 74.4\\
+\textbf{DeltaFiLM} & capability-aware & .986 & .980 & .977 & .970 & .981 & .935 & .978 & 80.0 & 78.4\\
+\addlinespace
+\textbf{Pair-MLP-C} & certified & .984 & .982 & .979 & .968 & .982 & \textbf{.949} & \textbf{.980} & 78.6 & 77.8\\
+\textbf{DeltaFiLM-C} & certified & .986 & \textbf{.983} & .979 & .970 & .982 & .946 & \textbf{.980} & 81.6 & \textbf{79.7}\\
+\bottomrule
+\end{tabular}

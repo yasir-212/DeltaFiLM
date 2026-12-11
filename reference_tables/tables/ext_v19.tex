@@ -1,0 +1,27 @@
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & \multicolumn{8}{c}{Arm A: zero-shot, 15 streams} & \multicolumn{2}{c}{Arm B: re-trained, 5 streams}\\
+\cmidrule(lr){2-9}\cmidrule(l){10-11}
+ & & & \multicolumn{2}{c}{$P_D$, equal 1\% FAR} & \multicolumn{2}{c}{T1: transferred} & \multicolumn{2}{c}{T2: LORO conformal} & & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Detector & AUC & AUC, C2$^\star$ & clean & C2$^\star$ & $P_D$ & FAR & $P_D$ & FAR & AUC & AUC, C2$^\star$\\
+\midrule
+Pearson~\cite{liu2018finegrained} & .941 & .941 & 30.8 & 30.8 & 0.7 & 0.5 & 21.6 & 2.7 & .957 & .957\\
+NP, age-whitened~\cite{xiao2008timevariant}$^\ddagger$ & .940 & .940 & 37.0 & 37.0 & 9.1 & 0.2 & 27.3 & 2.4 & .960 & .960\\
+NeuralPred~\cite{guo2026consecutive,cheng2026apeg}$^\ddagger$ & .924 & .924 & 31.3 & 31.3 & 4.1 & 1.1 & 24.3 & 2.6 & .958 & .958\\
+LiteNP-Net~\cite{guo2026litenp}$^\ddagger$ & .842 & .842 & 22.5 & 22.5 & 2.8 & 0.8 & 15.7 & 2.8 & .942 & .942\\
+FCN-Siamese~\cite{zhang2025sliding}$^\ddagger$ & .963 & \textbf{.963} & 52.2 & \textbf{52.2} & 50.4 & 1.5 & 62.4 & 2.6 & .970 & .970\\
+CNN-Siamese~\cite{guo2025synthetic} & .954 & .954 & 49.3 & 49.3 & 12.9 & 0.7 & 32.9 & 2.2 & .956 & .956\\
+\addlinespace[2pt]
+DeltaFiLM-CSI & .955 & .955 & 36.8 & 36.8 & 14.7 & 0.8 & 33.0 & 2.4 & .968 & .968\\
+DeltaFiLM-I & .961 & .961 & 46.2 & 46.2 & 30.8 & 1.0 & 53.0 & 2.6 & .972 & \textbf{.972}\\
+\addlinespace[2pt]
+Pair-MLP+ctx, conv. & .976 & .893 & 77.8 & 17.2 & 69.1 & 1.4 & 76.7 & 2.4 & \textbf{.990} & .937\\
+Pair-MLP+ctx, ACA & .978 & .915 & 77.0 & 21.7 & 69.0 & 2.2 & 71.0 & 2.7 & .987 & .944\\
+DeltaFiLM, ACA & .982 & .955 & 78.3 & 39.2 & 66.5 & 0.8 & 77.9 & 2.5 & .980 & .956\\
+\addlinespace[2pt]
+\textbf{DeltaFiLM-C} & \textbf{.983} & .956 & \textbf{79.6} & 42.3 & 69.1 & 1.1 & 78.0 & 3.0 & .985 & .969\\
+\midrule
+DeltaFiLM-C, certified floor $F$ & & .956 & & & & & & & & .968\\
+\bottomrule
+\end{tabular}
