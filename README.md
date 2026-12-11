@@ -4,7 +4,7 @@ Reproduction package for the manuscript "Certified CSI-based physical-layer auth
 
 It contains the code, configurations, trained checkpoints, per-frame scores, logs and the pre-registered external-validation protocol (`extval/`). Every number, table and figure of the manuscript can be regenerated from it.
 
-## Quick check (about 30 s, no dataset, no training)
+## Quick check 
 
 ```
 pip install -r requirements.txt
